@@ -1,427 +1,136 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#061326">
-<meta name="description" content="COIMBRA X STORE — kits de cámaras y soluciones profesionales de seguridad electrónica.">
-<title>COIMBRA X STORE | Seguridad Electrónica</title>
-<style>
-:root{--bg:#050b16;--panel:#0b1a2d;--panel2:#0d2239;--cyan:#48e5ff;--blue:#168bff;--text:#edf8ff;--muted:#9ab2c7;--line:rgba(83,203,255,.22);--green:#25d366}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#0b3150 0,transparent 34%),linear-gradient(145deg,#030812,#07172b 55%,#030914);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.55}
-a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(3,10,21,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:1.5px}.brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:#04101e;background:linear-gradient(135deg,var(--cyan),var(--blue));box-shadow:0 0 25px #168bff77;font-size:19px}.brand span small{display:block;color:var(--cyan);font-size:9px;letter-spacing:3px}.navlinks{display:flex;gap:25px;color:#c1d7e8;font-size:13px}.navlinks a:hover{color:var(--cyan)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;background:linear-gradient(115deg,#0878e9,#08b9d5);color:white;font-weight:800;font-size:13px;border:1px solid #65eaff55;box-shadow:0 8px 28px #007bdb35;transition:.25s;cursor:pointer}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #00bfff55}.btn.ghost{background:#0b2138;border-color:var(--line);box-shadow:none}.btn.green{background:linear-gradient(120deg,#159e62,#22c96d);border-color:#6df3a4}
-.hero{padding:82px 0 64px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:450px;height:450px;right:-120px;top:-90px;border-radius:50%;background:#0879e8;filter:blur(150px);opacity:.18;pointer-events:none}.eyebrow{color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(39px,7vw,76px);line-height:1.02;letter-spacing:-2.5px;margin:17px 0;max-width:800px}.hero h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 25px #00cfff55}.hero p{color:#b3c8da;max-width:650px;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.trust{display:flex;gap:25px;flex-wrap:wrap;margin-top:42px;color:#b5cadd;font-size:12px}.trust b{color:white}.section{padding:64px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:clamp(27px,4vw,40px);margin:8px 0}.section-head p{color:var(--muted);margin:0}.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.product{background:linear-gradient(155deg,rgba(15,39,63,.96),rgba(6,18,33,.98));border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 55px #0005;transition:.3s}.product:hover{transform:translateY(-7px);border-color:#4bdfff88;box-shadow:0 24px 60px #007cc533}.product-img{padding:16px;background:radial-gradient(circle at 50% 45%,#10446a66,transparent 65%)}.product-img img{width:100%;display:block;border-radius:14px;aspect-ratio:1.04;object-fit:cover}.product-body{padding:24px}.tag{display:inline-block;padding:5px 10px;border-radius:30px;background:#0c4564;color:var(--cyan);font-size:10px;font-weight:900;letter-spacing:1px}.product h3{font-size:23px;margin:12px 0 5px}.sub{color:var(--muted);font-size:13px}.features{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.features li{font-size:12px;color:#c7d9e8;display:flex;gap:8px}.features li:before{content:"✓";color:#42e8cf;font-weight:900}.pricebox{border-top:1px solid var(--line);padding-top:17px;display:grid;gap:7px}.price-line{display:flex;justify-content:space-between;color:#b8ccdc;font-size:13px}.price-line strong{color:white}.total{margin-top:5px;padding:13px 15px;border-radius:12px;background:linear-gradient(90deg,#073b60,#0b2a49);border:1px solid #39d9ff55;display:flex;align-items:center;justify-content:space-between}.total span{font-size:12px;color:#bdeeff;font-weight:800}.total strong{font-size:25px;color:#5ceaff}.product .btn{width:100%;margin-top:17px}
-.payment-grid,.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.info-card{padding:22px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#0c2137,#071425)}.info-card .ico{font-size:25px}.info-card h3{margin:10px 0 5px;font-size:16px}.info-card p{margin:0;color:var(--muted);font-size:13px}.note{color:#83a7c2;font-size:12px;margin-top:15px}
-.other{padding:38px;border:1px solid #2ddcff55;border-radius:22px;background:radial-gradient(ellipse at 90% 0%,#087ecb33,transparent 55%),linear-gradient(120deg,#0c2944,#071426);display:flex;align-items:center;justify-content:space-between;gap:25px}.other h2{font-size:clamp(24px,4vw,34px);margin:0 0 8px}.other p{color:#b6cadd;max-width:650px;margin:0}
-.contact-grid{grid-template-columns:repeat(2,1fr)}.contact-card{padding:24px;border:1px solid var(--line);border-radius:18px;background:#0a1b2e}.contact-card h3{margin:0 0 4px}.contact-card p{color:var(--muted);font-size:13px;margin:0 0 15px}.phone{font-size:21px;font-weight:900;color:var(--cyan);margin:7px 0 16px}
-.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.socials a{padding:10px 14px;border:1px solid var(--line);border-radius:10px;color:#cce6f7;font-size:12px}.socials a:hover{border-color:var(--cyan);color:var(--cyan)}
-footer{border-top:1px solid var(--line);padding:27px 0;color:#7895ad;font-size:11px;text-align:center}.mobilebar{display:none}
-@media(max-width:800px){.navlinks{display:none}.hero{padding:60px 0 45px}.products{grid-template-columns:1fr}.payment-grid{grid-template-columns:1fr}.other{align-items:flex-start;flex-direction:column}.contact-grid{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.wrap{width:91%}.brand{font-size:13px}.nav{min-height:66px}.nav>.btn{padding:10px 12px;font-size:11px}.hero h1{letter-spacing:-1.5px}.hero p{font-size:15px}.section{padding:48px 0}.product-body{padding:19px}.features{grid-template-columns:1fr}.total strong{font-size:22px}.other{padding:25px}.trust{gap:12px}.mobilebar{display:flex;position:fixed;z-index:30;bottom:10px;left:4%;width:92%;padding:8px;background:#07182beF;border:1px solid var(--line);border-radius:15px;backdrop-filter:blur(14px);box-shadow:0 10px 35px #0009}.mobilebar a{flex:1;text-align:center;font-size:11px;padding:8px 3px;color:#dff7ff}.mobilebar a strong{display:block;font-size:15px;color:var(--cyan)}footer{padding-bottom:90px}}
 
-/* Panel privado COIMBRA X STORE */
-.admin-entry{font-size:11px;color:#7895ad;opacity:.75;margin-left:10px}
-.admin-entry:hover{color:var(--cyan);opacity:1}
-.admin-screen{display:none;min-height:100vh;padding:32px 0 70px;background:radial-gradient(ellipse at 80% 0%,#0b3150 0,transparent 35%),#050b16}
-.admin-wrap{width:min(1120px,94%);margin:auto}
-.admin-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:25px}
-.admin-title h1{margin:0;font-size:clamp(25px,4vw,38px)}
-.admin-title p{margin:5px 0 0;color:var(--muted);font-size:13px}
-.admin-box{background:linear-gradient(145deg,#0c2137,#071425);border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0}
-.admin-box h2{margin:0 0 16px;font-size:20px}
-.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.admin-field{display:flex;flex-direction:column;gap:6px}
-.admin-field.full{grid-column:1/-1}
-.admin-field label{font-size:12px;color:#b9d4e7;font-weight:700}
-.admin-field input,.admin-field textarea,.admin-field select{width:100%;border:1px solid #24506c;background:#061526;color:#effaff;border-radius:10px;padding:12px;font:inherit;font-size:13px;outline:none}
-.admin-field input:focus,.admin-field textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #32cfff20}
-.admin-field textarea{min-height:105px;resize:vertical}
-.admin-help{font-size:11px;color:#88a9c0}
-.admin-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
-.admin-list{display:grid;gap:10px}
-.admin-row{display:flex;align-items:center;gap:13px;padding:12px;border:1px solid var(--line);border-radius:13px;background:#061526}
-.admin-row img{width:66px;height:60px;object-fit:cover;border-radius:9px;background:#0c2a42}
-.admin-row-main{flex:1;min-width:0}
-.admin-row-main strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.admin-row-main small{color:var(--muted)}
-.admin-row-actions{display:flex;gap:7px;flex-wrap:wrap}
-.admin-row-actions button,.small-btn{border:1px solid #2b5d7b;background:#0b2942;color:#dff7ff;padding:8px 10px;border-radius:8px;cursor:pointer;font-weight:700;font-size:11px}
-.admin-row-actions button:hover,.small-btn:hover{border-color:var(--cyan)}
-.admin-login{max-width:440px;margin:8vh auto}
-.admin-login .admin-box{padding:28px}
-.admin-status{font-size:12px;color:#9bc3db;margin-top:10px;min-height:18px}
-.admin-preview{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.admin-preview img{width:78px;height:70px;object-fit:cover;border-radius:9px;border:1px solid var(--line)}
-.admin-pill{display:inline-block;padding:4px 8px;border-radius:30px;background:#0c4564;color:var(--cyan);font-size:10px;font-weight:800}
-@media(max-width:650px){.admin-grid{grid-template-columns:1fr}.admin-field.full{grid-column:auto}.admin-box{padding:16px}.admin-row{align-items:flex-start;flex-wrap:wrap}.admin-row-actions{width:100%}.admin-row-actions button{flex:1}}
-
-
-.empty-product-image{aspect-ratio:1.04;border-radius:14px;background:radial-gradient(circle at 50% 40%,#12517a,#071629 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#63e7ff;text-align:center}
-.empty-product-image span{font-size:10px;letter-spacing:3px;font-weight:900}
-.empty-product-image strong{font-size:20px}.empty-product-image small{color:#9ab2c7;font-size:11px}
-.gallery-count{font-size:10px;color:#9bdfff;text-align:right;padding-top:5px}.gallery-thumbs{display:flex;gap:7px;margin-top:8px;overflow:auto}.gallery-thumbs img{width:58px;height:50px;aspect-ratio:auto;object-fit:cover;border-radius:7px;border:1px solid var(--line)}
-
-/* Sección visual de proyectos y marcas */
-.brand-showcase{background:linear-gradient(135deg,#07182a,#0b2944);border-top:1px solid #173b59;border-bottom:1px solid #173b59}
-.brand-showcase .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
-.brand-photo{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;border-radius:20px;border:1px solid #2c5675;box-shadow:0 20px 55px #0007}
-.brand-copy h2{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:10px 0 14px}
-.brand-copy p{color:#b3c8da;max-width:560px}
-.brand-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:23px}
-.brand-logo{min-height:62px;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 8px;background:#f5f8fb;border:1px solid #dbe6ef;border-radius:11px;color:#12283c;font-weight:900;letter-spacing:-.5px;font-size:15px}
-.brand-logo small{display:block;font-size:8px;letter-spacing:1px;font-weight:700;color:#60758a}
-.brand-disclaimer{font-size:10px!important;color:#7f9ab1!important;margin-top:13px}
-.footer-legal{font-size:9px;line-height:1.55;color:#68839a;max-width:980px;margin:16px auto 0;text-align:center}
-@media(max-width:760px){.brand-showcase .wrap{grid-template-columns:1fr}.brand-photo{order:2}.brand-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-</style>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-</head>
-<body>
-<header><div class="wrap nav">
-<a class="brand" href="#inicio"><span class="brand-mark">CX</span><span>COIMBRA X STORE<small>TECNOLOGÍA · SEGURIDAD</small></span></a>
-<nav class="navlinks"><a href="#proyecto">Nuestro enfoque</a><a href="#marcas">Marcas</a><a href="#kits">Paquetes</a><a href="#pagos">Formas de pago</a><a href="#otros">Otros modelos</a><a href="#contacto">Contacto</a></nav>
-<a class="btn" href="https://wa.me/59174176688?text=Hola%20Omar,%20quiero%20informaci%C3%B3n%20sobre%20los%20kits%20de%20seguridad." target="_blank" rel="noopener">WhatsApp</a>
-</div></header>
-<main>
-<section class="hero" id="inicio"><div class="wrap">
-<div class="eyebrow">Sistemas de seguridad electrónica</div>
-<h1>Protege lo que<br><em>más importa.</em></h1>
-<p>No vendemos cámaras por separado: diseñamos proyectos de seguridad completos, con equipos, instalación y configuración. Te ayudamos a conocer la inversión desde el principio, sin sorpresas al momento de poner tu sistema en funcionamiento.</p>
-<div class="hero-actions"><a class="btn" href="#kits">Ver paquetes <span>↗</span></a><a class="btn ghost" href="https://wa.me/59174176688?text=Hola%20Omar,%20quisiera%20asesoramiento%20para%20un%20sistema%20de%20seguridad." target="_blank" rel="noopener">Solicitar asesoramiento</a></div>
-<div class="trust"><span>✦ <b>Equipos confiables</b></span><span>✦ <b>Monitoreo móvil</b></span><span>✦ <b>Asesoramiento técnico</b></span></div>
-</div></section>
-<section class="section" id="proyecto"><div class="wrap"><div class="project-value">
-<div class="eyebrow">Una solución completa, de principio a fin</div>
-<h2>No vendemos cámaras. <em>Creamos proyectos de seguridad.</em></h2>
-<p>Una cotización basada únicamente en el precio de los equipos no siempre muestra cuánto cuesta tener un sistema funcionando. También hay que considerar instalación, cableado, accesorios, configuración y puesta en marcha. En COIMBRA X STORE te ofrecemos una solución integral, pensada para tus espacios y tu presupuesto.</p>
-<div class="project-points">
-<div class="project-point"><span>01</span>Asesoramiento según tus necesidades</div><div class="project-point"><span>02</span>Equipos adecuados para cada espacio</div><div class="project-point"><span>03</span>Instalación y configuración profesional</div><div class="project-point"><span>04</span>Sistema listo para utilizar y monitorear</div>
-</div>
-<a class="btn" href="https://wa.me/59174176688?text=Hola%20Omar%2C%20quiero%20cotizar%20un%20proyecto%20completo%20de%20seguridad%20con%20equipos%20e%20instalaci%C3%B3n." target="_blank" rel="noopener">Cotiza tu proyecto completo ↗</a>
-<div class="project-note">Primero evaluamos lo que necesitas; después te presentamos una propuesta clara y completa.</div>
-</div></div></section>
-
-<section class="section brand-showcase" id="marcas"><div class="wrap">
-<div class="brand-copy"><div class="eyebrow">Tecnología para cada necesidad</div><h2>Trabajamos con marcas reconocidas en seguridad y conectividad.</h2>
-<p>Seleccionamos equipos y soluciones de diferentes fabricantes de acuerdo con las características de cada espacio, el nivel de protección requerido y el presupuesto del proyecto.</p>
-<div class="brand-logos" aria-label="Marcas de tecnología y seguridad con las que podemos trabajar">
-<div class="brand-logo">HIKVISION</div><div class="brand-logo">DAHUA</div><div class="brand-logo">UNV <small>UNIVIEW</small></div><div class="brand-logo">EZVIZ</div>
-<div class="brand-logo">imou</div><div class="brand-logo">TP-Link</div><div class="brand-logo">ZKTeco</div><div class="brand-logo">HiLook</div>
-</div>
-<p class="brand-disclaimer">Las marcas y denominaciones pertenecen a sus respectivos titulares. La disponibilidad de cada fabricante o modelo depende de los requerimientos y existencias al momento de cotizar.</p>
-</div>
-<img class="brand-photo" src="seguridad-proyecto.png" alt="Proyecto de seguridad electrónica en un edificio con cámaras de vigilancia y monitoreo" loading="lazy">
-</div></section>
-<section class="section" id="kits"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Catálogo destacado</div><h2>Paquetes de seguridad</h2><p>Opciones de 4 y 8 cámaras para hogares, tiendas, oficinas y negocios.</p></div>
-<div class="products">
-<article class="product"><div class="product-img"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MjAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgNTIwIDUwMCI+CiAgICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMwYjIzNDIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMzA5MTQiLz48L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkb21lIiB4Mj0iLjgiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZjJmZGZmIi8+PHN0b3Agb2Zmc2V0PSIuMjgiIHN0b3AtY29sb3I9IiM3Mjk4YjQiLz48c3RvcCBvZmZzZXQ9Ii43IiBzdG9wLWNvbG9yPSIjMTgzNjUwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDcxNTI1Ii8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibWV0YWwiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzI5NDk2NiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA5MTkyYiIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9Imdsb3ciPjxzdG9wIHN0b3AtY29sb3I9IiMwZWE1ZTkiIHN0b3Atb3BhY2l0eT0iLjMyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSI1MjAiIGhlaWdodD0iNTAwIiByeD0iMjYiIGZpbGw9InVybCgjYmcpIi8+PGNpcmNsZSBjeD0iMjYwIiBjeT0iMjM1IiByPSIyMzUiIGZpbGw9InVybCgjZ2xvdykiLz4KICAgIDxwYXRoIGQ9Ik0yNCA3MEg0OTYgTTI0IDM1MEg0OTYiIHN0cm9rZT0iIzFlNjU4NiIgb3BhY2l0eT0iLjM1Ii8+PHRleHQgeD0iMjYwIiB5PSI0OCIgZmlsbD0iIzVjZTdmZiIgZm9udC1zaXplPSIxNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iMyI+S0lUIDAxIMK3IDQgQ8OBTUFSQVMgRE9NTyAyIE1QPC90ZXh0PgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcwLDE1MCkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iOCIgcng9IjQzIiByeT0iMTIiIGZpbGw9IiMwNzE1MmIiIHN0cm9rZT0iIzhiZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSA1IFEtMzQgLTM0IDAgLTM4IFEzNCAtMzQgMzkgNVoiIGZpbGw9InVybCgjZG9tZSkiIHN0cm9rZT0iIzljZWNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii00IiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA4MWEzMSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItNCIgcj0iNiIgZmlsbD0iIzVlZTdmZiIvPjxwYXRoIGQ9Ik0tMjUgLTIyIFEwIC00MyAyNSAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4ZjhmZiIgb3BhY2l0eT0iLjY1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzUwLDE1MCkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iOCIgcng9IjQzIiByeT0iMTIiIGZpbGw9IiMwNzE1MmIiIHN0cm9rZT0iIzhiZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSA1IFEtMzQgLTM0IDAgLTM4IFEzNCAtMzQgMzkgNVoiIGZpbGw9InVybCgjZG9tZSkiIHN0cm9rZT0iIzljZWNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii00IiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA4MWEzMSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItNCIgcj0iNiIgZmlsbD0iIzVlZTdmZiIvPjxwYXRoIGQ9Ik0tMjUgLTIyIFEwIC00MyAyNSAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4ZjhmZiIgb3BhY2l0eT0iLjY1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcwLDI5MCkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iOCIgcng9IjQzIiByeT0iMTIiIGZpbGw9IiMwNzE1MmIiIHN0cm9rZT0iIzhiZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSA1IFEtMzQgLTM0IDAgLTM4IFEzNCAtMzQgMzkgNVoiIGZpbGw9InVybCgjZG9tZSkiIHN0cm9rZT0iIzljZWNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii00IiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA4MWEzMSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItNCIgcj0iNiIgZmlsbD0iIzVlZTdmZiIvPjxwYXRoIGQ9Ik0tMjUgLTIyIFEwIC00MyAyNSAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4ZjhmZiIgb3BhY2l0eT0iLjY1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzUwLDI5MCkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iOCIgcng9IjQzIiByeT0iMTIiIGZpbGw9IiMwNzE1MmIiIHN0cm9rZT0iIzhiZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSA1IFEtMzQgLTM0IDAgLTM4IFEzNCAtMzQgMzkgNVoiIGZpbGw9InVybCgjZG9tZSkiIHN0cm9rZT0iIzljZWNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii00IiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA4MWEzMSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItNCIgcj0iNiIgZmlsbD0iIzVlZTdmZiIvPjxwYXRoIGQ9Ik0tMjUgLTIyIFEwIC00MyAyNSAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4ZjhmZiIgb3BhY2l0eT0iLjY1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYwIDM5MCkiPjxyZWN0IHg9Ii0xMTIiIHk9Ii0yNyIgd2lkdGg9IjIyNCIgaGVpZ2h0PSI1OCIgcng9IjEyIiBmaWxsPSJ1cmwoI21ldGFsKSIgc3Ryb2tlPSIjNmRkY2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSItODgiIHk9Ii0xMiIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyNyIgcng9IjUiIGZpbGw9IiMwNzE0MjYiIHN0cm9rZT0iIzI1NTA2ZCIvPjxjaXJjbGUgY3g9IjgyIiBjeT0iMiIgcj0iNSIgZmlsbD0iIzQxZjVjNyIvPjxwYXRoIGQ9Ik0tNzUgMGg3NCIgc3Ryb2tlPSIjNDVjOWZmIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii42Ii8+PHRleHQgeD0iMCIgeT0iNTQiIGZpbGw9IiNhOGQ5ZjIiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIzIj5EVlIgwrcgRElTQ08gwrcgQ0FCTEVBRE88L3RleHQ+PC9nPjx0ZXh0IHg9IjI2MCIgeT0iNDc4IiBmaWxsPSIjN2NhNmMzIiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGxldHRlci1zcGFjaW5nPSIyIj5TRUdVUklEQUQgwrcgQ09OVFJPTCDCtyBUUkFOUVVJTElEQUQ8L3RleHQ+PC9zdmc+" alt="Ilustración de kit de cuatro cámaras domo de seguridad de 2 megapíxeles y DVR"></div><div class="product-body">
-<span class="tag">KIT 01 · 2 MP</span><h3>4 cámaras domo normales</h3><div class="sub">Sistema de videovigilancia esencial para tu hogar o negocio.</div>
-<ul class="features"><li>4 cámaras domo normales de 2 MP</li><li>DVR de 4 canales 2 MP</li><li>Disco duro</li><li>Cableado hasta 60 metros</li><li>Accesorios de conexión</li><li>Monitoreo desde el teléfono</li></ul>
-<div class="pricebox"><div class="price-line"><span>Paquete</span><strong>Bs 1.650</strong></div><div class="price-line"><span>Instalación</span><strong>Bs 300</strong></div><div class="total"><span>TOTAL CON INSTALACIÓN</span><strong>Bs 1.950</strong></div></div>
-<a class="btn green" href="https://wa.me/59174176688?text=Hola%20Omar,%20me%20interesa%20el%20KIT%2001%20de%204%20c%C3%A1maras%20por%20Bs%201.650%20(Bs%201.950%20con%20instalaci%C3%B3n)." target="_blank" rel="noopener">Consultar KIT 01 por WhatsApp</a>
-</div></article>
-<article class="product"><div class="product-img"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MjAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgNTIwIDUwMCI+CiAgICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMwYjIzNDIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMzA5MTQiLz48L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkb21lIiB4Mj0iLjgiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZjJmZGZmIi8+PHN0b3Agb2Zmc2V0PSIuMjgiIHN0b3AtY29sb3I9IiM3Mjk4YjQiLz48c3RvcCBvZmZzZXQ9Ii43IiBzdG9wLWNvbG9yPSIjMTgzNjUwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDcxNTI1Ii8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibWV0YWwiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzI5NDk2NiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA5MTkyYiIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9Imdsb3ciPjxzdG9wIHN0b3AtY29sb3I9IiMwZWE1ZTkiIHN0b3Atb3BhY2l0eT0iLjMyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSI1MjAiIGhlaWdodD0iNTAwIiByeD0iMjYiIGZpbGw9InVybCgjYmcpIi8+PGNpcmNsZSBjeD0iMjYwIiBjeT0iMjM1IiByPSIyMzUiIGZpbGw9InVybCgjZ2xvdykiLz4KICAgIDxwYXRoIGQ9Ik0yNCA3MEg0OTYgTTI0IDM1MEg0OTYiIHN0cm9rZT0iIzFlNjU4NiIgb3BhY2l0eT0iLjM1Ii8+PHRleHQgeD0iMjYwIiB5PSI0OCIgZmlsbD0iIzVjZTdmZiIgZm9udC1zaXplPSIxNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iMyI+S0lUIDAyIMK3IDQgQ8OBTUFSQVMgTUlYVEFTPC90ZXh0PgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcwLDE1MCkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iOCIgcng9IjQzIiByeT0iMTIiIGZpbGw9IiMwNzE1MmIiIHN0cm9rZT0iIzhiZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSA1IFEtMzQgLTM0IDAgLTM4IFEzNCAtMzQgMzkgNVoiIGZpbGw9InVybCgjZG9tZSkiIHN0cm9rZT0iIzljZWNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii00IiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA4MWEzMSIgc3Ryb2tlPSIjNDJmNWU2IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItNCIgcj0iNiIgZmlsbD0iIzQyZjVlNiIvPjxwYXRoIGQ9Ik0tMjIgLTIyIEwtMzEgLTI5IE0yMiAtMjIgTDMxIC0yOSIgc3Ryb2tlPSIjNDJmNWU2IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzUwLDE1MCkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iOCIgcng9IjQzIiByeT0iMTIiIGZpbGw9IiMwNzE1MmIiIHN0cm9rZT0iIzhiZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSA1IFEtMzQgLTM0IDAgLTM4IFEzNCAtMzQgMzkgNVoiIGZpbGw9InVybCgjZG9tZSkiIHN0cm9rZT0iIzljZWNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii00IiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA4MWEzMSIgc3Ryb2tlPSIjNDJmNWU2IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItNCIgcj0iNiIgZmlsbD0iIzQyZjVlNiIvPjxwYXRoIGQ9Ik0tMjIgLTIyIEwtMzEgLTI5IE0yMiAtMjIgTDMxIC0yOSIgc3Ryb2tlPSIjNDJmNWU2IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcwLDI5MCkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iOCIgcng9IjQzIiByeT0iMTIiIGZpbGw9IiMwNzE1MmIiIHN0cm9rZT0iIzhiZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSA1IFEtMzQgLTM0IDAgLTM4IFEzNCAtMzQgMzkgNVoiIGZpbGw9InVybCgjZG9tZSkiIHN0cm9rZT0iIzljZWNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii00IiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA4MWEzMSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItNCIgcj0iNiIgZmlsbD0iIzM4YmRmOCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNTAsMjkwKSI+PGVsbGlwc2UgY3g9IjAiIGN5PSI4IiByeD0iNDMiIHJ5PSIxMiIgZmlsbD0iIzA3MTUyYiIgc3Ryb2tlPSIjOGJkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDUgUS0zNCAtMzQgMCAtMzggUTM0IC0zNCAzOSA1WiIgZmlsbD0idXJsKCNkb21lKSIgc3Ryb2tlPSIjOWNlY2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTQiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDgxYTMxIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii00IiByPSI2IiBmaWxsPSIjMzhiZGY4Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MCAzOTApIj48cmVjdCB4PSItMTEyIiB5PSItMjciIHdpZHRoPSIyMjQiIGhlaWdodD0iNTgiIHJ4PSIxMiIgZmlsbD0idXJsKCNtZXRhbCkiIHN0cm9rZT0iIzZkZGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iLTg4IiB5PSItMTIiIHdpZHRoPSIxMTAiIGhlaWdodD0iMjciIHJ4PSI1IiBmaWxsPSIjMDcxNDI2IiBzdHJva2U9IiMyNTUwNmQiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjIiIHI9IjUiIGZpbGw9IiM0MWY1YzciLz48cGF0aCBkPSJNLTc1IDBoNzQiIHN0cm9rZT0iIzQ1YzlmZiIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjx0ZXh0IHg9IjAiIHk9IjU0IiBmaWxsPSIjYThkOWYyIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyI+RFZSIMK3IERJU0NPIMK3IENBQkxFQURPPC90ZXh0PjwvZz48dGV4dCB4PSIyNjAiIHk9IjQ3OCIgZmlsbD0iIzdjYTZjMyIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBsZXR0ZXItc3BhY2luZz0iMiI+U0VHVVJJREFEIMK3IENPTlRST0wgwrcgVFJBTlFVSUxJREFEPC90ZXh0Pjwvc3ZnPg==" alt="Ilustración de kit mixto con dos cámaras domo full color con audio y dos normales"></div><div class="product-body">
-<span class="tag">KIT 02 · FULL COLOR + AUDIO</span><h3>4 cámaras mixtas</h3><div class="sub">Mayor versatilidad con dos cámaras full color con audio.</div>
-<ul class="features"><li>2 cámaras domo full color con audio</li><li>2 cámaras domo normales de 2 MP</li><li>DVR de 4 canales</li><li>Disco duro</li><li>Cableado hasta 60 metros</li><li>Accesorios y monitoreo móvil</li></ul>
-<div class="pricebox"><div class="price-line"><span>Paquete</span><strong>Bs 1.900</strong></div><div class="price-line"><span>Instalación</span><strong>Bs 300</strong></div><div class="total"><span>TOTAL CON INSTALACIÓN</span><strong>Bs 2.200</strong></div></div>
-<a class="btn green" href="https://wa.me/59174176688?text=Hola%20Omar,%20me%20interesa%20el%20KIT%2002%20mixto%20por%20Bs%201.900%20(Bs%202.200%20con%20instalaci%C3%B3n)." target="_blank" rel="noopener">Consultar KIT 02 por WhatsApp</a>
-</div></article>
-
-<article class="product"><div class="product-img"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNTIwIiB2aWV3Qm94PSIwIDAgNTIwIDUwMCI+CiAgICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxMDJlNDkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMzA5MTQiLz48L2xpbmVhckdyYWRpZW50PgogICAgPHJhZGlhbEdyYWRpZW50IGlkPSJnbG93Ij48c3RvcCBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9Ii40Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkdnIiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzM1NWI3OSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA3MTQyNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgogICAgPHJlY3Qgd2lkdGg9IjUyMCIgaGVpZ2h0PSI1MDAiIHJ4PSIyNiIgZmlsbD0idXJsKCNiZykiLz48Y2lyY2xlIGN4PSIyNjAiIGN5PSIyMjUiIHI9IjIzMCIgZmlsbD0idXJsKCNnbG93KSIvPgogICAgPHBhdGggZD0iTTI0IDcwSDQ5Nk0yNCA0MzBINDk2IiBzdHJva2U9IiMxZTY1ODYiIG9wYWNpdHk9Ii40NSIvPgogICAgPHRleHQgeD0iMjYwIiB5PSI0MiIgZmlsbD0iIzVjZTdmZiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyI+S0lUIDAzIMK3IDggQ8OBTUFSQVMgwrcgMiBNUDwvdGV4dD4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNSwxMzApIj48ZWxsaXBzZSBjeT0iMTIiIHJ4PSI0MiIgcnk9IjEyIiBmaWxsPSIjMDcxODJiIiBzdHJva2U9IiM1OGRmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMzkgMTAgUS0zNCAtMzUgMCAtMzkgUTM0IC0zNSAzOSAxMFoiIGZpbGw9IiNkY2VhZjQiIHN0cm9rZT0iIzhmZWFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii0zIiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA5MjMzYiIgc3Ryb2tlPSIjMzZkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItMyIgcj0iNiIgZmlsbD0iIzUxZWFmZiIvPjxwYXRoIGQ9Ik0tMjAgLTIwTC0zMCAtMjdNMjAgLTIwTDMwIC0yNyIgc3Ryb2tlPSIjM2NkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYwLDEzMCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iI2RjZWFmNCIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MTUsMTMwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjZGNlYWY0IiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNSwyNzApIj48ZWxsaXBzZSBjeT0iMTIiIHJ4PSI0MiIgcnk9IjEyIiBmaWxsPSIjMDcxODJiIiBzdHJva2U9IiM1OGRmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMzkgMTAgUS0zNCAtMzUgMCAtMzkgUTM0IC0zNSAzOSAxMFoiIGZpbGw9IiNkY2VhZjQiIHN0cm9rZT0iIzhmZWFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii0zIiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA5MjMzYiIgc3Ryb2tlPSIjMzZkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItMyIgcj0iNiIgZmlsbD0iIzUxZWFmZiIvPjxwYXRoIGQ9Ik0tMjAgLTIwTC0zMCAtMjdNMjAgLTIwTDMwIC0yNyIgc3Ryb2tlPSIjM2NkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYwLDI3MCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iI2RjZWFmNCIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MTUsMjcwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjZGNlYWY0IiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4MCwzOTApIj48ZWxsaXBzZSBjeT0iMTIiIHJ4PSI0MiIgcnk9IjEyIiBmaWxsPSIjMDcxODJiIiBzdHJva2U9IiM1OGRmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMzkgMTAgUS0zNCAtMzUgMCAtMzkgUTM0IC0zNSAzOSAxMFoiIGZpbGw9IiNkY2VhZjQiIHN0cm9rZT0iIzhmZWFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii0zIiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA5MjMzYiIgc3Ryb2tlPSIjMzZkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItMyIgcj0iNiIgZmlsbD0iIzUxZWFmZiIvPjxwYXRoIGQ9Ik0tMjAgLTIwTC0zMCAtMjdNMjAgLTIwTDMwIC0yNyIgc3Ryb2tlPSIjM2NkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzQwLDM5MCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iI2RjZWFmNCIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MCw0NTUpIj48cmVjdCB4PSItMTA1IiB5PSItMjgiIHdpZHRoPSIyMTAiIGhlaWdodD0iNTUiIHJ4PSIxMCIgZmlsbD0idXJsKCNkdnIpIiBzdHJva2U9IiM2ZGRjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9Ii03OCIgeT0iLTEzIiB3aWR0aD0iMTA1IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzA3MTQyNiIgc3Ryb2tlPSIjMjU1MDZkIi8+PGNpcmNsZSBjeD0iNzgiIGN5PSIwIiByPSI1IiBmaWxsPSIjNDFmNWM3Ii8+PHBhdGggZD0iTS02NSAwaDcyIiBzdHJva2U9IiM0NWM5ZmYiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjciLz48L2c+CiAgICA8dGV4dCB4PSIyNjAiIHk9IjQ5MyIgZmlsbD0iIzllYzdkZiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMiI+RFZSIMK3IENBQkxFQURPIMK3IE1PTklUT1JFTyBNw5NWSUw8L3RleHQ+PC9zdmc+" alt="Ilustración del KIT 03, 8 cámaras domo normales"></div><div class="product-body">
-<span class="tag">KIT 03 · 8 CÁMARAS · 2 MP</span><h3>8 cámaras domo normales</h3><div class="sub">Cobertura ampliada para viviendas grandes, tiendas y negocios con varios ambientes.</div>
-<ul class="features"><li>8 cámaras domo normales de 2 MP</li><li>DVR de 8 canales</li><li>Disco duro para grabación</li><li>Cableado hasta 120 metros</li><li>Accesorios de conexión</li><li>Monitoreo desde el teléfono</li></ul>
-<div class="pricebox"><div class="price-line"><span>Paquete · referencial</span><strong>Bs 2,650</strong></div><div class="price-line"><span>Instalación · referencial</span><strong>Bs 450</strong></div><div class="total"><span>TOTAL REFERENCIAL</span><strong>Bs 3,100</strong></div></div>
-<a class="btn green" href="https://wa.me/59174176688?text=Hola%20Omar%2C%20me%20interesa%20el%20KIT%2003%3A%208%20c%C3%A1maras%20domo%20normales.%20%C2%BFMe%20confirmas%20disponibilidad%20y%20precio%3F" target="_blank" rel="noopener">Consultar KIT 03 por WhatsApp</a>
-</div></article>
-
-<article class="product"><div class="product-img"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNTIwIiB2aWV3Qm94PSIwIDAgNTIwIDUwMCI+CiAgICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxMDJlNDkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMzA5MTQiLz48L2xpbmVhckdyYWRpZW50PgogICAgPHJhZGlhbEdyYWRpZW50IGlkPSJnbG93Ij48c3RvcCBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9Ii40Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkdnIiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzM1NWI3OSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA3MTQyNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgogICAgPHJlY3Qgd2lkdGg9IjUyMCIgaGVpZ2h0PSI1MDAiIHJ4PSIyNiIgZmlsbD0idXJsKCNiZykiLz48Y2lyY2xlIGN4PSIyNjAiIGN5PSIyMjUiIHI9IjIzMCIgZmlsbD0idXJsKCNnbG93KSIvPgogICAgPHBhdGggZD0iTTI0IDcwSDQ5Nk0yNCA0MzBINDk2IiBzdHJva2U9IiMxZTY1ODYiIG9wYWNpdHk9Ii40NSIvPgogICAgPHRleHQgeD0iMjYwIiB5PSI0MiIgZmlsbD0iIzVjZTdmZiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyI+S0lUIDA0IMK3IDggQ8OBTUFSQVMgTUlYVEFTPC90ZXh0PgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LDEzMCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iIzM3ZTlmZiIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAsMTMwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjZGNlYWY0IiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQxNSwxMzApIj48ZWxsaXBzZSBjeT0iMTIiIHJ4PSI0MiIgcnk9IjEyIiBmaWxsPSIjMDcxODJiIiBzdHJva2U9IiM1OGRmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMzkgMTAgUS0zNCAtMzUgMCAtMzkgUTM0IC0zNSAzOSAxMFoiIGZpbGw9IiMzN2U5ZmYiIHN0cm9rZT0iIzhmZWFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii0zIiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA5MjMzYiIgc3Ryb2tlPSIjMzZkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItMyIgcj0iNiIgZmlsbD0iIzUxZWFmZiIvPjxwYXRoIGQ9Ik0tMjAgLTIwTC0zMCAtMjdNMjAgLTIwTDMwIC0yNyIgc3Ryb2tlPSIjM2NkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LDI3MCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iI2RjZWFmNCIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAsMjcwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjMzdlOWZmIiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQxNSwyNzApIj48ZWxsaXBzZSBjeT0iMTIiIHJ4PSI0MiIgcnk9IjEyIiBmaWxsPSIjMDcxODJiIiBzdHJva2U9IiM1OGRmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMzkgMTAgUS0zNCAtMzUgMCAtMzkgUTM0IC0zNSAzOSAxMFoiIGZpbGw9IiNkY2VhZjQiIHN0cm9rZT0iIzhmZWFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii0zIiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA5MjMzYiIgc3Ryb2tlPSIjMzZkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItMyIgcj0iNiIgZmlsbD0iIzUxZWFmZiIvPjxwYXRoIGQ9Ik0tMjAgLTIwTC0zMCAtMjdNMjAgLTIwTDMwIC0yNyIgc3Ryb2tlPSIjM2NkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTgwLDM5MCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iIzM3ZTlmZiIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNDAsMzkwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjZGNlYWY0IiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYwLDQ1NSkiPjxyZWN0IHg9Ii0xMDUiIHk9Ii0yOCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI1NSIgcng9IjEwIiBmaWxsPSJ1cmwoI2R2cikiIHN0cm9rZT0iIzZkZGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iLTc4IiB5PSItMTMiIHdpZHRoPSIxMDUiIGhlaWdodD0iMjQiIHJ4PSI0IiBmaWxsPSIjMDcxNDI2IiBzdHJva2U9IiMyNTUwNmQiLz48Y2lyY2xlIGN4PSI3OCIgY3k9IjAiIHI9IjUiIGZpbGw9IiM0MWY1YzciLz48cGF0aCBkPSJNLTY1IDBoNzIiIHN0cm9rZT0iIzQ1YzlmZiIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjwvZz4KICAgIDx0ZXh0IHg9IjI2MCIgeT0iNDkzIiBmaWxsPSIjOWVjN2RmIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIyIj5EVlIgwrcgQ0FCTEVBRE8gwrcgTU9OSVRPUkVPIE3Dk1ZJTDwvdGV4dD48L3N2Zz4=" alt="Ilustración del KIT 04, 8 cámaras: 4 full color + 4 normales"></div><div class="product-body">
-<span class="tag">KIT 04 · 8 CÁMARAS MIXTAS</span><h3>8 cámaras: 4 full color + 4 normales</h3><div class="sub">Combina visión a color con cámaras convencionales para cubrir diferentes áreas.</div>
-<ul class="features"><li>4 cámaras full color con audio</li><li>4 cámaras normales de 2 MP</li><li>DVR de 8 canales</li><li>Disco duro para grabación</li><li>Cableado hasta 120 metros</li><li>Accesorios y monitoreo móvil</li></ul>
-<div class="pricebox"><div class="price-line"><span>Paquete · referencial</span><strong>Bs 3,150</strong></div><div class="price-line"><span>Instalación · referencial</span><strong>Bs 450</strong></div><div class="total"><span>TOTAL REFERENCIAL</span><strong>Bs 3,600</strong></div></div>
-<a class="btn green" href="https://wa.me/59174176688?text=Hola%20Omar%2C%20me%20interesa%20el%20KIT%2004%3A%208%20c%C3%A1maras%3A%204%20full%20color%20%2B%204%20normales.%20%C2%BFMe%20confirmas%20disponibilidad%20y%20precio%3F" target="_blank" rel="noopener">Consultar KIT 04 por WhatsApp</a>
-</div></article>
-
-<article class="product"><div class="product-img"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNTIwIiB2aWV3Qm94PSIwIDAgNTIwIDUwMCI+CiAgICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxMDJlNDkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMzA5MTQiLz48L2xpbmVhckdyYWRpZW50PgogICAgPHJhZGlhbEdyYWRpZW50IGlkPSJnbG93Ij48c3RvcCBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9Ii40Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkdnIiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzM1NWI3OSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA3MTQyNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgogICAgPHJlY3Qgd2lkdGg9IjUyMCIgaGVpZ2h0PSI1MDAiIHJ4PSIyNiIgZmlsbD0idXJsKCNiZykiLz48Y2lyY2xlIGN4PSIyNjAiIGN5PSIyMjUiIHI9IjIzMCIgZmlsbD0idXJsKCNnbG93KSIvPgogICAgPHBhdGggZD0iTTI0IDcwSDQ5Nk0yNCA0MzBINDk2IiBzdHJva2U9IiMxZTY1ODYiIG9wYWNpdHk9Ii40NSIvPgogICAgPHRleHQgeD0iMjYwIiB5PSI0MiIgZmlsbD0iIzVjZTdmZiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMyI+S0lUIDA1IMK3IDggRlVMTCBDT0xPUiArIEFVRElPPC90ZXh0PgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LDEzMCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iIzM3ZTlmZiIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAsMTMwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjZGNlYWY0IiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQxNSwxMzApIj48ZWxsaXBzZSBjeT0iMTIiIHJ4PSI0MiIgcnk9IjEyIiBmaWxsPSIjMDcxODJiIiBzdHJva2U9IiM1OGRmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMzkgMTAgUS0zNCAtMzUgMCAtMzkgUTM0IC0zNSAzOSAxMFoiIGZpbGw9IiMzN2U5ZmYiIHN0cm9rZT0iIzhmZWFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii0zIiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA5MjMzYiIgc3Ryb2tlPSIjMzZkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItMyIgcj0iNiIgZmlsbD0iIzUxZWFmZiIvPjxwYXRoIGQ9Ik0tMjAgLTIwTC0zMCAtMjdNMjAgLTIwTDMwIC0yNyIgc3Ryb2tlPSIjM2NkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LDI3MCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iI2RjZWFmNCIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAsMjcwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjMzdlOWZmIiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQxNSwyNzApIj48ZWxsaXBzZSBjeT0iMTIiIHJ4PSI0MiIgcnk9IjEyIiBmaWxsPSIjMDcxODJiIiBzdHJva2U9IiM1OGRmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0tMzkgMTAgUS0zNCAtMzUgMCAtMzkgUTM0IC0zNSAzOSAxMFoiIGZpbGw9IiNkY2VhZjQiIHN0cm9rZT0iIzhmZWFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3k9Ii0zIiByeD0iMTQiIHJ5PSIxNCIgZmlsbD0iIzA5MjMzYiIgc3Ryb2tlPSIjMzZkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN5PSItMyIgcj0iNiIgZmlsbD0iIzUxZWFmZiIvPjxwYXRoIGQ9Ik0tMjAgLTIwTC0zMCAtMjdNMjAgLTIwTDMwIC0yNyIgc3Ryb2tlPSIjM2NkZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTgwLDM5MCkiPjxlbGxpcHNlIGN5PSIxMiIgcng9IjQyIiByeT0iMTIiIGZpbGw9IiMwNzE4MmIiIHN0cm9rZT0iIzU4ZGZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTS0zOSAxMCBRLTM0IC0zNSAwIC0zOSBRMzQgLTM1IDM5IDEwWiIgZmlsbD0iIzM3ZTlmZiIgc3Ryb2tlPSIjOGZlYWZmIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeT0iLTMiIHJ4PSIxNCIgcnk9IjE0IiBmaWxsPSIjMDkyMzNiIiBzdHJva2U9IiMzNmRmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3k9Ii0zIiByPSI2IiBmaWxsPSIjNTFlYWZmIi8+PHBhdGggZD0iTS0yMCAtMjBMLTMwIC0yN00yMCAtMjBMMzAgLTI3IiBzdHJva2U9IiMzY2RmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNDAsMzkwKSI+PGVsbGlwc2UgY3k9IjEyIiByeD0iNDIiIHJ5PSIxMiIgZmlsbD0iIzA3MTgyYiIgc3Ryb2tlPSIjNThkZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNLTM5IDEwIFEtMzQgLTM1IDAgLTM5IFEzNCAtMzUgMzkgMTBaIiBmaWxsPSIjZGNlYWY0IiBzdHJva2U9IiM4ZmVhZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN5PSItMyIgcng9IjE0IiByeT0iMTQiIGZpbGw9IiMwOTIzM2IiIHN0cm9rZT0iIzM2ZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeT0iLTMiIHI9IjYiIGZpbGw9IiM1MWVhZmYiLz48cGF0aCBkPSJNLTIwIC0yMEwtMzAgLTI3TTIwIC0yMEwzMCAtMjciIHN0cm9rZT0iIzNjZGZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYwLDQ1NSkiPjxyZWN0IHg9Ii0xMDUiIHk9Ii0yOCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI1NSIgcng9IjEwIiBmaWxsPSJ1cmwoI2R2cikiIHN0cm9rZT0iIzZkZGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iLTc4IiB5PSItMTMiIHdpZHRoPSIxMDUiIGhlaWdodD0iMjQiIHJ4PSI0IiBmaWxsPSIjMDcxNDI2IiBzdHJva2U9IiMyNTUwNmQiLz48Y2lyY2xlIGN4PSI3OCIgY3k9IjAiIHI9IjUiIGZpbGw9IiM0MWY1YzciLz48cGF0aCBkPSJNLTY1IDBoNzIiIHN0cm9rZT0iIzQ1YzlmZiIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjwvZz4KICAgIDx0ZXh0IHg9IjI2MCIgeT0iNDkzIiBmaWxsPSIjOWVjN2RmIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIyIj5EVlIgwrcgQ0FCTEVBRE8gwrcgTU9OSVRPUkVPIE3Dk1ZJTDwvdGV4dD48L3N2Zz4=" alt="Ilustración del KIT 05, 8 cámaras full color con audio"></div><div class="product-body">
-<span class="tag">KIT 05 · 8 FULL COLOR + AUDIO</span><h3>8 cámaras full color con audio</h3><div class="sub">Una solución avanzada para obtener imágenes a color y audio en zonas seleccionadas.</div>
-<ul class="features"><li>8 cámaras full color con audio</li><li>DVR de 8 canales compatible</li><li>Disco duro para grabación</li><li>Cableado hasta 120 metros</li><li>Accesorios de conexión</li><li>Monitoreo desde el teléfono</li></ul>
-<div class="pricebox"><div class="price-line"><span>Paquete · referencial</span><strong>Bs 3,650</strong></div><div class="price-line"><span>Instalación · referencial</span><strong>Bs 450</strong></div><div class="total"><span>TOTAL REFERENCIAL</span><strong>Bs 4,100</strong></div></div>
-<a class="btn green" href="https://wa.me/59174176688?text=Hola%20Omar%2C%20me%20interesa%20el%20KIT%2005%3A%208%20c%C3%A1maras%20full%20color%20con%20audio.%20%C2%BFMe%20confirmas%20disponibilidad%20y%20precio%3F" target="_blank" rel="noopener">Consultar KIT 05 por WhatsApp</a>
-</div></article>
-</div><p class="note" style="text-align:center;margin-top:22px">* Los precios de los KIT 03, 04 y 05 son referenciales de esta propuesta inicial. Confirmaremos y ajustaremos los importes antes de publicar la versión definitiva.</p></div></section>
-<section class="section" id="pagos"><div class="wrap"><div class="section-head"><div class="eyebrow">Compra con claridad</div><h2>Formas de pago</h2><p>Te explicamos cómo realizar el pago de tu paquete.</p></div>
-<div class="payment-grid">
-<div class="info-card"><div class="ico">▦</div><h3>QR BCP</h3><p>Podrás realizar el pago mediante QR del Banco de Crédito BCP. El QR oficial será proporcionado por Administración.</p></div>
-<div class="info-card"><div class="ico">Bs</div><h3>Pago en efectivo</h3><p>Consulta con Administración para coordinar la modalidad de pago en efectivo.</p></div>
-<div class="info-card"><div class="ico">✓</div><h3>Pago de instalación</h3><p>El costo de instalación se cancela al finalizar el trabajo técnico.</p></div>
-</div><div class="note">* No realices pagos a cuentas o códigos QR no confirmados por Administración.</div>
-</div></section>
-<section class="section" id="otros"><div class="wrap"><div class="other"><div><div class="eyebrow">Soluciones a tu medida</div><h2>¿BUSCAS OTROS MODELOS?</h2><p>Tenemos otros modelos y soluciones de seguridad que no aparecen publicados en este catálogo. Consulta con Administración para conocer las opciones disponibles.</p></div><a class="btn" href="https://wa.me/59157352315?text=Hola%20Katherine,%20quisiera%20consultar%20por%20otros%20modelos%20y%20soluciones%20de%20seguridad." target="_blank" rel="noopener">Consultar con Administración ↗</a></div></div></section>
-<section class="section" id="contacto"><div class="wrap"><div class="section-head"><div class="eyebrow">Estamos para ayudarte</div><h2>Atención comercial</h2><p>Contáctanos para consultas, asesoramiento o visitas técnicas.</p></div>
-<div class="contact-grid">
-<div class="contact-card"><div class="eyebrow">Jefatura comercial</div><h3>Omar Coimbra</h3><p>Jefe Comercial</p><div class="phone">741 766 88</div><a class="btn green" href="https://wa.me/59174176688?text=Hola%20Omar,%20quisiera%20agendar%20una%20visita%20t%C3%A9cnica." target="_blank" rel="noopener">Agendar visita técnica</a></div>
-<div class="contact-card"><div class="eyebrow">Administración</div><h3>Katherine Estremadoiro</h3><p>Consultas administrativas y otros modelos</p><div class="phone">573 523 15</div><a class="btn green" href="https://wa.me/59157352315?text=Hola%20Katherine,%20necesito%20informaci%C3%B3n%20sobre%20los%20productos." target="_blank" rel="noopener">Contactar Administración</a></div>
-</div>
-<div class="section-head" style="margin:48px 0 16px"><div class="eyebrow">Comunidad COIMBRA X</div><h2 style="font-size:24px">Síguenos en redes sociales</h2>
-<div class="socials" style="justify-content:center"><a href="https://www.facebook.com/profile.php?id=61592550702024" target="_blank" rel="noopener">Facebook 1 ↗</a><a href="https://www.facebook.com/profile.php?id=61593681965429" target="_blank" rel="noopener">Facebook 2 ↗</a><a href="https://www.tiktok.com/@soluciones_empresariale2" target="_blank" rel="noopener">TikTok ↗</a></div></div>
-</div></section>
-</main>
-
-<section class="admin-screen" id="adminScreen">
-  <div class="admin-wrap">
-    <div class="admin-top">
-      <div class="brand"><span class="brand-mark">CX</span><span>COIMBRA X STORE<small>ADMINISTRACIÓN PRIVADA</small></span></div>
-      <a class="btn ghost" href="./">← Volver a la tienda</a>
-    </div>
-    <div id="adminLogin" class="admin-login">
-      <div class="admin-box">
-        <div class="eyebrow">Acceso restringido</div>
-        <h1 style="margin:8px 0">Panel de administración</h1>
-        <p class="sub">Ingresa con el usuario autorizado de COIMBRA X STORE.</p>
-        <div class="admin-field" style="margin-top:18px"><label>Correo electrónico</label><input id="adminEmail" type="email" autocomplete="username" placeholder="admin@tudominio.com"></div>
-        <div class="admin-field" style="margin-top:12px"><label>Contraseña</label><input id="adminPassword" type="password" autocomplete="current-password" placeholder="Tu contraseña"></div>
-        <div class="admin-actions"><button class="btn" id="adminLoginBtn">Ingresar al panel</button></div>
-        <div class="admin-status" id="loginStatus"></div>
-      </div>
-    </div>
-    <div id="adminDashboard" hidden>
-      <div class="admin-top">
-        <div class="admin-title"><h1>Gestión de productos</h1><p>Publica paquetes, administra precios y sube tus propias fotografías.</p></div>
-        <div class="admin-actions"><button class="btn ghost" id="adminRefresh">Actualizar lista</button><button class="btn ghost" id="adminLogout">Cerrar sesión</button></div>
-      </div>
-      <div class="admin-box">
-        <div class="admin-top" style="margin-bottom:10px"><h2 id="formHeading">Crear nuevo producto</h2><span class="admin-pill">CATÁLOGO EN LA NUBE</span></div>
-        <form id="productForm">
-          <input type="hidden" id="productId">
-          <div class="admin-grid">
-            <div class="admin-field"><label>Nombre del paquete *</label><input id="pName" required maxlength="100" placeholder="Ej. KIT 06 · 4 cámaras full color"></div>
-            <div class="admin-field"><label>Código o categoría</label><input id="pCode" maxlength="60" placeholder="KIT 06 · 4 CÁMARAS"></div>
-            <div class="admin-field full"><label>Descripción breve</label><input id="pSubtitle" maxlength="180" placeholder="Ideal para viviendas, tiendas y oficinas"></div>
-            <div class="admin-field full"><label>Características (una por línea) *</label><textarea id="pFeatures" required placeholder="4 cámaras domo 2 MP&#10;DVR de 4 canales&#10;Disco duro&#10;Cableado y accesorios&#10;Monitoreo desde el celular"></textarea></div>
-            <div class="admin-field"><label>Precio del paquete (Bs) *</label><input id="pPackage" type="number" min="0" step="0.01" required placeholder="1650"></div>
-            <div class="admin-field"><label>Precio de instalación (Bs)</label><input id="pInstall" type="number" min="0" step="0.01" value="0"></div>
-            <div class="admin-field"><label>Orden de aparición</label><input id="pOrder" type="number" step="1" value="10"></div>
-            <div class="admin-field"><label>Visibilidad</label><select id="pPublished"><option value="true">Publicado en la tienda</option><option value="false">Borrador / oculto</option></select></div>
-            <div class="admin-field full"><label>Fotografías del producto</label><input id="pImages" type="file" accept="image/*" multiple><span class="admin-help">Puedes seleccionar varias imágenes desde tu celular o computadora. Se guardarán en el almacenamiento privado del proyecto (lectura pública para el catálogo).</span><div id="imagePreview" class="admin-preview"></div></div>
-          </div>
-          <div class="admin-actions"><button class="btn" type="submit" id="saveProductBtn">Guardar producto</button><button class="btn ghost" type="button" id="resetProductBtn">Limpiar formulario</button></div>
-          <div class="admin-status" id="formStatus"></div>
-        </form>
-      </div>
-      <div class="admin-box">
-        <h2>Productos registrados</h2>
-        <div class="admin-list" id="adminProductList"><p class="sub">Cargando productos...</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="recoveryScreen" class="admin-screen" style="display:none;min-height:100vh">
-  <div class="admin-wrap"><div class="admin-top"><div class="brand"><span class="brand-mark">CX</span><span>COIMBRA X STORE<small>RECUPERACIÓN DE ACCESO</small></span></div><a class="btn ghost" href="./">← Volver a la tienda</a></div>
-    <div class="admin-login"><div class="admin-box"><div class="eyebrow">Seguridad de la cuenta</div><h1 style="margin:8px 0">Crear nueva contraseña</h1><p class="sub">Escribe una contraseña nueva para tu cuenta de administración.</p>
-      <form id="recoveryForm"><div class="admin-field" style="margin-top:18px"><label>Nueva contraseña</label><input id="newPassword" type="password" minlength="8" autocomplete="new-password" required placeholder="Mínimo 8 caracteres"></div>
-      <div class="admin-field" style="margin-top:12px"><label>Repetir contraseña</label><input id="confirmPassword" type="password" minlength="8" autocomplete="new-password" required placeholder="Repite la nueva contraseña"></div>
-      <div class="admin-actions"><button class="btn" type="submit" id="saveNewPassword">Guardar nueva contraseña</button></div><div class="admin-status" id="recoveryStatus"></div></form>
-    </div></div>
-  </div>
-</section>
-
-<footer><div class="wrap"><div class="footer-grid">
-<div><div class="footer-brand">COIMBRA X STORE<small>TECNOLOGÍA &amp; SOLUCIONES EMPRESARIALES</small></div><p style="color:#91abc0;font-size:12px;max-width:390px">No vendemos cámaras. Creamos soluciones de seguridad completas para proteger lo que más importa.</p></div>
-<div class="footer-address"><strong>Oficinas administrativas</strong>Barrio Sirari, calle Las Begonias,<br>3er anillo externo.</div>
-</div><p class="footer-legal">Las oficinas administrativas están destinadas exclusivamente a la atención de pagos y a la coordinación y programación de compras e instalaciones. Por motivos de seguridad y control logístico, los equipos y materiales permanecerán resguardados en nuestro almacén y serán liberados para su entrega o instalación una vez confirmado el pago total del servicio contratado.</p><div class="footer-bottom">© <span id="year"></span> COIMBRA X STORE · Seguridad electrónica para hogares y negocios. <a class="admin-entry" href="?admin=1">Acceso administración</a></div></div></footer>
-<div class="mobilebar"><a href="#kits"><strong>▦</strong>Kits</a><a href="https://wa.me/59174176688?text=Hola%20Omar,%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener"><strong>◉</strong>WhatsApp</a><a href="#contacto"><strong>＋</strong>Contacto</a></div>
-
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-
-/*
-  CONFIGURACIÓN: reemplaza estos dos valores por los datos del proyecto
-  Supabase EXCLUSIVO de COIMBRA X STORE. Nunca pegues aquí la service_role key.
-*/
-const SUPABASE_URL = "https://dvphykgjvljqwmogonee.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_1nspsmK8innKmEBA6ljcPg_vZ6OcwKv";
-const STORE_BUCKET = "store-products";
-const isConfigured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("PEGA_AQUI") && SUPABASE_ANON_KEY.length > 30 && !SUPABASE_ANON_KEY.includes("PEGA_AQUI");
-const sb = isConfigured && window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
-
-const money = n => "Bs " + Number(n || 0).toLocaleString("es-BO", {minimumFractionDigits:0, maximumFractionDigits:2});
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const adminMode = new URLSearchParams(location.search).get("admin") === "1";
-const mainEl = document.querySelector("main"), footerEl = document.querySelector("footer"), mobileEl = document.querySelector(".mobilebar");
-const adminScreen = document.getElementById("adminScreen");
-if (adminMode) {
-  mainEl.style.display = "none"; footerEl.style.display = "none"; if(mobileEl) mobileEl.style.display="none";
-  adminScreen.style.display = "block";
+/* DISEÑO COIMBRA X STORE */
+.project-value {
+  padding: 35px;
+  border: 1px solid #245477;
+  border-radius: 22px;
+  background: linear-gradient(135deg,#0c2944,#071426);
+  box-shadow: 0 18px 45px #0005;
 }
-
-const recoveryScreen = document.getElementById("recoveryScreen");
-const isRecoveryLink = new URLSearchParams(location.hash.replace(/^#/, "")).get("type") === "recovery";
-if (isRecoveryLink) {
-  recoveryScreen.style.display = "block";
-  if (adminScreen) adminScreen.style.display = "none";
-  if (mainEl) mainEl.style.display = "none";
-  if (footerEl) footerEl.style.display = "none";
-  if (mobileEl) mobileEl.style.display = "none";
+.project-value h2 {
+  font-size: clamp(27px,4vw,40px);
+  line-height: 1.15;
+  margin: 12px 0;
 }
-if (sb) sb.auth.onAuthStateChange((event) => {
-  if (event === "PASSWORD_RECOVERY" && recoveryScreen) {
-    recoveryScreen.style.display = "block";
-    if (adminScreen) adminScreen.style.display = "none";
-    if (mainEl) mainEl.style.display = "none";
-    if (footerEl) footerEl.style.display = "none";
-    if (mobileEl) mobileEl.style.display = "none";
-  }
-});
-
-function productCard(p) {
-  const imgs = Array.isArray(p.image_urls) ? p.image_urls : [];
-  const image = imgs[0] || "";
-  const features = Array.isArray(p.features) ? p.features : [];
-  const total = Number(p.package_price || 0) + Number(p.installation_price || 0);
-  const msg = encodeURIComponent("Hola Omar, me interesa " + p.name + ". ¿Me confirmas disponibilidad y precio?");
-  const imgHtml = image
-    ? `<img src="${esc(image)}" alt="${esc(p.name)}" loading="lazy">${imgs.length>1?`<div class="gallery-thumbs">${imgs.slice(1).map(u=>`<img src="${esc(u)}" alt="Fotografía adicional de ${esc(p.name)}" loading="lazy">`).join("")}</div>`:""}`
-    : `<div class="empty-product-image"><span>COIMBRA X STORE</span><strong>Imagen del producto</strong><small>Fotografía próximamente</small></div>`;
-  return `<article class="product"><div class="product-img">${imgHtml}${imgs.length>1?`<div class="gallery-count">${imgs.length} fotografías</div>`:""}</div><div class="product-body">
-    <span class="tag">${esc(p.code || "SEGURIDAD ELECTRÓNICA")}</span><h3>${esc(p.name)}</h3><div class="sub">${esc(p.subtitle || "")}</div>
-    <ul class="features">${features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
-    <div class="pricebox"><div class="price-line"><span>Paquete</span><strong>${money(p.package_price)}</strong></div><div class="price-line"><span>Instalación</span><strong>${money(p.installation_price)}</strong></div><div class="total"><span>TOTAL</span><strong>${money(total)}</strong></div></div>
-    <a class="btn green" href="https://wa.me/59174176688?text=${msg}" target="_blank" rel="noopener">Consultar por WhatsApp</a></div></article>`;
+.project-value h2 em {
+  color: #48e5ff;
+  font-style: normal;
 }
-async function loadPublicProducts() {
-  if(!sb) return;
-  const {data,error}=await sb.from("store_products").select("*").eq("published",true).order("sort_order",{ascending:true}).order("created_at",{ascending:false});
-  if(error){console.warn("No se pudo cargar el catálogo en la nube:",error.message);return;}
-  const container=document.querySelector("#kits .products");
-  if(container && data){container.innerHTML=data.length?data.map(productCard).join(""):'<p class="sub">Pronto publicaremos nuevos paquetes.</p>';}
+.project-value p {
+  color: #b3c8da;
+  max-width: 850px;
 }
-loadPublicProducts();
-// Escucha cambios publicados para refrescar el catálogo abierto en tiempo real.
-if(sb){
-  sb.channel("coimbra-store-public-catalog")
-    .on("postgres_changes",{event:"*",schema:"public",table:"store_products"},()=>loadPublicProducts())
-    .subscribe();
+.project-points {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  margin: 25px 0;
 }
-
-const $ = id => document.getElementById(id);
-let currentUser = null, existingImages = [], selectedFiles = [];
-function setStatus(id,msg){$(id).textContent=msg;}
-function resetForm(){
-  $("productForm").reset();$("productId").value="";$("pInstall").value="0";$("pOrder").value="10";$("pPublished").value="true";
-  existingImages=[];selectedFiles=[];$("imagePreview").innerHTML="";$("formHeading").textContent="Crear nuevo producto";$("saveProductBtn").textContent="Guardar producto";
-  setStatus("formStatus","");
+.project-point {
+  padding: 15px;
+  border: 1px solid #245477;
+  border-radius: 12px;
+  background: #091d31;
+  color: #eaf7ff;
+  font-size: 13px;
 }
-function previewImages(){
-  const box=$("imagePreview");box.innerHTML="";
-  existingImages.forEach(url=>{const im=document.createElement("img");im.src=url;box.appendChild(im);});
-  selectedFiles.forEach(file=>{const im=document.createElement("img");im.src=URL.createObjectURL(file);box.appendChild(im);});
+.project-point span {
+  color: #48e5ff;
+  font-weight: 900;
+  margin-right: 10px;
 }
-async function refreshAdminProducts(){
-  if(!sb || !currentUser)return;
-  const {data,error}=await sb.from("store_products").select("*").order("sort_order",{ascending:true}).order("created_at",{ascending:false});
-  if(error){$("adminProductList").innerHTML=`<p class="sub">Error: ${esc(error.message)}</p>`;return;}
-  $("adminProductList").innerHTML=data.length?data.map(p=>{
-    const im=(p.image_urls||[])[0]||"";
-    return `<div class="admin-row"><img src="${esc(im)}" alt="" onerror="this.style.visibility='hidden'"><div class="admin-row-main"><strong>${esc(p.name)}</strong><small>${money(p.package_price)} + instalación ${money(p.installation_price)} · ${p.published?"Publicado":"Borrador"}</small></div><div class="admin-row-actions"><button data-edit="${p.id}">Editar</button><button data-toggle="${p.id}" data-published="${p.published}">${p.published?"Ocultar":"Publicar"}</button><button data-delete="${p.id}">Eliminar</button></div></div>`;
-  }).join(""):'<p class="sub">Todavía no hay productos. Crea el primero con el formulario.</p>';
+.project-note {
+  color: #86a9c2;
+  font-size: 11px;
+  margin-top: 15px;
 }
-async function checkAdmin(){
-  if(!sb){$("adminLogin").innerHTML='<div class="admin-box"><h2>Falta conectar la nube</h2><p class="sub">El panel está preparado, pero todavía debes conectar el proyecto Supabase exclusivo de COIMBRA X STORE. Sigue la guía incluida en los archivos de instalación y configura la URL y la clave pública.</p></div>';return;}
-  const {data:{session}}=await sb.auth.getSession();
-  if(session){currentUser=session.user;await showDashboard();} 
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  text-align: left;
+  align-items: center;
 }
-async function showDashboard(){
-  const {data,error}=await sb.from("store_admins").select("user_id").eq("user_id",currentUser.id).maybeSingle();
-  if(error || !data){await sb.auth.signOut();currentUser=null;setStatus("loginStatus","Este usuario no está autorizado como administrador.");return;}
-  $("adminLogin").hidden=true;$("adminDashboard").hidden=false;await refreshAdminProducts();
+.footer-brand {
+  color: #fff;
+  font-weight: 900;
+  letter-spacing: 2px;
 }
-if(adminMode && sb){checkAdmin();}
-if ($("recoveryForm")) {
-  $("recoveryForm").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const password = $("newPassword").value;
-    const confirmation = $("confirmPassword").value;
-    if (password.length < 8) { setStatus("recoveryStatus", "La contraseña debe tener al menos 8 caracteres."); return; }
-    if (password !== confirmation) { setStatus("recoveryStatus", "Las contraseñas no coinciden."); return; }
-    const button = $("saveNewPassword"); button.disabled = true;
-    setStatus("recoveryStatus", "Guardando nueva contraseña...");
-    try {
-      const { error } = await sb.auth.updateUser({ password });
-      if (error) throw error;
-      setStatus("recoveryStatus", "Contraseña actualizada. Ahora puedes ingresar al panel de administración.");
-      history.replaceState(null, "", location.pathname);
-      setTimeout(() => { location.href = location.pathname + "?admin=1"; }, 1200);
-    } catch (err) {
-      setStatus("recoveryStatus", "No se pudo actualizar: " + (err.message || "Intenta solicitar un nuevo correo de recuperación."));
-    } finally { button.disabled = false; }
-  });
+.footer-brand small {
+  display: block;
+  color: #48e5ff;
+  font-size: 9px;
+  letter-spacing: 2px;
 }
-
-$("adminLoginBtn").addEventListener("click",async()=>{
-  if(!sb){setStatus("loginStatus","Primero configura la conexión Supabase en el archivo.");return;}
-  setStatus("loginStatus","Verificando acceso...");
-  const {data,error}=await sb.auth.signInWithPassword({email:$("adminEmail").value,password:$("adminPassword").value});
-  if(error){setStatus("loginStatus","No se pudo iniciar sesión. Revisa tu correo y contraseña.");return;}
-  currentUser=data.user;await showDashboard();
-});
-$("adminLogout").addEventListener("click",async()=>{if(sb)await sb.auth.signOut();location.href="./";});
-$("adminRefresh").addEventListener("click",refreshAdminProducts);
-$("resetProductBtn").addEventListener("click",resetForm);
-$("pImages").addEventListener("change",e=>{selectedFiles=[...e.target.files];previewImages();});
-$("productForm").addEventListener("submit",async e=>{
-  e.preventDefault();if(!sb||!currentUser)return;
-  const btn=$("saveProductBtn");btn.disabled=true;setStatus("formStatus","Guardando producto y fotografías...");
-  try{
-    const id=$("productId").value || crypto.randomUUID();
-    const uploaded=[];
-    for(const file of selectedFiles){
-      if(!file.type.startsWith("image/"))throw new Error("Solo puedes subir archivos de imagen.");
-      if(file.size>8*1024*1024)throw new Error("Cada imagen debe pesar máximo 8 MB.");
-      const safeName=file.name.normalize("NFKD").replace(/[^a-zA-Z0-9._-]/g,"-");
-      const filePath=`${id}/${Date.now()}-${crypto.randomUUID()}-${safeName}`;
-      const {error:upErr}=await sb.storage.from(STORE_BUCKET).upload(filePath,file,{cacheControl:"3600",upsert:false,contentType:file.type});
-      if(upErr)throw upErr;
-      const {data:pub}=sb.storage.from(STORE_BUCKET).getPublicUrl(filePath);uploaded.push(pub.publicUrl);
-    }
-    const payload={
-      id,name:$("pName").value.trim(),code:$("pCode").value.trim(),subtitle:$("pSubtitle").value.trim(),
-      features:$("pFeatures").value.split("\n").map(x=>x.trim()).filter(Boolean),
-      package_price:Number($("pPackage").value),installation_price:Number($("pInstall").value||0),
-      sort_order:Number($("pOrder").value||10),published:$("pPublished").value==="true",
-      image_urls:[...existingImages,...uploaded]
-    };
-    const {error}=await sb.from("store_products").upsert(payload);
-    if(error)throw error;
-    setStatus("formStatus","Producto guardado correctamente. El catálogo público se actualizará automáticamente.");
-    resetForm();await refreshAdminProducts();
-  }catch(err){setStatus("formStatus","No se pudo guardar: "+(err.message||"Error inesperado"));}
-  finally{btn.disabled=false;}
-});
-$("adminProductList").addEventListener("click",async e=>{
-  const edit=e.target.closest("[data-edit]"),del=e.target.closest("[data-delete]"),toggle=e.target.closest("[data-toggle]");
-  if(edit){
-    const {data:p,error}=await sb.from("store_products").select("*").eq("id",edit.dataset.edit).single();if(error)return;
-    $("productId").value=p.id;$("pName").value=p.name;$("pCode").value=p.code||"";$("pSubtitle").value=p.subtitle||"";
-    $("pFeatures").value=(p.features||[]).join("\n");$("pPackage").value=p.package_price;$("pInstall").value=p.installation_price;
-    $("pOrder").value=p.sort_order;$("pPublished").value=String(p.published);existingImages=p.image_urls||[];selectedFiles=[];
-    $("pImages").value="";previewImages();$("formHeading").textContent="Editar producto";$("saveProductBtn").textContent="Guardar cambios";
-    window.scrollTo({top:0,behavior:"smooth"});
-  }
-  if(toggle){
-    const next=toggle.dataset.published!=="true";
-    const {error}=await sb.from("store_products").update({published:next}).eq("id",toggle.dataset.toggle);
-    if(error)alert("No se pudo cambiar la visibilidad: "+error.message);else await refreshAdminProducts();
-  }
-  if(del && confirm("¿Eliminar este producto del catálogo?")){
-    const {error}=await sb.from("store_products").delete().eq("id",del.dataset.delete);
-    if(error)alert("No se pudo eliminar: "+error.message);else await refreshAdminProducts();
-  }
-});
-</script>
-
-</body></html>
+.footer-address {
+  color: #91abc0;
+  font-size: 12px;
+}
+.footer-address strong {
+  display: block;
+  color: #48e5ff;
+  margin-bottom: 5px;
+}
+.footer-legal {
+  font-size: 9px;
+  line-height: 1.6;
+  color: #7895ad;
+  max-width: 980px;
+  margin: 20px auto 0;
+  text-align: center;
+}
+.footer-bottom {
+  border-top: 1px solid #173b59;
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 10px;
+  color: #7895ad;
+}
+.brand-showcase {
+  background: linear-gradient(135deg,#07182a,#0b2944);
+  border-top: 1px solid #173b59;
+  border-bottom: 1px solid #173b59;
+}
+.brand-showcase .wrap {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 30px;
+  align-items: center;
+}
+.brand-photo {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 1px solid #245477;
+}
+.brand-logos {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+.brand-logo {
+  background: #f5f8fb;
+  color: #12283c;
+  border-radius: 10px;
+  padding: 15px 5px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 900;
+}
+.brand-logo small {
+  display: block;
+  font-size: 8px;
+}
+.brand-disclaimer {
+  font-size: 10px !important;
+  color: #7895ad !important;
+}
+@media(max-width:760px) {
+  .project-points { grid-template-columns: 1fr; }
+  .brand-showcase .wrap { grid-template-columns: 1fr; }
+  .brand-logos { grid-template-columns: repeat(2,1fr); }
+  .footer-grid { grid-template-columns: 1fr; text-align: center; }
+  .project-value { padding: 22px; }
+}
