@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>COIMBRA X STORE | Tecnología y Seguridad</title>
+  <meta name="description" content="COIMBRA X STORE: tecnología, cámaras de seguridad, domótica y soluciones inteligentes.">
+  <style>
+    :root {
+      --bg: #07111f;
+      --panel: #101f32;
+      --blue: #168cff;
+      --cyan: #35d8e8;
+      --white: #f4f8ff;
+      --muted: #a8b8ca;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 7%;
+      border-bottom: 1px solid #20344c;
+      position: sticky;
+      top: 0;
+      background: #07111fee;
+      z-index: 10;
+    }
+
+    .logo { font-size: 23px; font-weight: 900; letter-spacing: 2px; }
+    .logo span { color: var(--cyan); }
+
+    nav { display: flex; gap: 24px; }
+    nav a { color: var(--white); text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--cyan); }
+
+    .hero {
+      padding: 100px 7%;
+      text-align: center;
+      background: radial-gradient(ellipse at top, #123e69 0%, #07111f 65%);
+    }
+
+    .tag {
+      color: var(--cyan);
+      font-size: 12px;
+      letter-spacing: 4px;
+      font-weight: bold;
+    }
+
+    h1 { font-size: clamp(38px, 7vw, 70px); line-height: 1.1; margin: 22px 0; }
+    h1 span { color: var(--cyan); }
+    .hero p { color: var(--muted); max-width: 650px; margin: auto; }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--blue), var(--cyan));
+      color: #04111d;
+      padding: 13px 28px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+
+    section { padding: 70px 7%; }
+    .section-title { text-align: center; font-size: 32px; margin-bottom: 12px; }
+    .section-subtitle { text-align: center; color: var(--muted); margin-bottom: 38px; }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 20px;
+    }
+
+    .category {
+      background: var(--panel);
+      padding: 30px 20px;
+      border: 1px solid #243a52;
+      border-radius: 12px;
+      text-align: center;
+      transition: .2s;
+    }
+
+    .category:hover { border-color: var(--cyan); transform: translateY(-4px); }
+    .category .emoji { font-size: 38px; margin-bottom: 12px; }
+    .category h3 { margin-bottom: 8px; }
+    .category p { color: var(--muted); font-size: 13px; }
+
+    .about {
+      background: #0c1b2d;
+      text-align: center;
+    }
+
+    .about p { max-width: 720px; margin: auto; color: var(--muted); }
+
+    footer {
+      text-align: center;
+      padding: 28px 7%;
+      color: var(--muted);
+      border-top: 1px solid #20344c;
+      font-size: 13px;
+    }
+
+    @media(max-width: 650px) {
+      header { flex-direction: column; gap: 12px; }
+      nav { gap: 15px; flex-wrap: wrap; justify-content: center; }
+      .hero { padding: 75px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">COIMBRA <span>X</span> STORE</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#categorias">Tienda</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="tag">TECNOLOGÍA · SEGURIDAD · INNOVACIÓN</div>
+      <h1>El futuro está<br>en tus <span>manos.</span></h1>
+      <p>
+        Descubre soluciones inteligentes para proteger, conectar y
+        transformar tu hogar y tu empresa.
+      </p>
+      <a class="btn" href="#categorias">EXPLORAR TIENDA</a>
+    </section>
+
+    <section id="categorias">
+      <h2 class="section-title">Nuestras categorías</h2>
+      <p class="section-subtitle">Tecnología diseñada para un mundo más inteligente.</p>
+
+      <div class="categories">
+        <article class="category">
+          <div class="emoji">📹</div>
+          <h3>Cámaras de seguridad</h3>
+          <p>Vigilancia inteligente para tu hogar y negocio.</p>
+        </article>
+        <article class="category">
+          <div class="emoji">🎥</div>
+          <h3>DVR y grabadores</h3>
+          <p>Control y almacenamiento de tus cámaras.</p>
+        </article>
+        <article class="category">
+          <div class="emoji">💾</div>
+          <h3>Discos y almacenamiento</h3>
+          <p>Capacidad y rendimiento para tus sistemas.</p>
+        </article>
+        <article class="category">
+          <div class="emoji">🏠</div>
+          <h3>Domótica</h3>
+          <p>Automatización y control inteligente.</p>
+        </article>
+        <article class="category">
+          <div class="emoji">🚨</div>
+          <h3>Alarmas</h3>
+          <p>Protección adicional para tus espacios.</p>
+        </article>
+        <article class="category">
+          <div class="emoji">🔌</div>
+          <h3>Accesorios</h3>
+          <p>Complementos para tus instalaciones.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="nosotros">
+      <h2 class="section-title">Tecnología con visión de futuro</h2>
+      <p>
+        COIMBRA X STORE nace para acercar tecnología, seguridad y
+        soluciones inteligentes a personas y empresas.
+        Nuestro compromiso es ofrecer productos y atención de calidad.
+      </p>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <p><strong>COIMBRA X STORE</strong> · Tecnología y soluciones inteligentes</p>
+    <p>Santa Cruz de la Sierra, Bolivia</p>
+    <p>© 2026 COIMBRA X. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
