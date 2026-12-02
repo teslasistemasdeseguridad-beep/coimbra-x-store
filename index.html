@@ -5,485 +5,225 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#071426">
-  <meta name="description" content="COIMBRA X STORE. Tecnología, soluciones y productos para tu empresa y hogar.">
-  <title>COIMBRA X STORE | Tecnología y Soluciones</title>
-
+  <title>COIMBRA X STORE | Seguridad y Tecnología</title>
+  <meta name="description" content="Catálogo de paquetes de cámaras de seguridad COIMBRA X.">
   <style>
     :root {
       --bg: #071426;
-      --panel: #102744;
-      --blue: #168bff;
-      --cyan: #54d5ff;
-      --white: #ffffff;
-      --muted: #a9bbd0;
+      --panel: #10243c;
+      --blue: #168cff;
+      --cyan: #54d7ff;
+      --white: #f5f9ff;
+      --muted: #b6c5d8;
+      --green: #20c997;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
       background: var(--bg);
       color: var(--white);
-      line-height: 1.6;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
     }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
     header {
-      background: rgba(7, 20, 38, .96);
-      border-bottom: 1px solid rgba(84, 213, 255, .2);
-      padding: 17px 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      backdrop-filter: blur(12px);
+      padding: 28px 18px;
+      text-align: center;
+      background: linear-gradient(135deg,#071426,#123d69);
+      border-bottom: 1px solid #1b4d78;
     }
-
     .logo {
-      font-size: 23px;
+      font-size: 30px;
       font-weight: 900;
-      letter-spacing: 1px;
+      letter-spacing: 3px;
     }
-
-    .logo span {
-      color: var(--cyan);
-    }
-
-    nav {
-      display: flex;
-      gap: 22px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    nav a:hover {
-      color: var(--cyan);
-    }
-
-    .hero {
-      min-height: 420px;
-      padding: 85px 7%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at 50% 20%, #174c79 0%, transparent 60%),
-        linear-gradient(135deg, #071426, #102744);
-    }
-
-    .hero h1 {
-      font-size: clamp(38px, 7vw, 66px);
-      line-height: 1.1;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 span {
-      color: var(--cyan);
-    }
-
-    .hero p {
-      max-width: 650px;
-      color: var(--muted);
-      font-size: 18px;
-      margin-bottom: 28px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: linear-gradient(90deg, var(--blue), var(--cyan));
-      color: #061426;
-      font-weight: 900;
-      padding: 13px 25px;
-      border-radius: 8px;
-      transition: .2s;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 25px #168bff55;
-    }
-
-    section {
-      padding: 65px 7%;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: var(--muted);
-      margin-bottom: 35px;
-    }
-
+    .logo span { color: var(--cyan); }
+    header p { color: var(--muted); margin-bottom: 0; }
+    main { max-width: 1050px; margin: auto; padding: 25px 16px; }
+    h2 { color: var(--cyan); text-align: center; margin-bottom: 22px; }
     .products {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fit,minmax(270px,1fr));
       gap: 22px;
     }
-
     .product {
       background: var(--panel);
-      border: 1px solid #294768;
-      border-radius: 13px;
-      padding: 18px;
+      border: 1px solid #244568;
+      border-radius: 16px;
       overflow: hidden;
-      transition: .2s;
+      box-shadow: 0 8px 25px #0004;
     }
-
-    .product:hover {
-      transform: translateY(-5px);
-      border-color: var(--cyan);
-    }
-
     .product img {
-      width: 100%;
-      height: 190px;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 8px;
-      margin-bottom: 14px;
-    }
-
-    .product h3 {
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
-
-    .product p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 10px;
-    }
-
-    .price {
-      color: var(--cyan);
-      font-size: 21px;
-      font-weight: 900;
-      margin-bottom: 14px;
-    }
-
-    .product .btn {
-      width: 100%;
-      text-align: center;
-    }
-
-    .empty {
-      text-align: center;
-      color: var(--muted);
-      padding: 35px 15px;
-      grid-column: 1 / -1;
-    }
-
-    .about {
-      background: #0b1c32;
-      text-align: center;
-    }
-
-    .about p {
-      max-width: 750px;
-      margin: 15px auto 0;
-      color: var(--muted);
-    }
-
-    .contact-card {
-      max-width: 680px;
-      margin: 30px auto 0;
-      padding: 30px;
-      background: var(--panel);
-      border: 1px solid #294768;
-      border-radius: 15px;
-      text-align: center;
-    }
-
-    .contact-card h3 {
-      font-size: 25px;
-      margin-bottom: 5px;
-    }
-
-    .role {
-      display: inline-block;
-      margin: 12px 0;
-      padding: 6px 15px;
-      border-radius: 30px;
-      background: #168bff22;
-      color: var(--cyan);
-      font-size: 13px;
-      font-weight: bold;
-    }
-
-    .phone {
       display: block;
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: contain;
+      background: #0b1a2b;
+    }
+    .content { padding: 19px; }
+    .tag {
       color: var(--cyan);
-      font-size: 28px;
-      font-weight: 900;
-      margin: 8px 0 20px;
-    }
-
-    .socials {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 22px;
-    }
-
-    .social {
-      display: inline-block;
-      padding: 11px 18px;
-      border-radius: 8px;
-      background: #1b3b5e;
-      border: 1px solid #315b80;
+      font-size: 12px;
       font-weight: bold;
-      font-size: 14px;
+      letter-spacing: 1px;
     }
-
-    .social:hover {
+    h3 { margin: 7px 0 12px; font-size: 21px; }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin: 7px 0; }
+    .price {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--green);
+      margin-top: 15px;
+    }
+    .detail { color: var(--muted); font-size: 14px; }
+    .total {
+      padding: 12px;
+      margin-top: 12px;
+      background: #092e37;
+      border-radius: 9px;
+      color: #8fffe0;
+      font-weight: bold;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px;
+      border-radius: 9px;
       background: var(--blue);
       color: white;
+      font-weight: bold;
+      margin-top: 16px;
     }
-
-    footer {
-      padding: 30px 7%;
-      text-align: center;
-      background: #050e1a;
-      color: var(--muted);
-      font-size: 13px;
+    .btn:hover { background: #0875d8; }
+    .info {
+      background: var(--panel);
+      border: 1px solid #244568;
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 25px;
     }
-
-    footer strong {
+    .info h3 { color: var(--cyan); }
+    .info p { color: var(--muted); }
+    .qr {
+      display: block;
+      width: min(260px,100%);
+      margin: 15px auto;
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .social {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .social a {
       color: var(--cyan);
+      text-decoration: none;
+      border: 1px solid #315779;
+      padding: 10px 14px;
+      border-radius: 8px;
     }
-
-    @media (max-width: 650px) {
-      header {
-        flex-direction: column;
-      }
-
-      nav {
-        justify-content: center;
-        gap: 15px;
-      }
-
-      .hero {
-        padding: 65px 6%;
-      }
-
-      section {
-        padding: 50px 6%;
-      }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 25px 15px;
+      border-top: 1px solid #244568;
+      margin-top: 30px;
+      font-size: 13px;
     }
   </style>
 </head>
-
 <body>
+<header>
+  <div class="logo">COIMBRA <span>X</span> STORE</div>
+  <p>Seguridad electrónica · Tecnología · Protección para tu hogar y negocio</p>
+</header>
 
-  <header>
-    <a class="logo" href="#inicio">COIMBRA <span>X STORE</span></a>
+<main>
+  <h2>NUESTROS PAQUETES DE SEGURIDAD</h2>
 
-    <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#productos">Productos</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <h1>BIENVENIDO A<br><span>COIMBRA X STORE</span></h1>
-      <p>
-        Tecnología, innovación y soluciones para tu hogar y empresa.
-        Descubre nuestros productos y promociones.
-      </p>
-      <a class="btn" href="#productos">EXPLORAR PRODUCTOS</a>
-    </section>
-
-    <section id="productos">
-      <h2 class="section-title">Nuestros productos</h2>
-      <p class="section-subtitle">
-        Conoce nuestro catálogo y encuentra lo que necesitas.
-      </p>
-
-      <div class="products" id="product-list">
-        <div class="empty">Cargando productos...</div>
+  <section class="products">
+    <article class="product">
+      <img src="images/kit-4-camaras.png" alt="Kit de cuatro cámaras domo normales de 2 megapíxeles">
+      <div class="content">
+        <div class="tag">KIT 01 · SEGURIDAD ESENCIAL</div>
+        <h3>Kit de 4 cámaras de seguridad 2 MP</h3>
+        <ul>
+          <li>4 cámaras domo normales de 2 MP</li>
+          <li>DVR de 4 canales 2 MP</li>
+          <li>Disco duro</li>
+          <li>Cableado hasta 60 metros</li>
+          <li>Accesorios de conexión</li>
+          <li>Monitoreo desde tu teléfono</li>
+        </ul>
+        <div class="price">Bs 1.650</div>
+        <div class="detail">Precio del paquete, sin instalación.</div>
+        <div class="total">Instalación: Bs 300<br>Total con instalación: Bs 1.950</div>
+        <a class="btn" href="https://wa.me/59157352315?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20Kit%20de%204%20c%C3%A1maras%20de%20Bs%201650" target="_blank">CONSULTAR POR WHATSAPP</a>
       </div>
-    </section>
+    </article>
 
-    <section class="about" id="nosotros">
-      <h2 class="section-title">Sobre COIMBRA X</h2>
-      <p>
-        Somos una marca enfocada en ofrecer tecnología, productos y
-        soluciones para nuestros clientes. Trabajamos para conectar
-        innovación, calidad y atención personalizada en un solo lugar.
-      </p>
-    </section>
-
-    <section id="contacto">
-      <h2 class="section-title">Contáctanos</h2>
-      <p class="section-subtitle">
-        Estamos listos para atenderte.
-      </p>
-
-      <div class="contact-card">
-        <h3>Katherine Estremadoiro</h3>
-        <span class="role">ADMINISTRADORA COIMBRA X</span>
-
-        <a class="phone" href="tel:+59157352315">
-          57352315
-        </a>
-
-        <a class="btn"
-           href="https://wa.me/59157352315"
-           target="_blank"
-           rel="noopener">
-          HABLAR POR WHATSAPP
-        </a>
-
-        <h3 style="font-size:19px; margin-top:30px;">
-          Síguenos en nuestras redes sociales
-        </h3>
-
-        <div class="socials">
-          <a class="social"
-             href="https://www.facebook.com/profile.php?id=61592550702024"
-             target="_blank" rel="noopener">
-            Facebook 1
-          </a>
-
-          <a class="social"
-             href="https://www.facebook.com/profile.php?id=61593681965429"
-             target="_blank" rel="noopener">
-            Facebook 2
-          </a>
-
-          <a class="social"
-             href="https://www.tiktok.com/@soluciones_empresariale2"
-             target="_blank" rel="noopener">
-            TikTok
-          </a>
-        </div>
+    <article class="product">
+      <img src="images/kit-mixto.png" alt="Kit mixto de cámaras full color con audio y cámaras normales">
+      <div class="content">
+        <div class="tag">KIT 02 · FULL COLOR + AUDIO</div>
+        <h3>Kit de 4 cámaras mixtas</h3>
+        <ul>
+          <li>2 cámaras domo full color con audio</li>
+          <li>2 cámaras domo normales de 2 MP</li>
+          <li>DVR de 4 canales</li>
+          <li>Disco duro</li>
+          <li>Cableado hasta 60 metros</li>
+          <li>Accesorios de conexión</li>
+          <li>Monitoreo desde tu teléfono</li>
+        </ul>
+        <div class="price">Bs 1.900</div>
+        <div class="detail">Precio del paquete, sin instalación.</div>
+        <div class="total">Instalación: Bs 300<br>Total con instalación: Bs 2.200</div>
+        <a class="btn" href="https://wa.me/59157352315?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20Kit%20mixto%20de%20Bs%201900" target="_blank">CONSULTAR POR WHATSAPP</a>
       </div>
-    </section>
-  </main>
+    </article>
+  </section>
 
-  <footer>
-    <strong>COIMBRA X STORE</strong>
-    <p>Tecnología e innovación para todos.</p>
-    <p>© 2026 COIMBRA X. Todos los derechos reservados.</p>
-  </footer>
+  <section class="info">
+    <h3>FORMAS DE PAGO</h3>
+    <p><strong>Pago por QR BCP:</strong> Escanea el código para pagar el precio del paquete.</p>
+    <p><strong>Instalación:</strong> Bs 300 adicionales, cancelados al finalizar el trabajo.</p>
+    <p><strong>Pago en efectivo:</strong> Consultar previamente con Administración.</p>
+    <img class="qr" src="images/qr-bcp.png" alt="Código QR BCP Coimbra X">
+    <p style="text-align:center">Verifica el beneficiario y el importe antes de confirmar tu pago.</p>
+  </section>
 
-  <script type="module">
-    import { createClient } from
-      "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+  <section class="info">
+    <h3>¿BUSCAS OTROS MODELOS?</h3>
+    <p>Contamos con otros modelos y soluciones que no aparecen publicados en este catálogo. Consulta con Administración para conocer las opciones disponibles.</p>
+    <a class="btn" href="https://wa.me/59157352315?text=Hola%2C%20quisiera%20consultar%20por%20otros%20modelos%20de%20c%C3%A1maras" target="_blank">CONSULTAR OTROS MODELOS</a>
+  </section>
 
-    // COLOCA AQUÍ TU URL Y TU CLAVE PÚBLICA DE SUPABASE
-    const SUPABASE_URL = "PEGA_AQUI_TU_URL_DE_SUPABASE";
-    const SUPABASE_KEY = "PEGA_AQUI_TU_CLAVE_PUBLICABLE";
+  <section class="info">
+    <h3>ATENCIÓN Y VISITAS TÉCNICAS</h3>
+    <p><strong>Administración:</strong> Katherine Estremadoiro</p>
+    <p>WhatsApp: 57352315</p>
+    <hr style="border-color:#315779">
+    <p><strong>Omar Coimbra · Jefe Comercial</strong></p>
+    <p>Para coordinar visitas técnicas y asesoramiento.</p>
+    <a class="btn" href="https://wa.me/59174176688?text=Hola%20Omar%2C%20quiero%20coordinar%20una%20visita%20t%C3%A9cnica" target="_blank">AGENDAR VISITA TÉCNICA</a>
+  </section>
 
-    const container = document.getElementById("product-list");
+  <div class="social">
+    <a href="https://www.facebook.com/profile.php?id=61592550702024" target="_blank">Facebook</a>
+    <a href="https://www.facebook.com/profile.php?id=61593681965429" target="_blank">Facebook 2</a>
+    <a href="https://www.tiktok.com/@soluciones_empresariale2" target="_blank">TikTok</a>
+  </div>
+</main>
 
-    async function loadProducts() {
-      if (
-        SUPABASE_URL.includes("PEGA_AQUI") ||
-        SUPABASE_KEY.includes("PEGA_AQUI")
-      ) {
-        container.innerHTML =
-          '<div class="empty">Falta configurar la conexión pública de Supabase.</div>';
-        return;
-      }
-
-      try {
-        const supabase = createClient(
-          SUPABASE_URL,
-          SUPABASE_KEY
-        );
-
-        const { data, error } = await supabase
-          .from("products")
-          .select("id,name,description,price,offer_price,image_url,stock")
-          .eq("active", true)
-          .order("created_at", { ascending: false });
-
-        if (error) throw error;
-
-        if (!data || data.length === 0) {
-          container.innerHTML =
-            '<div class="empty">Próximamente tendremos productos disponibles.</div>';
-          return;
-        }
-
-        container.innerHTML = "";
-
-        data.forEach(product => {
-          const card = document.createElement("article");
-          card.className = "product";
-
-          const image = document.createElement("img");
-          image.src = product.image_url || "";
-          image.alt = product.name || "Producto";
-          image.loading = "lazy";
-          image.onerror = () => image.style.display = "none";
-
-          const name = document.createElement("h3");
-          name.textContent = product.name || "Producto";
-
-          const description = document.createElement("p");
-          description.textContent = product.description || "";
-
-          const price = document.createElement("div");
-          price.className = "price";
-
-          const amount = product.offer_price ?? product.price;
-          price.textContent = amount != null
-            ? "Bs " + Number(amount).toLocaleString("es-BO")
-            : "Consultar precio";
-
-          const button = document.createElement("a");
-          button.className = "btn";
-          button.href = "https://wa.me/59157352315";
-          button.target = "_blank";
-          button.rel = "noopener";
-          button.textContent = "CONSULTAR PRODUCTO";
-
-          card.append(image, name, description, price, button);
-          container.appendChild(card);
-        });
-
-      } catch (error) {
-        console.error("Error cargando productos:", error);
-        container.innerHTML =
-          '<div class="empty">No pudimos cargar los productos. Intenta nuevamente más tarde.</div>';
-      }
-    }
-
-    loadProducts();
-  </script>
-
+<footer>
+  COIMBRA X STORE · Seguridad y tecnología<br>
+  © 2026 · Todos los derechos reservados
+</footer>
 </body>
 </html>
