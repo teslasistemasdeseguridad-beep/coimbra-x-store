@@ -63,22 +63,58 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:#7895ad;font-size:1
 .empty-product-image span{font-size:10px;letter-spacing:3px;font-weight:900}
 .empty-product-image strong{font-size:20px}.empty-product-image small{color:#9ab2c7;font-size:11px}
 .gallery-count{font-size:10px;color:#9bdfff;text-align:right;padding-top:5px}.gallery-thumbs{display:flex;gap:7px;margin-top:8px;overflow:auto}.gallery-thumbs img{width:58px;height:50px;aspect-ratio:auto;object-fit:cover;border-radius:7px;border:1px solid var(--line)}
+
+/* Sección visual de proyectos y marcas */
+.brand-showcase{background:linear-gradient(135deg,#07182a,#0b2944);border-top:1px solid #173b59;border-bottom:1px solid #173b59}
+.brand-showcase .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+.brand-photo{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;border-radius:20px;border:1px solid #2c5675;box-shadow:0 20px 55px #0007}
+.brand-copy h2{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:10px 0 14px}
+.brand-copy p{color:#b3c8da;max-width:560px}
+.brand-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:23px}
+.brand-logo{min-height:62px;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 8px;background:#f5f8fb;border:1px solid #dbe6ef;border-radius:11px;color:#12283c;font-weight:900;letter-spacing:-.5px;font-size:15px}
+.brand-logo small{display:block;font-size:8px;letter-spacing:1px;font-weight:700;color:#60758a}
+.brand-disclaimer{font-size:10px!important;color:#7f9ab1!important;margin-top:13px}
+.footer-legal{font-size:9px;line-height:1.55;color:#68839a;max-width:980px;margin:16px auto 0;text-align:center}
+@media(max-width:760px){.brand-showcase .wrap{grid-template-columns:1fr}.brand-photo{order:2}.brand-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#inicio"><span class="brand-mark">CX</span><span>COIMBRA X STORE<small>TECNOLOGÍA · SEGURIDAD</small></span></a>
-<nav class="navlinks"><a href="#kits">Kits</a><a href="#pagos">Formas de pago</a><a href="#otros">Otros modelos</a><a href="#contacto">Contacto</a></nav>
+<nav class="navlinks"><a href="#proyecto">Nuestro enfoque</a><a href="#marcas">Marcas</a><a href="#kits">Paquetes</a><a href="#pagos">Formas de pago</a><a href="#otros">Otros modelos</a><a href="#contacto">Contacto</a></nav>
 <a class="btn" href="https://wa.me/59174176688?text=Hola%20Omar,%20quiero%20informaci%C3%B3n%20sobre%20los%20kits%20de%20seguridad." target="_blank" rel="noopener">WhatsApp</a>
 </div></header>
 <main>
 <section class="hero" id="inicio"><div class="wrap">
 <div class="eyebrow">Sistemas de seguridad electrónica</div>
 <h1>Protege lo que<br><em>más importa.</em></h1>
-<p>Soluciones de videovigilancia diseñadas para brindarte control, tranquilidad y monitoreo desde tu teléfono. Explora paquetes de 4 y 8 cámaras, desde soluciones esenciales hasta sistemas de cobertura ampliada.</p>
+<p>No vendemos cámaras por separado: diseñamos proyectos de seguridad completos, con equipos, instalación y configuración. Te ayudamos a conocer la inversión desde el principio, sin sorpresas al momento de poner tu sistema en funcionamiento.</p>
 <div class="hero-actions"><a class="btn" href="#kits">Ver paquetes <span>↗</span></a><a class="btn ghost" href="https://wa.me/59174176688?text=Hola%20Omar,%20quisiera%20asesoramiento%20para%20un%20sistema%20de%20seguridad." target="_blank" rel="noopener">Solicitar asesoramiento</a></div>
 <div class="trust"><span>✦ <b>Equipos confiables</b></span><span>✦ <b>Monitoreo móvil</b></span><span>✦ <b>Asesoramiento técnico</b></span></div>
+</div></section>
+<section class="section" id="proyecto"><div class="wrap"><div class="project-value">
+<div class="eyebrow">Una solución completa, de principio a fin</div>
+<h2>No vendemos cámaras. <em>Creamos proyectos de seguridad.</em></h2>
+<p>Una cotización basada únicamente en el precio de los equipos no siempre muestra cuánto cuesta tener un sistema funcionando. También hay que considerar instalación, cableado, accesorios, configuración y puesta en marcha. En COIMBRA X STORE te ofrecemos una solución integral, pensada para tus espacios y tu presupuesto.</p>
+<div class="project-points">
+<div class="project-point"><span>01</span>Asesoramiento según tus necesidades</div><div class="project-point"><span>02</span>Equipos adecuados para cada espacio</div><div class="project-point"><span>03</span>Instalación y configuración profesional</div><div class="project-point"><span>04</span>Sistema listo para utilizar y monitorear</div>
+</div>
+<a class="btn" href="https://wa.me/59174176688?text=Hola%20Omar%2C%20quiero%20cotizar%20un%20proyecto%20completo%20de%20seguridad%20con%20equipos%20e%20instalaci%C3%B3n." target="_blank" rel="noopener">Cotiza tu proyecto completo ↗</a>
+<div class="project-note">Primero evaluamos lo que necesitas; después te presentamos una propuesta clara y completa.</div>
+</div></div></section>
+
+<section class="section brand-showcase" id="marcas"><div class="wrap">
+<div class="brand-copy"><div class="eyebrow">Tecnología para cada necesidad</div><h2>Trabajamos con marcas reconocidas en seguridad y conectividad.</h2>
+<p>Seleccionamos equipos y soluciones de diferentes fabricantes de acuerdo con las características de cada espacio, el nivel de protección requerido y el presupuesto del proyecto.</p>
+<div class="brand-logos" aria-label="Marcas de tecnología y seguridad con las que podemos trabajar">
+<div class="brand-logo">HIKVISION</div><div class="brand-logo">DAHUA</div><div class="brand-logo">UNV <small>UNIVIEW</small></div><div class="brand-logo">EZVIZ</div>
+<div class="brand-logo">imou</div><div class="brand-logo">TP-Link</div><div class="brand-logo">ZKTeco</div><div class="brand-logo">HiLook</div>
+</div>
+<p class="brand-disclaimer">Las marcas y denominaciones pertenecen a sus respectivos titulares. La disponibilidad de cada fabricante o modelo depende de los requerimientos y existencias al momento de cotizar.</p>
+</div>
+<img class="brand-photo" src="seguridad-proyecto.png" alt="Proyecto de seguridad electrónica en un edificio con cámaras de vigilancia y monitoreo" loading="lazy">
 </div></section>
 <section class="section" id="kits"><div class="wrap">
 <div class="section-head"><div class="eyebrow">Catálogo destacado</div><h2>Paquetes de seguridad</h2><p>Opciones de 4 y 8 cámaras para hogares, tiendas, oficinas y negocios.</p></div>
@@ -194,7 +230,10 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:#7895ad;font-size:1
   </div>
 </section>
 
-<footer><div class="wrap">© <span id="year"></span> COIMBRA X STORE · Tecnología &amp; Soluciones Empresariales<br>Seguridad electrónica para hogares y negocios. <a class="admin-entry" href="?admin=1">Acceso administración</a></div></footer>
+<footer><div class="wrap"><div class="footer-grid">
+<div><div class="footer-brand">COIMBRA X STORE<small>TECNOLOGÍA &amp; SOLUCIONES EMPRESARIALES</small></div><p style="color:#91abc0;font-size:12px;max-width:390px">No vendemos cámaras. Creamos soluciones de seguridad completas para proteger lo que más importa.</p></div>
+<div class="footer-address"><strong>Oficinas administrativas</strong>Barrio Sirari, calle Las Begonias,<br>3er anillo externo.</div>
+</div><p class="footer-legal">Las oficinas administrativas están destinadas exclusivamente a la atención de pagos y a la coordinación y programación de compras e instalaciones. Por motivos de seguridad y control logístico, los equipos y materiales permanecerán resguardados en nuestro almacén y serán liberados para su entrega o instalación una vez confirmado el pago total del servicio contratado.</p><div class="footer-bottom">© <span id="year"></span> COIMBRA X STORE · Seguridad electrónica para hogares y negocios. <a class="admin-entry" href="?admin=1">Acceso administración</a></div></div></footer>
 <div class="mobilebar"><a href="#kits"><strong>▦</strong>Kits</a><a href="https://wa.me/59174176688?text=Hola%20Omar,%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener"><strong>◉</strong>WhatsApp</a><a href="#contacto"><strong>＋</strong>Contacto</a></div>
 
 <script>
