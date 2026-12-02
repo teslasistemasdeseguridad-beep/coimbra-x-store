@@ -4,165 +4,486 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#07111f">
-  <title>COIMBRA X STORE | Tecnología y Seguridad</title>
-  <meta name="description" content="Tecnología, cámaras de seguridad, domótica y soluciones inteligentes.">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="COIMBRA X STORE. Tecnología, soluciones y productos para tu empresa y hogar.">
+  <title>COIMBRA X STORE | Tecnología y Soluciones</title>
+
   <style>
     :root {
-      --bg:#07111f;
-      --panel:#101f32;
-      --blue:#168cff;
-      --cyan:#35d8e8;
-      --white:#f4f8ff;
-      --muted:#a8b8ca;
+      --bg: #071426;
+      --panel: #102744;
+      --blue: #168bff;
+      --cyan: #54d5ff;
+      --white: #ffffff;
+      --muted: #a9bbd0;
     }
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.6}
-    header{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;border-bottom:1px solid #20344c;position:sticky;top:0;background:#07111fee;z-index:10}
-    .logo{font-size:23px;font-weight:900;letter-spacing:2px}
-    .logo span{color:var(--cyan)}
-    nav{display:flex;gap:24px}
-    nav a{color:var(--white);text-decoration:none;font-size:14px}
-    nav a:hover{color:var(--cyan)}
-    .hero{padding:100px 7%;text-align:center;background:radial-gradient(ellipse at top,#123e69 0%,#07111f 65%)}
-    .tag{color:var(--cyan);font-size:12px;letter-spacing:4px;font-weight:bold}
-    h1{font-size:clamp(38px,7vw,70px);line-height:1.1;margin:22px 0}
-    h1 span{color:var(--cyan)}
-    .hero p{color:var(--muted);max-width:650px;margin:auto}
-    .btn{display:inline-block;background:linear-gradient(90deg,var(--blue),var(--cyan));color:#04111d;padding:13px 28px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:30px;border:0;cursor:pointer}
-    section{padding:70px 7%}
-    .section-title{text-align:center;font-size:32px;margin-bottom:12px}
-    .section-subtitle{text-align:center;color:var(--muted);margin-bottom:38px}
-    .categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
-    .category,.product{background:var(--panel);padding:24px;border:1px solid #243a52;border-radius:12px;text-align:center}
-    .category h3,.product h3{margin-bottom:8px}
-    .category p,.product p{color:var(--muted);font-size:13px}
-    .emoji{font-size:38px;margin-bottom:12px}
-    .product img{width:100%;height:170px;object-fit:contain;margin-bottom:12px}
-    .price{color:var(--cyan);font-size:21px;font-weight:bold;margin-top:12px}
-    .status{color:var(--muted);text-align:center;padding:20px}
-    .about{background:#0c1b2d;text-align:center}
-    .about p{max-width:720px;margin:auto;color:var(--muted)}
-    footer{text-align:center;padding:28px 7%;color:var(--muted);border-top:1px solid #20344c;font-size:13px}
-    @media(max-width:650px){header{flex-direction:column;gap:12px}nav{gap:15px;flex-wrap:wrap;justify-content:center}.hero{padding:75px 6%}}
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      background: rgba(7, 20, 38, .96);
+      border-bottom: 1px solid rgba(84, 213, 255, .2);
+      padding: 17px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--cyan);
+    }
+
+    .hero {
+      min-height: 420px;
+      padding: 85px 7%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 20%, #174c79 0%, transparent 60%),
+        linear-gradient(135deg, #071426, #102744);
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 66px);
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--blue), var(--cyan));
+      color: #061426;
+      font-weight: 900;
+      padding: 13px 25px;
+      border-radius: 8px;
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px #168bff55;
+    }
+
+    section {
+      padding: 65px 7%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 35px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+
+    .product {
+      background: var(--panel);
+      border: 1px solid #294768;
+      border-radius: 13px;
+      padding: 18px;
+      overflow: hidden;
+      transition: .2s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      border-color: var(--cyan);
+    }
+
+    .product img {
+      width: 100%;
+      height: 190px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+
+    .product h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .product p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: var(--cyan);
+      font-size: 21px;
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+
+    .product .btn {
+      width: 100%;
+      text-align: center;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 35px 15px;
+      grid-column: 1 / -1;
+    }
+
+    .about {
+      background: #0b1c32;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: 15px auto 0;
+      color: var(--muted);
+    }
+
+    .contact-card {
+      max-width: 680px;
+      margin: 30px auto 0;
+      padding: 30px;
+      background: var(--panel);
+      border: 1px solid #294768;
+      border-radius: 15px;
+      text-align: center;
+    }
+
+    .contact-card h3 {
+      font-size: 25px;
+      margin-bottom: 5px;
+    }
+
+    .role {
+      display: inline-block;
+      margin: 12px 0;
+      padding: 6px 15px;
+      border-radius: 30px;
+      background: #168bff22;
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .phone {
+      display: block;
+      color: var(--cyan);
+      font-size: 28px;
+      font-weight: 900;
+      margin: 8px 0 20px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .social {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      background: #1b3b5e;
+      border: 1px solid #315b80;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .social:hover {
+      background: var(--blue);
+      color: white;
+    }
+
+    footer {
+      padding: 30px 7%;
+      text-align: center;
+      background: #050e1a;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: var(--cyan);
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 65px 6%;
+      }
+
+      section {
+        padding: 50px 6%;
+      }
+    }
   </style>
 </head>
+
 <body>
-<header>
-  <div class="logo">COIMBRA <span>X</span> STORE</div>
-  <nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#categorias">Categorías</a>
-    <a href="#productos">Productos</a>
-    <a href="#nosotros">Nosotros</a>
-  </nav>
-</header>
 
-<main>
-  <section class="hero" id="inicio">
-    <div class="tag">TECNOLOGÍA · SEGURIDAD · INNOVACIÓN</div>
-    <h1>El futuro está<br>en tus <span>manos.</span></h1>
-    <p>Descubre soluciones inteligentes para proteger, conectar y transformar tu hogar y tu empresa.</p>
-    <a class="btn" href="#productos">EXPLORAR TIENDA</a>
-  </section>
+  <header>
+    <a class="logo" href="#inicio">COIMBRA <span>X STORE</span></a>
 
-  <section id="categorias">
-    <h2 class="section-title">Nuestras categorías</h2>
-    <p class="section-subtitle">Tecnología diseñada para un mundo más inteligente.</p>
-    <div class="categories" id="category-list">
-      <article class="category"><div class="emoji">📹</div><h3>Cámaras de seguridad</h3><p>Vigilancia inteligente.</p></article>
-      <article class="category"><div class="emoji">🎥</div><h3>DVR y grabadores</h3><p>Control y almacenamiento.</p></article>
-      <article class="category"><div class="emoji">💾</div><h3>Almacenamiento</h3><p>Discos y memorias.</p></article>
-      <article class="category"><div class="emoji">🏠</div><h3>Domótica</h3><p>Automatización inteligente.</p></article>
-      <article class="category"><div class="emoji">🚨</div><h3>Alarmas</h3><p>Protección adicional.</p></article>
-      <article class="category"><div class="emoji">🔌</div><h3>Accesorios</h3><p>Complementos tecnológicos.</p></article>
-    </div>
-  </section>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
 
-  <section id="productos">
-    <h2 class="section-title">Nuestros productos</h2>
-    <p class="section-subtitle">Conoce nuestro catálogo.</p>
-    <div id="product-status" class="status">Conectando con COIMBRA X STORE...</div>
-    <div class="products" id="product-list"></div>
-  </section>
+  <main>
+    <section class="hero" id="inicio">
+      <h1>BIENVENIDO A<br><span>COIMBRA X STORE</span></h1>
+      <p>
+        Tecnología, innovación y soluciones para tu hogar y empresa.
+        Descubre nuestros productos y promociones.
+      </p>
+      <a class="btn" href="#productos">EXPLORAR PRODUCTOS</a>
+    </section>
 
-  <section class="about" id="nosotros">
-    <h2 class="section-title">Tecnología con visión de futuro</h2>
-    <p>COIMBRA X STORE acerca tecnología, seguridad y soluciones inteligentes a personas y empresas.</p>
-  </section>
-</main>
+    <section id="productos">
+      <h2 class="section-title">Nuestros productos</h2>
+      <p class="section-subtitle">
+        Conoce nuestro catálogo y encuentra lo que necesitas.
+      </p>
 
-<footer>
-  <p><strong>COIMBRA X STORE</strong> · Tecnología y soluciones inteligentes</p>
-  <p>Santa Cruz de la Sierra, Bolivia</p>
-  <p>© 2026 COIMBRA X. Todos los derechos reservados.</p>
-</footer>
+      <div class="products" id="product-list">
+        <div class="empty">Cargando productos...</div>
+      </div>
+    </section>
 
-<script type="module">
-  import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+    <section class="about" id="nosotros">
+      <h2 class="section-title">Sobre COIMBRA X</h2>
+      <p>
+        Somos una marca enfocada en ofrecer tecnología, productos y
+        soluciones para nuestros clientes. Trabajamos para conectar
+        innovación, calidad y atención personalizada en un solo lugar.
+      </p>
+    </section>
 
-  const SUPABASE_URL = 'https://dvphykgjvljqwmogonee.supabase.co';
-  const SUPABASE_KEY = 'PEGA_AQUI_TU_CLAVE_PUBLICA_PUBLISHABLE';
+    <section id="contacto">
+      <h2 class="section-title">Contáctanos</h2>
+      <p class="section-subtitle">
+        Estamos listos para atenderte.
+      </p>
 
-  const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+      <div class="contact-card">
+        <h3>Katherine Estremadoiro</h3>
+        <span class="role">ADMINISTRADORA COIMBRA X</span>
 
-  async function cargarProductos() {
-    const lista = document.getElementById('product-list');
-    const estado = document.getElementById('product-status');
+        <a class="phone" href="tel:+59157352315">
+          57352315
+        </a>
 
-    try {
-      const { data, error } = await supabase
-        .from('products')
-        .select('id,name,description,price,offer_price,image_url,stock')
-        .eq('active', true)
-        .order('created_at', { ascending: false });
+        <a class="btn"
+           href="https://wa.me/59157352315"
+           target="_blank"
+           rel="noopener">
+          HABLAR POR WHATSAPP
+        </a>
 
-      if (error) throw error;
+        <h3 style="font-size:19px; margin-top:30px;">
+          Síguenos en nuestras redes sociales
+        </h3>
 
-      lista.innerHTML = '';
+        <div class="socials">
+          <a class="social"
+             href="https://www.facebook.com/profile.php?id=61592550702024"
+             target="_blank" rel="noopener">
+            Facebook 1
+          </a>
 
-      if (!data || data.length === 0) {
-        estado.textContent = 'Próximamente encontrarás nuestros productos aquí.';
+          <a class="social"
+             href="https://www.facebook.com/profile.php?id=61593681965429"
+             target="_blank" rel="noopener">
+            Facebook 2
+          </a>
+
+          <a class="social"
+             href="https://www.tiktok.com/@soluciones_empresariale2"
+             target="_blank" rel="noopener">
+            TikTok
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>COIMBRA X STORE</strong>
+    <p>Tecnología e innovación para todos.</p>
+    <p>© 2026 COIMBRA X. Todos los derechos reservados.</p>
+  </footer>
+
+  <script type="module">
+    import { createClient } from
+      "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+    // COLOCA AQUÍ TU URL Y TU CLAVE PÚBLICA DE SUPABASE
+    const SUPABASE_URL = "PEGA_AQUI_TU_URL_DE_SUPABASE";
+    const SUPABASE_KEY = "PEGA_AQUI_TU_CLAVE_PUBLICABLE";
+
+    const container = document.getElementById("product-list");
+
+    async function loadProducts() {
+      if (
+        SUPABASE_URL.includes("PEGA_AQUI") ||
+        SUPABASE_KEY.includes("PEGA_AQUI")
+      ) {
+        container.innerHTML =
+          '<div class="empty">Falta configurar la conexión pública de Supabase.</div>';
         return;
       }
 
-      estado.textContent = '';
+      try {
+        const supabase = createClient(
+          SUPABASE_URL,
+          SUPABASE_KEY
+        );
 
-      data.forEach(producto => {
-        const precio = Number(producto.offer_price ?? producto.price);
-        const tarjeta = document.createElement('article');
-        tarjeta.className = 'product';
+        const { data, error } = await supabase
+          .from("products")
+          .select("id,name,description,price,offer_price,image_url,stock")
+          .eq("active", true)
+          .order("created_at", { ascending: false });
 
-        if (producto.image_url) {
-          const imagen = document.createElement('img');
-          imagen.src = producto.image_url;
-          imagen.alt = producto.name;
-          tarjeta.appendChild(imagen);
+        if (error) throw error;
+
+        if (!data || data.length === 0) {
+          container.innerHTML =
+            '<div class="empty">Próximamente tendremos productos disponibles.</div>';
+          return;
         }
 
-        const nombre = document.createElement('h3');
-        nombre.textContent = producto.name;
-        tarjeta.appendChild(nombre);
+        container.innerHTML = "";
 
-        const descripcion = document.createElement('p');
-        descripcion.textContent = producto.description || 'Producto COIMBRA X';
-        tarjeta.appendChild(descripcion);
+        data.forEach(product => {
+          const card = document.createElement("article");
+          card.className = "product";
 
-        const precioTexto = document.createElement('div');
-        precioTexto.className = 'price';
-        precioTexto.textContent = 'Bs ' + precio.toFixed(2);
-        tarjeta.appendChild(precioTexto);
+          const image = document.createElement("img");
+          image.src = product.image_url || "";
+          image.alt = product.name || "Producto";
+          image.loading = "lazy";
+          image.onerror = () => image.style.display = "none";
 
-        lista.appendChild(tarjeta);
-      });
-    } catch (error) {
-      console.error('Error cargando productos:', error);
-      estado.textContent = 'No pudimos cargar el catálogo. Intenta nuevamente más tarde.';
+          const name = document.createElement("h3");
+          name.textContent = product.name || "Producto";
+
+          const description = document.createElement("p");
+          description.textContent = product.description || "";
+
+          const price = document.createElement("div");
+          price.className = "price";
+
+          const amount = product.offer_price ?? product.price;
+          price.textContent = amount != null
+            ? "Bs " + Number(amount).toLocaleString("es-BO")
+            : "Consultar precio";
+
+          const button = document.createElement("a");
+          button.className = "btn";
+          button.href = "https://wa.me/59157352315";
+          button.target = "_blank";
+          button.rel = "noopener";
+          button.textContent = "CONSULTAR PRODUCTO";
+
+          card.append(image, name, description, price, button);
+          container.appendChild(card);
+        });
+
+      } catch (error) {
+        console.error("Error cargando productos:", error);
+        container.innerHTML =
+          '<div class="empty">No pudimos cargar los productos. Intenta nuevamente más tarde.</div>';
+      }
     }
-  }
 
-  cargarProductos();
-</script>
+    loadProducts();
+  </script>
+
 </body>
 </html>
-
