@@ -1,180 +1,487 @@
 
-/* ===== COIMBRA X STORE - DISEÑO TECNOLÓGICO ===== */
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#06182c">
+<title>COIMBRA X STORE | Tecnología y Seguridad</title>
+<meta name="description" content="Soluciones integrales de videovigilancia, cámaras de seguridad, instalación y tecnología empresarial en Bolivia.">
 
-.cx-showcase {
-  background: #06182c;
-  color: #fff;
-  padding: 35px 0;
-  overflow: hidden;
+<style>
+:root {
+  --navy: #06182c;
+  --navy2: #0a2945;
+  --cyan: #16c9ef;
+  --white: #ffffff;
+  --muted: #b6c9d9;
 }
-
-.cx-wrap {
-  width: min(1180px, 92%);
-  margin: auto;
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fa;
+  color: #10263a;
 }
+a { text-decoration: none; }
+.container { width: min(1160px, 92%); margin: auto; }
 
-.cx-hero {
-  min-height: 360px;
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+/* NAVEGACIÓN */
+header {
+  background: var(--navy);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #164765;
+}
+.nav {
+  min-height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+.logo span { color: var(--cyan); }
+.nav-links {
+  display: flex;
   align-items: center;
   gap: 25px;
-  padding: 35px;
-  border: 1px solid #087eae;
-  border-radius: 22px;
-  background: linear-gradient(110deg, #06182c 40%, #073b65);
-  box-shadow: 0 0 28px #00cfff25;
+}
+.nav-links a { color: #dceaf4; font-size: 14px; }
+.nav-links a:hover { color: var(--cyan); }
+.nav-button {
+  background: var(--cyan);
+  color: #032039 !important;
+  padding: 12px 18px;
+  border-radius: 30px;
+  font-weight: bold;
 }
 
-.cx-kicker {
-  color: #35dafa;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 2px;
+/* PORTADA */
+.hero {
+  background:
+    linear-gradient(90deg, rgba(3,17,32,.96), rgba(3,24,43,.72)),
+    url("https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1800&q=85") center/cover;
+  color: white;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+}
+.hero-content { max-width: 720px; padding: 85px 0; }
+.eyebrow {
+  color: var(--cyan);
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 3px;
   text-transform: uppercase;
 }
-
-.cx-hero h2 {
-  font-size: clamp(30px, 4.5vw, 52px);
-  line-height: 1.08;
-  margin: 15px 0;
+.hero h1 {
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.04;
+  margin: 22px 0;
 }
-
-.cx-hero h2 span,
-.cx-heading span {
-  color: #21d7f5;
+.hero h1 span { color: var(--cyan); }
+.hero p {
+  color: #d1e0eb;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 620px;
 }
-
-.cx-hero p {
-  color: #c3d8e8;
-  line-height: 1.65;
-}
-
-.cx-photo {
-  width: 100%;
-  height: 310px;
-  object-fit: cover;
-  border-radius: 17px;
-  border: 1px solid #20cafa;
-  box-shadow: 0 0 25px #00bfff35;
-}
-
-.cx-cta {
+.button {
   display: inline-block;
-  background: #05b9e9;
-  color: #fff !important;
-  padding: 14px 22px;
-  margin-top: 15px;
-  border-radius: 40px;
-  text-decoration: none !important;
+  margin-top: 28px;
+  background: var(--cyan);
+  color: #032039;
+  padding: 16px 25px;
+  border-radius: 35px;
   font-weight: 800;
+  transition: .2s;
 }
+.button:hover { transform: translateY(-3px); }
 
-.cx-project {
+/* INDICADORES */
+.stats {
+  background: var(--navy2);
+  color: white;
+  padding: 27px 0;
+}
+.stats-grid {
   display: grid;
-  grid-template-columns: 1fr 0.85fr;
-  gap: 25px;
-  align-items: center;
-  margin-top: 25px;
-  padding: 28px;
-  border: 1px solid #1acdf5;
-  border-radius: 20px;
-  background: linear-gradient(120deg, #082b49, #06182c);
-}
-
-.cx-project h2,
-.cx-heading {
-  font-size: clamp(25px, 3.5vw, 36px);
-  line-height: 1.15;
-}
-
-.cx-points {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
-  margin-top: 20px;
-}
-
-.cx-point {
-  padding: 14px;
-  border: 1px solid #087eae;
-  border-radius: 12px;
-  background: #09213a;
-  color: #e8f8ff;
-  font-size: 13px;
-}
-
-.cx-point b {
-  display: block;
-  color: #21d7f5;
-  margin-bottom: 5px;
-}
-
-.cx-brands {
-  margin-top: 25px;
-  padding: 30px;
-  background: #071d34;
-  border-top: 1px solid #0da9d6;
-  border-bottom: 1px solid #0da9d6;
-  border-radius: 18px;
-}
-
-.cx-brand-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-top: 20px;
-}
-
-.cx-brand {
-  display: flex;
-  min-height: 65px;
-  justify-content: center;
-  align-items: center;
-  padding: 10px;
-  background: #f5f8fb;
-  color: #102b43;
-  border-radius: 10px;
-  font-weight: 900;
-  font-size: 15px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
   text-align: center;
 }
+.stat strong { display: block; color: var(--cyan); font-size: 19px; margin-bottom: 7px; }
+.stat span { color: #c2d4e1; font-size: 13px; }
 
-.cx-small {
-  color: #8ba8bf;
-  font-size: 10px;
-  line-height: 1.6;
+/* SECCIONES */
+section.content-section { padding: 85px 0; }
+.section-label {
+  color: #008fb9;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.section-title {
+  font-size: clamp(29px, 4vw, 43px);
+  color: var(--navy);
+  margin: 13px 0 18px;
+  line-height: 1.15;
+}
+.section-description {
+  color: #607487;
+  line-height: 1.8;
+  max-width: 720px;
+}
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+.intro-image {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px #06182c25;
 }
 
-.cx-admin-note {
-  margin-top: 18px;
+/* SERVICIOS */
+.services { background: #eaf1f6; }
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+.service-card {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid #dce6ed;
+  box-shadow: 0 8px 25px #092d4810;
+}
+.service-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #e0f8ff;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+.service-card h3 { color: var(--navy); margin-bottom: 12px; }
+.service-card p { color: #687c8d; line-height: 1.7; font-size: 14px; }
+
+/* PROYECTOS */
+.project {
+  background: var(--navy);
+  color: white;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+.project .section-title { color: white; }
+.project .section-description { color: var(--muted); }
+.project-image {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.project-list { margin-top: 25px; display: grid; gap: 14px; }
+.project-item {
+  padding: 14px 17px;
+  border-left: 3px solid var(--cyan);
+  background: #0c2c48;
+  color: #d8e8f3;
+  border-radius: 0 10px 10px 0;
+}
+.project-item strong { color: var(--cyan); }
+
+/* MARCAS */
+.brands { text-align: center; }
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 38px;
+}
+.brand {
+  background: white;
+  min-height: 90px;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+  border: 1px solid #e0e8ef;
+  border-radius: 13px;
+  color: #183b57;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: .5px;
+}
+.brand:nth-child(even) { color: #008fb9; }
+.brand-note { color: #8495a4; font-size: 11px; margin-top: 22px; }
+
+/* CONTACTO */
+.contact {
+  background: linear-gradient(120deg, #073454, #06182c);
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+.contact h2 { font-size: clamp(29px, 4vw, 43px); margin-bottom: 15px; }
+.contact p { color: #c3d7e5; line-height: 1.7; }
+
+/* PIE */
+footer {
+  background: #03111f;
+  color: #a8bdcc;
+  padding: 40px 0 25px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 30px;
+}
+footer h3 { color: white; margin-bottom: 14px; }
+footer p { font-size: 13px; line-height: 1.8; }
+.footer-bottom {
+  border-top: 1px solid #1b3449;
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 11px;
+  color: #71899b;
+}
+.admin-note {
+  margin-top: 20px;
   padding-top: 15px;
-  border-top: 1px solid #174461;
-  color: #829db2;
+  border-top: 1px solid #1b3449;
   font-size: 10px;
-  line-height: 1.7;
+  line-height: 1.8;
+  color: #8299aa;
 }
 
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 200;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #20c66b;
+  color: white;
+  font-size: 27px;
+  box-shadow: 0 5px 20px #0004;
+}
+
+/* CELULARES */
 @media (max-width: 760px) {
-  .cx-hero,
-  .cx-project {
-    grid-template-columns: 1fr;
-    padding: 20px;
+  .nav { padding: 16px 0; flex-wrap: wrap; }
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
   }
-
-  .cx-photo {
-    height: 230px;
-  }
-
-  .cx-points {
-    grid-template-columns: 1fr;
-  }
-
-  .cx-brand-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .cx-heading {
-    font-size: 27px;
-  }
+  .nav-links a { font-size: 12px; }
+  .nav-button { padding: 9px 12px; }
+  .hero { min-height: 520px; }
+  .hero-content { padding: 65px 0; }
+  .hero p { font-size: 15px; }
+  .stats-grid { grid-template-columns: 1fr; gap: 22px; }
+  section.content-section { padding: 58px 0; }
+  .intro-grid, .project-grid { grid-template-columns: 1fr; gap: 28px; }
+  .intro-image, .project-image { height: 260px; }
+  .service-grid { grid-template-columns: 1fr; }
+  .brand-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .brand { min-height: 70px; font-size: 15px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 25px; }
+  .contact { padding: 60px 20px; }
 }
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#">COIMBRA <span>X STORE</span></a>
+    <nav class="nav-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#marcas">Marcas</a>
+      <a class="nav-button" href="https://wa.me/59174176688">Contactar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">Tecnología & Soluciones Empresariales</div>
+        <h1>Protegemos lo que más importa. <span>Diseñamos seguridad.</span></h1>
+        <p>Desarrollamos proyectos integrales de videovigilancia y seguridad electrónica. Desde la planificación hasta la instalación y configuración, ofrecemos soluciones pensadas para hogares, empresas y negocios.</p>
+        <a class="button" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20de%20seguridad">COTIZAR MI PROYECTO →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="container stats-grid">
+      <div class="stat"><strong>ASESORAMIENTO</strong><span>Soluciones según cada necesidad</span></div>
+      <div class="stat"><strong>INSTALACIÓN</strong><span>Montaje y configuración profesional</span></div>
+      <div class="stat"><strong>ACOMPAÑAMIENTO</strong><span>Soporte y atención personalizada</span></div>
+    </div>
+  </div>
+
+  <section class="content-section" id="nosotros">
+    <div class="container intro-grid">
+      <div>
+        <div class="section-label">COIMBRA X STORE</div>
+        <h2 class="section-title">Más que equipos, soluciones completas.</h2>
+        <p class="section-description">Entendemos que cada espacio tiene necesidades diferentes. Por eso analizamos tu proyecto, recomendamos la tecnología adecuada y coordinamos cada etapa para lograr un sistema de seguridad confiable.</p>
+        <a class="button" href="https://wa.me/59174176688?text=Hola%2C%20deseo%20asesoramiento%20para%20mi%20proyecto">Solicitar asesoramiento</a>
+      </div>
+      <img class="intro-image" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85" alt="Técnico trabajando en un proyecto tecnológico">
+    </div>
+  </section>
+
+  <section class="content-section services" id="servicios">
+    <div class="container">
+      <div class="section-label">Nuestras soluciones</div>
+      <h2 class="section-title">Tecnología aplicada a tu seguridad.</h2>
+      <p class="section-description">Integramos equipos, instalación y configuración en proyectos adaptados a cada espacio.</p>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">📹</div>
+          <h3>Videovigilancia</h3>
+          <p>Cámaras de seguridad, grabadores y monitoreo para viviendas, comercios y empresas.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">🛠️</div>
+          <h3>Instalación profesional</h3>
+          <p>Montaje, cableado, ubicación estratégica y configuración de equipos.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Monitoreo remoto</h3>
+          <p>Configuración para visualizar tu sistema desde dispositivos móviles cuando el equipo lo permite.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">🔐</div>
+          <h3>Control de acceso</h3>
+          <p>Alternativas tecnológicas para administrar ingresos y accesos en espacios privados.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">🏢</div>
+          <h3>Proyectos empresariales</h3>
+          <p>Soluciones planificadas para oficinas, negocios, edificios y establecimientos.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Soporte técnico</h3>
+          <p>Revisión, mantenimiento, configuración y asistencia para sistemas de seguridad.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section project">
+    <div class="container project-grid">
+      <div>
+        <div class="section-label">Trabajamos en cada detalle</div>
+        <h2 class="section-title">Tu proyecto comienza con una buena planificación.</h2>
+        <p class="section-description">No se trata solamente de instalar cámaras. Se trata de identificar los puntos importantes, elegir los equipos adecuados y lograr que todo funcione como corresponde.</p>
+        <div class="project-list">
+          <div class="project-item"><strong>01.</strong> Evaluación de las necesidades del espacio.</div>
+          <div class="project-item"><strong>02.</strong> Selección de equipos y propuesta técnica.</div>
+          <div class="project-item"><strong>03.</strong> Instalación, cableado y configuración.</div>
+          <div class="project-item"><strong>04.</strong> Pruebas de funcionamiento y entrega.</div>
+        </div>
+      </div>
+      <img class="project-image" src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1000&q=85" alt="Sistema de cámaras de videovigilancia">
+    </div>
+  </section>
+
+  <section class="content-section brands" id="marcas">
+    <div class="container">
+      <div class="section-label">Tecnología y confianza</div>
+      <h2 class="section-title">Trabajamos con marcas reconocidas.</h2>
+      <p class="section-description" style="margin:auto">Contamos con alternativas de diferentes fabricantes para seleccionar la tecnología más conveniente según cada proyecto y presupuesto.</p>
+      <div class="brand-grid">
+        <div class="brand">HIKVISION</div>
+        <div class="brand">DAHUA</div>
+        <div class="brand">UNIVIEW</div>
+        <div class="brand">EZVIZ</div>
+        <div class="brand">IMOU</div>
+        <div class="brand">TP-Link</div>
+        <div class="brand">ZKTeco</div>
+        <div class="brand">HiLook</div>
+      </div>
+      <p class="brand-note">Las marcas y nombres comerciales pertenecen a sus respectivos titulares. Disponibilidad sujeta a cotización y existencias.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="container">
+      <div class="eyebrow">Hablemos de tu proyecto</div>
+      <h2>¿Listo para mejorar tu seguridad?</h2>
+      <p>Cuéntanos qué necesitas. Te ayudaremos a encontrar una solución adecuada.</p>
+      <a class="button" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones%20de%20seguridad">CONTACTAR POR WHATSAPP</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>COIMBRA <span style="color:#16c9ef">X STORE</span></h3>
+        <p>Tecnología & Soluciones Empresariales. Proyectos de seguridad electrónica, videovigilancia y soporte tecnológico.</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>WhatsApp: +591 74176688</p>
+        <p>Santa Cruz de la Sierra, Bolivia</p>
+      </div>
+      <div>
+        <h3>Oficinas administrativas</h3>
+        <p>Barrio Sirari, calle Las Begonias, 3er anillo externo.</p>
+      </div>
+    </div>
+
+    <div class="admin-note">
+      <strong style="color:#16c9ef">INFORMACIÓN ADMINISTRATIVA</strong><br>
+      Nuestras oficinas están destinadas exclusivamente a la atención de pagos y a la coordinación y programación de compras e instalaciones. Por motivos de seguridad y control logístico, los equipos y materiales permanecen resguardados en nuestro almacén y serán liberados para su entrega o instalación una vez confirmado el pago correspondiente al servicio contratado.
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 COIMBRA X STORE. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/59174176688" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">✆</a>
+
+</body>
+</html>
