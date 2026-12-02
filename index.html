@@ -1,27 +1,31 @@
 
 /* ===== COIMBRA X STORE - DISEÑO TECNOLÓGICO ===== */
+
 .cx-showcase {
   background: #06182c;
   color: #fff;
   padding: 35px 0;
   overflow: hidden;
 }
+
 .cx-wrap {
   width: min(1180px, 92%);
   margin: auto;
 }
+
 .cx-hero {
   min-height: 360px;
   display: grid;
-  grid-template-columns: 1.05fr .95fr;
+  grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
   gap: 25px;
   padding: 35px;
   border: 1px solid #087eae;
   border-radius: 22px;
-  background: linear-gradient(110deg,#06182c 40%,#073b65);
+  background: linear-gradient(110deg, #06182c 40%, #073b65);
   box-shadow: 0 0 28px #00cfff25;
 }
+
 .cx-kicker {
   color: #35dafa;
   font-size: 12px;
@@ -29,19 +33,23 @@
   letter-spacing: 2px;
   text-transform: uppercase;
 }
+
 .cx-hero h2 {
-  font-size: clamp(30px,4.5vw,52px);
+  font-size: clamp(30px, 4.5vw, 52px);
   line-height: 1.08;
   margin: 15px 0;
 }
+
 .cx-hero h2 span,
 .cx-heading span {
   color: #21d7f5;
 }
+
 .cx-hero p {
   color: #c3d8e8;
   line-height: 1.65;
 }
+
 .cx-photo {
   width: 100%;
   height: 310px;
@@ -50,6 +58,7 @@
   border: 1px solid #20cafa;
   box-shadow: 0 0 25px #00bfff35;
 }
+
 .cx-cta {
   display: inline-block;
   background: #05b9e9;
@@ -60,28 +69,32 @@
   text-decoration: none !important;
   font-weight: 800;
 }
+
 .cx-project {
   display: grid;
-  grid-template-columns: 1fr  .85fr;
+  grid-template-columns: 1fr 0.85fr;
   gap: 25px;
   align-items: center;
   margin-top: 25px;
   padding: 28px;
   border: 1px solid #1acdf5;
   border-radius: 20px;
-  background: linear-gradient(120deg,#082b49,#06182c);
+  background: linear-gradient(120deg, #082b49, #06182c);
 }
+
 .cx-project h2,
 .cx-heading {
-  font-size: clamp(25px,3.5vw,36px);
+  font-size: clamp(25px, 3.5vw, 36px);
   line-height: 1.15;
 }
+
 .cx-points {
   display: grid;
-  grid-template-columns: repeat(2,1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 10px;
   margin-top: 20px;
 }
+
 .cx-point {
   padding: 14px;
   border: 1px solid #087eae;
@@ -90,11 +103,13 @@
   color: #e8f8ff;
   font-size: 13px;
 }
+
 .cx-point b {
   display: block;
   color: #21d7f5;
   margin-bottom: 5px;
 }
+
 .cx-brands {
   margin-top: 25px;
   padding: 30px;
@@ -103,12 +118,14 @@
   border-bottom: 1px solid #0da9d6;
   border-radius: 18px;
 }
+
 .cx-brand-grid {
   display: grid;
-  grid-template-columns: repeat(4,1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 12px;
   margin-top: 20px;
 }
+
 .cx-brand {
   display: flex;
   min-height: 65px;
@@ -122,11 +139,13 @@
   font-size: 15px;
   text-align: center;
 }
+
 .cx-small {
   color: #8ba8bf;
   font-size: 10px;
   line-height: 1.6;
 }
+
 .cx-admin-note {
   margin-top: 18px;
   padding-top: 15px;
@@ -135,21 +154,26 @@
   font-size: 10px;
   line-height: 1.7;
 }
-@media(max-width:760px) {
+
+@media (max-width: 760px) {
   .cx-hero,
   .cx-project {
     grid-template-columns: 1fr;
     padding: 20px;
   }
+
   .cx-photo {
     height: 230px;
   }
+
   .cx-points {
     grid-template-columns: 1fr;
   }
+
   .cx-brand-grid {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
+
   .cx-heading {
     font-size: 27px;
   }
