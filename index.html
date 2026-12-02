@@ -314,6 +314,43 @@ footer p { font-size: 13px; line-height: 1.8; }
   .footer-grid { grid-template-columns: 1fr; gap: 25px; }
   .contact { padding: 60px 20px; }
 }
+
+/* CONTACTOS DIRECTOS Y REDES */
+.people-section {
+  padding: 70px 0;
+  background: #071b30;
+}
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+.person-card {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(22,201,239,.25);
+  border-radius: 18px;
+  padding: 26px;
+}
+.person-card h3 { margin: 0 0 8px; color: #fff; }
+.person-card .role { color: #16c9ef; font-weight: 700; margin-bottom: 14px; }
+.person-card p { color: #c3d7e5; line-height: 1.65; }
+.person-card .button { display: inline-block; margin-top: 10px; }
+.other-models {
+  margin-top: 28px;
+  padding: 26px;
+  border: 1px solid rgba(22,201,239,.28);
+  border-radius: 18px;
+  background: rgba(22,201,239,.07);
+}
+.social-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+.social-links a {
+  display:inline-block; color:#16c9ef; text-decoration:none;
+  border:1px solid rgba(22,201,239,.35); border-radius:999px;
+  padding:9px 15px; font-weight:700;
+}
+.social-links a:hover { background:rgba(22,201,239,.12); }
+
 </style>
 </head>
 
@@ -449,6 +486,34 @@ footer p { font-size: 13px; line-height: 1.8; }
       <a class="button" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones%20de%20seguridad">CONTACTAR POR WHATSAPP</a>
     </div>
   </section>
+
+  <section class="people-section" id="contactos">
+    <div class="container">
+      <div class="eyebrow">Atención personalizada</div>
+      <h2 class="section-title">Estamos para ayudarte</h2>
+      <p class="section-description">Comunícate directamente con nuestro equipo para recibir atención comercial o administrativa.</p>
+      <div class="people-grid">
+        <article class="person-card">
+          <h3>Omar Coimbra</h3>
+          <div class="role">Jefe Comercial</div>
+          <p>Consultas sobre paquetes, asesoramiento comercial y coordinación de visitas.</p>
+          <a class="button" href="https://wa.me/59174176688" target="_blank" rel="noopener">CONTACTAR A OMAR</a>
+        </article>
+        <article class="person-card">
+          <h3>Katherine Estremadoiro</h3>
+          <div class="role">Administración</div>
+          <p>Atención administrativa y consultas sobre otros modelos y soluciones disponibles.</p>
+          <a class="button" href="https://wa.me/59157352315" target="_blank" rel="noopener">CONTACTAR A KATHERINE</a>
+        </article>
+      </div>
+      <div class="other-models">
+        <h3>¿BUSCAS OTROS MODELOS?</h3>
+        <p>Si no encuentras el equipo que necesitas en nuestro catálogo, consulta con Administración. También podemos orientarte sobre otros modelos y soluciones que no están publicados en la página.</p>
+        <a class="button" href="https://wa.me/59157352315?text=Hola%20Katherine%2C%20quisiera%20consultar%20por%20otros%20modelos%20y%20soluciones%20que%20no%20est%C3%A1n%20publicados." target="_blank" rel="noopener">CONSULTAR CON KATHERINE</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -467,6 +532,17 @@ footer p { font-size: 13px; line-height: 1.8; }
         <h3>Oficinas administrativas</h3>
         <p>Barrio Sirari, calle Las Begonias, 3er anillo externo.</p>
       </div>
+
+      <div>
+        <h3>Síguenos</h3>
+        <p>Encuéntranos en nuestras redes sociales:</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/profile.php?id=61592550702024" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.facebook.com/profile.php?id=61593681965429" target="_blank" rel="noopener">Facebook 2</a>
+          <a href="https://www.tiktok.com/@soluciones_empresariale2" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+
     </div>
 
     <div class="admin-note">
