@@ -174,7 +174,7 @@ footer p{font-size:12px;line-height:1.8}
 <body>
 <header>
  <div class="container nav">
-  <a class="logo" href="#inicio"><img id="cx-brand-logo" class="cx-brand-logo" alt="COIMBRAX" hidden><span id="cx-brand-text">COIMBRA <span>X STORE</span></span></a>
+  <a class="logo" href="#inicio"><span id="cx-brand-text">COIMBRA <span>X STORE</span></span></a>
   <nav class="nav-links" aria-label="Navegación principal">
    <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#modelo">Nuestra plataforma</a><a href="#servicios">Servicios</a><a href="#kits">Kits</a><a href="#marcas">Marcas</a><a href="#youtube">YouTube</a><a href="#contactos">Contactos</a>
    <a class="nav-cta" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20cotizar%20un%20proyecto">Cotizar</a>
@@ -364,13 +364,9 @@ footer p{font-size:12px;line-height:1.8}
  const db = window.supabase?.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
  function showLogo(){
-   if(!db) return;
-   const {data} = db.storage.from(BUCKET).getPublicUrl(LOGO_PATH);
-   const img = el("cx-brand-logo");
-   if(!img) return;
-   img.onload = () => { img.hidden = false; if(el("cx-brand-text")) el("cx-brand-text").hidden = true; };
-   img.onerror = () => { img.hidden = true; if(el("cx-brand-text")) el("cx-brand-text").hidden = false; };
-   img.src = data.publicUrl + "?v=" + Date.now();
+   // Se conserva el nombre COIMBRA X STORE en el encabezado; no se muestra un logo pequeño.
+   const brandText = el("cx-brand-text");
+   if(brandText) brandText.hidden = false;
  }
  async function verifyAdmin(){
    const {data:{user},error} = await db.auth.getUser();
