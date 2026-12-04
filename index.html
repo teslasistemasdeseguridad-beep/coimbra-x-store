@@ -32,14 +32,12 @@ h1 span{color:var(--cyan)}
 .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
 .btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #70dff5;color:#e7faff;padding:12px 20px;border-radius:999px;font-weight:800;font-size:13px}
 .security-art{min-height:340px;display:grid;place-items:center;position:relative}
-.camera-scene{width:min(390px,100%);aspect-ratio:1.15;position:relative;border:1px solid #16c9ef50;border-radius:28px;background:linear-gradient(145deg,#0e3b5b,#06182c);box-shadow:0 25px 70px #0006;display:grid;place-items:center}
-.camera-scene:before,.camera-scene:after{content:"";position:absolute;border:1px solid #16c9ef3d;border-radius:50%;width:72%;height:72%}
-.camera-scene:after{width:48%;height:48%}
-.camera-icon{font-size:112px;filter:drop-shadow(0 15px 20px #0008);z-index:1}
-.camera-scene{overflow:hidden}
-.hero-logo-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:28px;border-radius:27px;z-index:3;background:transparent}
-.camera-scene.has-hero-image:before,.camera-scene.has-hero-image:after{display:none}
-.camera-scene.has-hero-image .camera-icon,.camera-scene.has-hero-image .floating-tag{display:none}
+.camera-scene{width:min(390px,100%);min-height:300px;aspect-ratio:1.15;position:relative;border:1px solid #16c9ef50;border-radius:28px;background:linear-gradient(145deg,#0e3b5b,#06182c);box-shadow:0 25px 70px #0006;display:grid;place-items:center;padding:30px}
+.camera-scene:before,.camera-scene:after{display:none}
+.camera-icon{display:none}
+.hero-logo-photo{display:block;width:100%;max-width:330px;max-height:250px;object-fit:contain;filter:drop-shadow(0 15px 20px #0005)}
+.hero-logo-placeholder{color:#dffaff;text-align:center;font-weight:900;font-size:clamp(28px,4vw,44px);letter-spacing:2px}
+.hero-logo-placeholder span{color:var(--cyan)}
 .floating-tag{position:absolute;background:#0b2c46;border:1px solid #16c9ef66;color:#dffaff;padding:10px 14px;border-radius:12px;font-size:12px;font-weight:800}
 .tag-one{top:22px;left:-18px}.tag-two{bottom:22px;right:-18px}
 .stats{background:#0a2945;color:#fff;padding:24px 0}
@@ -112,7 +110,7 @@ footer p{font-size:12px;line-height:1.8}
 @media(max-width:800px){
  .nav{padding:13px 0;flex-direction:column;gap:10px}.nav-links{justify-content:center;gap:12px}.nav-links a{font-size:11px}
  .hero-inner{grid-template-columns:1fr;padding:58px 0;gap:22px}.hero{min-height:auto}.hero-content{text-align:center}.hero p{margin:auto}.hero-actions{justify-content:center}
- .security-art{min-height:260px}.camera-scene{width:min(320px,88%)}.camera-icon{font-size:85px}
+ .security-art{min-height:260px}.camera-scene{width:min(320px,88%);min-height:230px}.hero-logo-photo{max-height:190px}
  .stats-grid{grid-template-columns:1fr;gap:15px}
  section{padding:58px 0}.intro-grid,.project-grid{grid-template-columns:1fr;gap:25px}
  .visual-panel{min-height:250px}.card-grid{grid-template-columns:1fr 1fr}
@@ -202,14 +200,7 @@ footer p{font-size:12px;line-height:1.8}
   </div>
   <div id="cx-dashboard" class="cx-admin-hidden">
    <div class="cx-admin-panel">
-    <div class="cx-admin-top"><div><h2 style="margin:0">Imagen principal junto al mensaje</h2><p style="color:#b7d0df;margin:4px 0">Esta es la imagen que aparece a la derecha de “Conectamos tecnología”. Puedes reemplazar la cámara por tu logotipo.</p></div><button class="btn" id="cx-logout" type="button">Cerrar sesión</button></div>
-    <label>Seleccionar tu logotipo o imagen (PNG recomendado · JPG o WEBP · máximo 8 MB)</label>
-    <input id="cx-hero-file" type="file" accept="image/png,image/jpeg,image/webp">
-    <button class="btn" id="cx-hero-save" type="button">Actualizar imagen junto al mensaje</button>
-    <div id="cx-hero-msg" class="cx-admin-status" aria-live="polite"></div>
-   </div>
-   <div class="cx-admin-panel">
-    <div class="cx-admin-top"><div><h2 style="margin:0">Logotipo COIMBRAX del encabezado</h2><p style="color:#b7d0df;margin:4px 0">Sube el logo que aparecerá en el encabezado de la página pública.</p></div></div>
+    <div class="cx-admin-top"><div><h2 style="margin:0">Logotipo COIMBRAX</h2><p style="color:#b7d0df;margin:4px 0">Sube el logo que aparecerá en el encabezado de la página pública.</p></div><button class="btn" id="cx-logout" type="button">Cerrar sesión</button></div>
     <label>Seleccionar logotipo (PNG, JPG o WEBP · máximo 8 MB)</label>
     <input id="cx-logo-file" type="file" accept="image/png,image/jpeg,image/webp">
     <button class="btn" id="cx-logo-save" type="button">Subir / actualizar logotipo</button>
@@ -250,8 +241,8 @@ footer p{font-size:12px;line-height:1.8}
     <a class="btn-outline" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20asesoramiento%20para%20un%20sistema%20de%20seguridad">Hablar con un asesor</a>
    </div>
   </div>
-  <div class="security-art" aria-label="Imagen principal COIMBRAX">
-   <div class="camera-scene" id="cx-hero-scene"><img id="cx-hero-photo" class="hero-logo-photo" alt="Logotipo o imagen principal COIMBRAX" hidden><span class="floating-tag tag-one">VIDEOVIGILANCIA HD</span><div class="camera-icon">📹</div><span class="floating-tag tag-two">PROTECCIÓN 24/7*</span></div>
+  <div class="security-art" aria-label="Ilustración de cámara de seguridad">
+   <div class="camera-scene" id="cx-hero-scene"><img id="cx-hero-photo" class="hero-logo-photo" alt="Logotipo COIMBRAX" hidden><div id="cx-hero-placeholder" class="hero-logo-placeholder">COIMBRA <span>X STORE</span></div></div>
   </div>
  </div>
 </section>
@@ -368,7 +359,6 @@ footer p{font-size:12px;line-height:1.8}
  const SUPABASE_ANON_KEY = "sb_publishable_1nspsmK8innKmEBA6ljcPg_vZ6OcwKv";
  const BUCKET = "store-products";
  const LOGO_PATH = "branding/coimbra-logo";
- const HERO_IMAGE_PATH = "branding/hero-logo";
  const isAdminRoute = new URLSearchParams(location.search).get("admin") === "1";
  const el = id => document.getElementById(id);
  const money = n => "Bs " + Number(n || 0).toLocaleString("es-BO");
@@ -378,22 +368,22 @@ footer p{font-size:12px;line-height:1.8}
  function showLogo(){
    if(!db) return;
    const {data} = db.storage.from(BUCKET).getPublicUrl(LOGO_PATH);
-   const img = el("cx-brand-logo");
-   if(!img) return;
-   img.onload = () => { img.hidden = false; if(el("cx-brand-text")) el("cx-brand-text").hidden = true; };
-   img.onerror = () => { img.hidden = true; if(el("cx-brand-text")) el("cx-brand-text").hidden = false; };
-   img.src = data.publicUrl + "?v=" + Date.now();
- }
+   const url = data.publicUrl + "?v=" + Date.now();
 
- function loadHeroImage(){
-   if(!db) return;
-   const {data} = db.storage.from(BUCKET).getPublicUrl(HERO_IMAGE_PATH);
-   const img = el("cx-hero-photo");
-   const scene = el("cx-hero-scene");
-   if(!img || !scene) return;
-   img.onload = () => { img.hidden = false; scene.classList.add("has-hero-image"); };
-   img.onerror = () => { img.hidden = true; scene.classList.remove("has-hero-image"); };
-   img.src = data.publicUrl + "?v=" + Date.now();
+   const headerImg = el("cx-brand-logo");
+   if(headerImg){
+     headerImg.onload = () => { headerImg.hidden = false; if(el("cx-brand-text")) el("cx-brand-text").hidden = true; };
+     headerImg.onerror = () => { headerImg.hidden = true; if(el("cx-brand-text")) el("cx-brand-text").hidden = false; };
+     headerImg.src = url;
+   }
+
+   const heroImg = el("cx-hero-photo");
+   const heroPlaceholder = el("cx-hero-placeholder");
+   if(heroImg){
+     heroImg.onload = () => { heroImg.hidden = false; if(heroPlaceholder) heroPlaceholder.hidden = true; };
+     heroImg.onerror = () => { heroImg.hidden = true; if(heroPlaceholder) heroPlaceholder.hidden = false; };
+     heroImg.src = url;
+   }
  }
  async function verifyAdmin(){
    const {data:{user},error} = await db.auth.getUser();
@@ -406,7 +396,6 @@ footer p{font-size:12px;line-height:1.8}
  async function loadPublicCatalog(){
    if(!db) return;
    showLogo();
-   loadHeroImage();
    const {data,error} = await db.from("store_products").select("*").eq("published",true).order("sort_order",{ascending:true}).order("created_at",{ascending:false});
    if(error || !data || !data.length) return;
    const grid = document.querySelector(".kit-grid");
@@ -482,21 +471,6 @@ footer p{font-size:12px;line-height:1.8}
    }
    return urls;
  }
- el("cx-hero-save").addEventListener("click",async()=>{
-   try{
-     if(!(await verifyAdmin()))throw new Error("Tu sesión no tiene permisos de administrador.");
-     const file=el("cx-hero-file").files[0];
-     if(!file)throw new Error("Selecciona primero tu logotipo o imagen.");
-     if(file.size>8*1024*1024)throw new Error("La imagen debe pesar máximo 8 MB.");
-     if(!["image/png","image/jpeg","image/webp"].includes(file.type))throw new Error("Usa una imagen PNG, JPG o WEBP.");
-     msg("cx-hero-msg","Subiendo imagen…");
-     const {error}=await db.storage.from(BUCKET).upload(HERO_IMAGE_PATH,file,{upsert:true,cacheControl:"0",contentType:file.type});
-     if(error)throw error;
-     msg("cx-hero-msg","Imagen actualizada. Ya aparece junto a “Conectamos tecnología” en la página pública.");
-     loadHeroImage();
-   }catch(e){msg("cx-hero-msg","Error: "+(e.message||"No se pudo subir la imagen."));}
- });
-
  el("cx-logo-save").addEventListener("click",async()=>{
    try{
      if(!(await verifyAdmin()))throw new Error("Tu sesión no tiene permisos de administrador.");
