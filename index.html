@@ -16,12 +16,13 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 a{text-decoration:none}
 .container{width:min(1160px,92%);margin:auto}
 header{position:sticky;top:0;z-index:50;background:rgba(2,12,24,.94);border-bottom:1px solid rgba(39,205,255,.34);backdrop-filter:blur(14px);box-shadow:0 8px 30px #0006}
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{color:#fff;font-size:23px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{color:#fff;font-size:23px;font-weight:900;letter-spacing:1px;white-space:nowrap;display:flex;align-items:center;gap:12px}.logo-mark{width:54px;height:54px;object-fit:contain;padding:5px;border-radius:14px;background:linear-gradient(145deg,#ffffff18,#ffffff05);border:1px solid #35dfff70;box-shadow:0 0 24px #00cfff30,inset 0 0 18px #00cfff12;flex-shrink:0}.logo-mark[hidden]{display:none!important}.logo-copy{display:flex;flex-direction:column;line-height:1.08}.logo-copy small{font-size:9px;letter-spacing:2.2px;color:#7edff4;font-weight:800;margin-top:5px}
 .logo span span{color:var(--cyan)}
 .nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .nav-links a{color:#d9e8f2;font-size:13px;font-weight:700}
 .nav-links a:hover{color:var(--cyan)}
+#cx-scroll-progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,#16c9ef,#8df5ff);box-shadow:0 0 12px #16c9ef;z-index:2;transition:width .08s linear}
 .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#4be4ff,#16b9e4);color:#032039;padding:13px 20px;border-radius:999px;font-weight:900;font-size:13px;transition:.25s;border:0;box-shadow:0 6px 0 #087da5,0 12px 25px #0005,0 0 18px #16c9ef30}
 .nav-cta:hover,.btn:hover{transform:translateY(-4px);box-shadow:0 9px 0 #087da5,0 18px 35px #0006,0 0 25px #16c9ef75}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,rgba(0,208,255,.25),transparent 38%),radial-gradient(ellipse at 10% 15%,rgba(0,190,255,.13),transparent 40%),linear-gradient(115deg,#020a14,#06213a 58%,#020d1b);color:#fff}
@@ -175,7 +176,7 @@ footer p{font-size:12px;line-height:1.8}
  .service-card,.kit-card,.person-card,.brand{transform:none!important}
 }
 @media(max-width:480px){
- .logo{font-size:20px}.nav-links{gap:9px}.nav-links a{font-size:10px}
+ .logo{font-size:19px}.logo-mark{width:46px;height:46px}.logo-copy small{font-size:8px}.nav-links{gap:9px}.nav-links a{font-size:10px}
  .card-grid,.footer-grid{grid-template-columns:1fr}.platform-points{grid-template-columns:1fr}
  .price-line{align-items:flex-start;flex-direction:column}.installed{text-align:left}
  .cx-admin-grid{grid-template-columns:1fr}#cx-admin{padding:20px 0}.cx-admin-panel{padding:16px}
@@ -186,8 +187,9 @@ footer p{font-size:12px;line-height:1.8}
 </head>
 <body>
 <header>
+ <div id="cx-scroll-progress" aria-hidden="true"></div>
  <div class="container nav">
-  <a class="logo" href="#inicio"><span id="cx-brand-text">COIMBRA <span>X STORE</span></span></a>
+  <a class="logo" href="#inicio" aria-label="COIMBRA X STORE - Inicio"><img id="cx-header-logo" class="logo-mark" alt="Logotipo COIMBRA X STORE" hidden><span class="logo-copy"><span id="cx-brand-text">COIMBRA <span>X STORE</span></span><small>TECNOLOGÍA & SEGURIDAD</small></span></a>
   <nav class="nav-links" aria-label="Navegación principal">
    <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#modelo">Nuestra plataforma</a><a href="#servicios">Servicios</a><a href="#kits">Kits</a><a href="#marcas">Marcas</a><a href="#youtube">YouTube</a><a href="#contactos">Contactos</a>
    <a class="nav-cta" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20cotizar%20un%20proyecto">Cotizar</a>
@@ -372,15 +374,26 @@ footer p{font-size:12px;line-height:1.8}
  const db = window.supabase?.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
  function showLogo(){
-   const img = el("cx-hero-logo");
-   if(!img || !db) return;
+   if(!db) return;
    const {data} = db.storage.from(BUCKET).getPublicUrl(LOGO_PATH);
-   if(data?.publicUrl){
+   if(!data?.publicUrl) return;
+   const logoUrl = data.publicUrl + "?v=" + Date.now();
+   [el("cx-header-logo"),el("cx-hero-logo")].filter(Boolean).forEach(img=>{
      img.onload = () => { img.hidden = false; };
      img.onerror = () => { img.hidden = true; };
-     img.src = data.publicUrl + "?v=" + Date.now();
-   }
+     img.src = logoUrl;
+   });
  }
+ // Indicador fino de avance de lectura: un detalle visual y útil al recorrer la página.
+ const progress = el("cx-scroll-progress");
+ const updateProgress = () => {
+   if(!progress) return;
+   const max = document.documentElement.scrollHeight - window.innerHeight;
+   progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+ };
+ window.addEventListener("scroll",updateProgress,{passive:true});
+ window.addEventListener("resize",updateProgress);
+ updateProgress();
  async function verifyAdmin(){
    const {data:{user},error} = await db.auth.getUser();
    if(error || !user) return false;
