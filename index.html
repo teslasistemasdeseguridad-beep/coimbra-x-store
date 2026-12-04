@@ -121,6 +121,34 @@ footer p{font-size:12px;line-height:1.8}
  .price-line{align-items:flex-start;flex-direction:column}.installed{text-align:left}
  .tag-one{left:-8px}.tag-two{right:-8px}
 }
+
+/* ===== NUEVA IDENTIDAD COIMBRAX ===== */
+.platform{background:#071b30;color:#fff}
+.platform .section-title{color:#fff}
+.platform .section-desc{color:#c3d7e5}
+.platform-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;margin-top:32px;align-items:stretch}
+.platform-copy,.platform-highlight{border:1px solid #16c9ef42;background:#ffffff09;border-radius:20px;padding:28px}
+.platform-copy p{color:#d1e1ec;margin-top:12px}
+.platform-highlight{background:linear-gradient(145deg,#0b3b5b,#08243d)}
+.platform-highlight h3{color:var(--cyan);font-size:22px;margin-bottom:10px}
+.platform-points{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.platform-point{padding:15px;background:#ffffff0b;border:1px solid #ffffff16;border-radius:13px;color:#e3f1f8;font-size:13px}
+.platform-point strong{display:block;color:var(--cyan);font-size:14px;margin-bottom:4px}
+.platform-slogan{font-size:clamp(23px,3vw,34px);font-weight:900;line-height:1.2;color:#fff;margin:18px 0}
+.youtube-section{background:#f1f6fa}
+.youtube-panel{margin-top:30px;padding:30px;border-radius:20px;background:linear-gradient(120deg,#071b30,#0b3d5b);color:#fff;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}
+.youtube-panel h3{font-size:25px;margin-bottom:8px}
+.youtube-panel p{color:#c8dce9;max-width:700px}
+.youtube-mark{font-size:54px;line-height:1}
+.youtube-note{font-size:12px;color:#617789;margin-top:12px}
+@media(max-width:800px){
+ .platform-grid{grid-template-columns:1fr}
+ .youtube-panel{grid-template-columns:1fr;text-align:center}
+ .youtube-mark{order:-1}
+ .platform-points{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){.platform-points{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -128,7 +156,7 @@ footer p{font-size:12px;line-height:1.8}
  <div class="container nav">
   <a class="logo" href="#inicio">COIMBRA <span>X STORE</span></a>
   <nav class="nav-links" aria-label="Navegación principal">
-   <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#kits">Kits</a><a href="#marcas">Marcas</a><a href="#contactos">Contactos</a>
+   <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#modelo">Nuestra plataforma</a><a href="#servicios">Servicios</a><a href="#kits">Kits</a><a href="#marcas">Marcas</a><a href="#youtube">YouTube</a><a href="#contactos">Contactos</a>
    <a class="nav-cta" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20cotizar%20un%20proyecto">Cotizar</a>
   </nav>
  </div>
@@ -138,8 +166,8 @@ footer p{font-size:12px;line-height:1.8}
  <div class="container hero-inner">
   <div class="hero-content">
    <div class="eyebrow">Tecnología & soluciones empresariales</div>
-   <h1>Seguridad inteligente.<br><span>Soluciones reales.</span></h1>
-   <p>Equipos de videovigilancia, instalación profesional y tecnología para hogares, comercios y empresas. Te acompañamos desde la elección del equipo hasta su puesta en funcionamiento.</p>
+   <h1>Conectamos tecnología.<br><span>Respaldamos soluciones.</span></h1>
+   <p>Somos una plataforma que conecta marcas reconocidas, proveedores especializados y profesionales técnicos para acercarte soluciones de seguridad confiables, con asesoramiento, instalación y respaldo postventa.</p>
    <div class="hero-actions">
     <a class="btn" href="#kits">VER PAQUETES DE CÁMARAS →</a>
     <a class="btn-outline" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20asesoramiento%20para%20un%20sistema%20de%20seguridad">Hablar con un asesor</a>
@@ -157,9 +185,32 @@ footer p{font-size:12px;line-height:1.8}
 </div></div>
 <section id="nosotros"><div class="container intro-grid">
  <div><div class="section-label">COIMBRA X STORE</div><h2 class="section-title">Más que equipos, soluciones completas.</h2>
- <p class="section-desc">Analizamos cada espacio para recomendar una solución adecuada. Integramos cámaras, grabadores, cableado, configuración y monitoreo desde el teléfono, de acuerdo con las características de cada proyecto.</p>
+ <p class="section-desc">Conectamos distintas marcas y soluciones de seguridad con proveedores especializados y profesionales técnicos. Analizamos cada espacio para recomendar equipos adecuados e integrar cámaras, grabadores, cableado, configuración y monitoreo desde el teléfono.</p>
  <a class="btn" href="https://wa.me/59174176688?text=Hola%2C%20deseo%20asesoramiento%20para%20mi%20proyecto" style="margin-top:24px">SOLICITAR ASESORAMIENTO</a></div>
  <div class="visual-panel"><div class="big-icon">🛡️</div><small>TECNOLOGÍA · CONFIANZA · SERVICIO</small></div>
+</div></section>
+<section class="platform" id="modelo"><div class="container">
+ <div class="section-label">El modelo COIMBRAX</div>
+ <h2 class="section-title">Más que una tienda, una plataforma que conecta soluciones.</h2>
+ <p class="section-desc">Integramos marcas de tecnología y seguridad, alianzas con importadoras y distribuidores, y profesionales técnicos para ofrecer una experiencia completa: desde la elección del equipo hasta el servicio postventa.</p>
+ <div class="platform-grid">
+  <div class="platform-copy">
+   <div class="eyebrow">Nuestra propuesta de valor</div>
+   <div class="platform-slogan">Unimos las mejores marcas. Acercamos tecnología. Respondemos con servicio.</div>
+   <p>En COIMBRAX seleccionamos alternativas de diferentes fabricantes y trabajamos con proveedores especializados para ayudarte a encontrar el producto adecuado para tu hogar, negocio o empresa.</p>
+   <p>Nuestro compromiso no termina con la venta: buscamos acompañarte con instalación, configuración, soporte y atención postventa.</p>
+  </div>
+  <div class="platform-highlight">
+   <h3>Una conexión. Cinco pilares.</h3>
+   <div class="platform-points">
+    <div class="platform-point"><strong>Marcas reconocidas</strong>Alternativas de tecnología y seguridad.</div>
+    <div class="platform-point"><strong>Alianzas estratégicas</strong>Trabajo con importadoras y distribuidores.</div>
+    <div class="platform-point"><strong>Soluciones integrales</strong>Equipos adecuados a cada necesidad.</div>
+    <div class="platform-point"><strong>Servicio técnico</strong>Instalación, configuración y mantenimiento.</div>
+    <div class="platform-point"><strong>Respaldo postventa</strong>Acompañamiento después de la compra.</div>
+   </div>
+  </div>
+ </div>
 </div></section>
 <section class="services" id="servicios"><div class="container">
  <div class="section-label">Nuestras soluciones</div><h2 class="section-title">Tecnología aplicada a tu seguridad.</h2><p class="section-desc">Soluciones para espacios residenciales, comerciales y empresariales.</p>
@@ -202,6 +253,15 @@ footer p{font-size:12px;line-height:1.8}
  <div class="brand-grid"><div class="brand">HIKVISION</div><div class="brand">DAHUA</div><div class="brand">UNIVIEW</div><div class="brand">EZVIZ</div><div class="brand">IMOU</div><div class="brand">TP-Link</div><div class="brand">ZKTeco</div><div class="brand">HiLook</div></div>
  <p class="brand-note">Las marcas y nombres comerciales pertenecen a sus respectivos titulares. Disponibilidad sujeta a cotización y existencias.</p>
 </div></section>
+<section class="youtube-section" id="youtube"><div class="container">
+ <div class="section-label">Mira la tecnología en acción</div>
+ <h2 class="section-title">Comprueba la calidad de imagen de nuestros equipos.</h2>
+ <p class="section-desc">En nuestro canal compartiremos demostraciones y pruebas de cámaras: calidad de imagen, visión nocturna, Full Color, nitidez y funcionamiento en condiciones reales.</p>
+ <div class="youtube-panel">
+  <div><h3>COIMBRAX en YouTube</h3><p>Queremos que conozcas lo que compras. Muy pronto podrás ver aquí nuestros videos demostrativos y comparar el rendimiento de distintas soluciones de videovigilancia.</p><p class="youtube-note">El reproductor y el botón para visitar el canal se activarán cuando incorporemos el enlace oficial de YouTube.</p></div>
+  <div class="youtube-mark" aria-hidden="true">▶️</div>
+ </div>
+</div></section>
 <section class="contact"><div class="container"><div class="eyebrow">Hablemos de tu proyecto</div><h2>¿Listo para mejorar tu seguridad?</h2><p>Cuéntanos qué necesitas. Te ayudaremos a encontrar una solución adecuada.</p><a class="btn" style="margin-top:22px" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones%20de%20seguridad">CONTACTAR POR WHATSAPP</a></div></section>
 <section class="people" id="contactos"><div class="container">
  <div class="eyebrow">Atención personalizada</div><h2 class="section-title">Estamos para ayudarte</h2><p class="section-desc">Comunícate directamente con nuestro equipo para recibir atención comercial o administrativa.</p>
@@ -220,7 +280,7 @@ footer p{font-size:12px;line-height:1.8}
   <div><h3>Síguenos</h3><p>Encuéntranos en nuestras redes sociales:</p><div class="social-links"><a href="https://www.facebook.com/profile.php?id=61592550702024" target="_blank" rel="noopener">Facebook</a><a href="https://www.facebook.com/profile.php?id=61593681965429" target="_blank" rel="noopener">Facebook 2</a><a href="https://www.tiktok.com/@soluciones_empresariale2" target="_blank" rel="noopener">TikTok</a></div></div>
  </div>
  <div class="admin-note"><strong>INFORMACIÓN ADMINISTRATIVA</strong><br>Nuestras oficinas administrativas están destinadas exclusivamente a la atención de pagos y a la coordinación y programación de compras e instalaciones. Por motivos de seguridad y control logístico, los equipos y materiales permanecen resguardados en nuestro almacén y serán liberados para su entrega o instalación una vez confirmado el pago correspondiente al servicio contratado.</div>
- <div class="footer-bottom">© 2026 COIMBRA X STORE. Todos los derechos reservados.</div>
+ <div class="footer-bottom">COIMBRAX · Tecnología & Soluciones Empresariales. Conectamos tecnología. Respaldamos soluciones. © 2026 Todos los derechos reservados.</div>
 </div></footer>
 <a class="whatsapp" href="https://wa.me/59174176688" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">✆</a>
 </body>
