@@ -183,17 +183,69 @@ footer p{font-size:12px;line-height:1.8}
  .tech-node{font-size:9px;padding:8px 10px}.tech-shield{font-size:52px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* ===== COIMBRA X STORE · ENCABEZADO PREMIUM VIOLETA ===== */
+:root{--cx-violet:#a855f7;--cx-violet2:#6d28d9;--cx-lilac:#e9d5ff}
+html{scroll-padding-top:105px}
+.cx-premium-header{background:rgba(5,4,10,.96);border-bottom:1px solid rgba(168,85,247,.35);box-shadow:0 12px 38px rgba(0,0,0,.55);backdrop-filter:blur(18px)}
+.cx-nav-layout{min-height:96px;display:grid;grid-template-columns:minmax(250px,1fr) auto 76px;align-items:center;gap:28px;padding:10px 0}
+.cx-wordmark{display:flex;align-items:center;min-width:0}
+.cx-wordmark #cx-brand-text{font-size:clamp(19px,2vw,27px);font-weight:950;letter-spacing:.5px;color:#fff}
+.cx-wordmark #cx-brand-text span{color:#b45cff}
+.cx-wordmark .logo-copy small{font-size:9px;letter-spacing:4px;color:#d8b4fe;margin-top:8px}
+.cx-main-menu{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.55vw,25px);flex-wrap:nowrap;white-space:nowrap}
+.cx-main-menu a{position:relative;color:#f4effa;font-size:12px;font-weight:700;letter-spacing:.15px;padding:12px 0;transition:color .2s}
+.cx-main-menu a:not(.nav-cta):after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;background:linear-gradient(90deg,#d946ef,#8b5cf6);transition:right .25s}
+.cx-main-menu a:hover{color:#d8b4fe}
+.cx-main-menu a:hover:after{right:0}
+.cx-main-menu .nav-cta{padding:11px 18px;border-radius:6px;color:#fff;background:linear-gradient(110deg,#c026d3,#7c3aed);box-shadow:0 7px 24px #8b5cf655;font-size:12px}
+.cx-main-menu .nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 28px #a855f777}
+.cx-header-emblem{width:68px;height:68px;display:grid;place-items:center;justify-self:end;border-radius:18px;background:radial-gradient(circle at 50% 45%,#a855f72b,transparent 72%);border:1px solid #a855f74d;box-shadow:0 0 28px #8b5cf633,inset 0 0 18px #a855f71c}
+.cx-header-emblem img{width:58px;height:58px;object-fit:contain;filter:drop-shadow(0 0 12px #a855f799)}
+.cx-header-emblem img[hidden]{display:none!important}
+#cx-scroll-progress{background:linear-gradient(90deg,#d946ef,#8b5cf6,#c084fc);box-shadow:0 0 14px #a855f7}
+.cx-menu-toggle{display:none}
+/* El primer pantallazo adopta el acabado negro/violeta de la referencia. */
+.hero{background:radial-gradient(ellipse at 78% 48%,rgba(147,51,234,.25),transparent 39%),radial-gradient(ellipse at 12% 12%,rgba(126,34,206,.18),transparent 42%),linear-gradient(115deg,#05030a,#10091b 58%,#07040d)}
+.hero:before{background:linear-gradient(90deg,transparent 49.8%,#a855f71c 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,#a855f71c 50%,transparent 50.2%);background-size:70px 70px}
+.hero:after{border-color:#a855f72d;box-shadow:0 0 0 45px #a855f70d,0 0 0 90px #a855f708}
+.hero .eyebrow,.hero h1 span{color:#c084fc}
+.hero .btn{background:linear-gradient(110deg,#d946ef,#8b5cf6);color:#fff;box-shadow:0 6px 0 #5b21b6,0 12px 25px #0008,0 0 22px #a855f744}
+.hero .btn:hover{box-shadow:0 9px 0 #5b21b6,0 18px 35px #0009,0 0 28px #a855f777}
+.btn-outline{border-color:#c084fc;color:#f5eaff}
+.tech-display{background:radial-gradient(circle,#48216b 0%,#1b1030 42%,#080510 75%);border-color:#b56bff66;box-shadow:0 0 60px #a855f733,inset 0 0 70px #a855f722}
+.tech-ring{border-color:#c084fc66;box-shadow:0 0 20px #a855f733}
+.ring-three{border-color:#d8b4fe99}
+.tech-core{background:radial-gradient(circle,#69349a,#160b29 75%);border-color:#d8b4fe;box-shadow:0 0 35px #a855f777,inset 0 0 25px #a855f733}
+.tech-node{border-color:#c084fc88;background:#160d25f2;box-shadow:0 0 20px #a855f733}
+.tech-line{background:linear-gradient(90deg,transparent,#c084fc,transparent);box-shadow:0 0 10px #a855f7}
+@media(max-width:1100px) and (min-width:801px){.cx-nav-layout{grid-template-columns:1fr auto 64px;gap:16px}.cx-main-menu{gap:11px}.cx-main-menu a{font-size:11px}.cx-header-emblem{width:60px;height:60px}.cx-header-emblem img{width:51px;height:51px}}
+@media(max-width:800px){
+ .cx-nav-layout{min-height:78px;display:grid;grid-template-columns:1fr 46px 58px;gap:12px;padding:9px 0}
+ .cx-wordmark #cx-brand-text{font-size:20px}.cx-wordmark .logo-copy small{font-size:8px;letter-spacing:2.7px}
+ .cx-header-emblem{grid-column:3;grid-row:1;width:54px;height:54px;border-radius:14px}.cx-header-emblem img{width:46px;height:46px}
+ .cx-menu-toggle{grid-column:2;grid-row:1;display:flex;width:42px;height:42px;border:1px solid #a855f766;border-radius:12px;background:#180d27;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
+ .cx-menu-toggle span{width:19px;height:2px;background:#e9d5ff;border-radius:3px;transition:.2s}
+ .cx-menu-toggle.is-open span:first-child{transform:translateY(7px) rotate(45deg)}.cx-menu-toggle.is-open span:nth-child(2){opacity:0}.cx-menu-toggle.is-open span:last-child{transform:translateY(-7px) rotate(-45deg)}
+ .cx-main-menu{display:none;grid-column:1/-1;grid-row:2;flex-direction:column;align-items:stretch;gap:0;padding:8px 14px 14px;background:rgba(10,6,18,.98);border:1px solid #a855f744;border-radius:14px;white-space:normal;box-shadow:0 18px 35px #0009}
+ .cx-main-menu.is-open{display:flex}.cx-main-menu a{font-size:13px;padding:11px 5px;border-bottom:1px solid #ffffff12}.cx-main-menu a:after{display:none}.cx-main-menu .nav-cta{margin-top:10px;text-align:center;border:0;padding:12px}
+ .hero-inner{padding-top:48px}
+}
+@media(max-width:480px){.cx-wordmark #cx-brand-text{font-size:18px}.cx-wordmark .logo-copy small{font-size:7px;letter-spacing:2px}.cx-nav-layout{grid-template-columns:1fr 42px 50px;gap:8px}.cx-header-emblem{width:48px;height:48px}.cx-header-emblem img{width:41px;height:41px}.cx-menu-toggle{width:39px;height:39px}}
+
 </style>
 </head>
 <body>
-<header>
+<header class="cx-premium-header">
  <div id="cx-scroll-progress" aria-hidden="true"></div>
- <div class="container nav">
-  <a class="logo" href="#inicio" aria-label="COIMBRA X STORE - Inicio"><img id="cx-header-logo" class="logo-mark" alt="Logotipo COIMBRA X STORE" hidden><span class="logo-copy"><span id="cx-brand-text">COIMBRA <span>X STORE</span></span><small>TECNOLOGÍA & SEGURIDAD</small></span></a>
-  <nav class="nav-links" aria-label="Navegación principal">
+ <div class="container nav cx-nav-layout">
+  <a class="logo cx-wordmark" href="#inicio" aria-label="COIMBRA X STORE - Inicio"><span class="logo-copy"><span id="cx-brand-text">COIMBRA <span>X STORE</span></span><small>TECNOLOGÍA & SEGURIDAD</small></span></a>
+  <button class="cx-menu-toggle" id="cx-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="nav-links cx-main-menu" id="cx-main-menu" aria-label="Navegación principal">
    <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#modelo">Nuestra plataforma</a><a href="#servicios">Servicios</a><a href="#kits">Kits</a><a href="#marcas">Marcas</a><a href="#youtube">YouTube</a><a href="#contactos">Contactos</a>
    <a class="nav-cta" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20cotizar%20un%20proyecto">Cotizar</a>
   </nav>
+  <a class="cx-header-emblem" href="#inicio" aria-label="Logotipo COIMBRA X STORE"><img id="cx-header-logo" alt="Logotipo COIMBRA X STORE" hidden></a>
  </div>
 </header>
 
@@ -248,7 +300,6 @@ footer p{font-size:12px;line-height:1.8}
   <div class="hero-content">
    <div class="eyebrow">Tecnología & soluciones empresariales</div>
    <div class="hero-brandline">
-    <img id="cx-hero-logo" alt="Logotipo oficial COIMBRA X STORE" hidden>
     <h1>Conectamos tecnología.<br><span>Respaldamos soluciones.</span></h1>
    </div>
    <p>Somos una plataforma que conecta marcas reconocidas, proveedores especializados y profesionales técnicos para acercarte soluciones de seguridad confiables, con asesoramiento, instalación y respaldo postventa.</p>
@@ -378,7 +429,7 @@ footer p{font-size:12px;line-height:1.8}
    const {data} = db.storage.from(BUCKET).getPublicUrl(LOGO_PATH);
    if(!data?.publicUrl) return;
    const logoUrl = data.publicUrl + "?v=" + Date.now();
-   [el("cx-header-logo"),el("cx-hero-logo")].filter(Boolean).forEach(img=>{
+   [el("cx-header-logo")].filter(Boolean).forEach(img=>{
      img.onload = () => { img.hidden = false; };
      img.onerror = () => { img.hidden = true; };
      img.src = logoUrl;
@@ -394,6 +445,20 @@ footer p{font-size:12px;line-height:1.8}
  window.addEventListener("scroll",updateProgress,{passive:true});
  window.addEventListener("resize",updateProgress);
  updateProgress();
+ const menuToggle = el("cx-menu-toggle");
+ const mainMenu = el("cx-main-menu");
+ if(menuToggle && mainMenu){
+   menuToggle.addEventListener("click",()=>{
+     const opened = mainMenu.classList.toggle("is-open");
+     menuToggle.classList.toggle("is-open",opened);
+     menuToggle.setAttribute("aria-expanded",String(opened));
+     menuToggle.setAttribute("aria-label",opened ? "Cerrar menú" : "Abrir menú");
+   });
+   mainMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+     mainMenu.classList.remove("is-open");menuToggle.classList.remove("is-open");
+     menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Abrir menú");
+   }));
+ }
  async function verifyAdmin(){
    const {data:{user},error} = await db.auth.getUser();
    if(error || !user) return false;
