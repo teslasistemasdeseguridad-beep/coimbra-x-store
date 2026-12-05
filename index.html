@@ -1,713 +1,1295 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#041326">
-<meta name="description" content="COIMBRA X STORE: cámaras de seguridad, videovigilancia, instalación profesional y soluciones tecnológicas en Bolivia.">
-<title>COIMBRA X STORE | Tecnología & Seguridad</title>
-<style>
-:root{--navy:#06182c;--navy2:#0a2945;--cyan:#16c9ef;--blue:#087da5;--ink:#eaf6ff;--muted:#b7ccdc;--paper:#030b16;--white:#fff;--line:#28516b;--green:#20c66b}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:radial-gradient(ellipse at 12% 8%,rgba(0,190,255,.18),transparent 34%),radial-gradient(ellipse at 88% 28%,rgba(20,95,190,.20),transparent 36%),radial-gradient(ellipse at 48% 92%,rgba(0,220,190,.10),transparent 38%),linear-gradient(135deg,#020812,#06182b 48%,#020b17);background-attachment:fixed;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.27;background-image:linear-gradient(rgba(58,190,235,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(58,190,235,.075) 1px,transparent 1px),radial-gradient(circle at 1px 1px,rgba(72,220,255,.42) 1px,transparent 1.8px);background-size:54px 54px,54px 54px,108px 108px;mask-image:linear-gradient(to bottom,#000,transparent)}
-body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.15;background:linear-gradient(118deg,transparent 0 28%,rgba(0,205,255,.25) 28.08%,transparent 28.2% 70%,rgba(0,205,255,.18) 70.08%,transparent 70.2%),linear-gradient(28deg,transparent 0 42%,rgba(0,205,255,.16) 42.08%,transparent 42.2%)}
-a{text-decoration:none}
-.container{width:min(1160px,92%);margin:auto}
-header{position:sticky;top:0;z-index:50;background:rgba(2,12,24,.94);border-bottom:1px solid rgba(39,205,255,.34);backdrop-filter:blur(14px);box-shadow:0 8px 30px #0006}
-.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{color:#fff;font-size:23px;font-weight:900;letter-spacing:1px;white-space:nowrap;display:flex;align-items:center;gap:12px}.logo-mark{width:54px;height:54px;object-fit:contain;padding:5px;border-radius:14px;background:linear-gradient(145deg,#ffffff18,#ffffff05);border:1px solid #35dfff70;box-shadow:0 0 24px #00cfff30,inset 0 0 18px #00cfff12;flex-shrink:0}.logo-mark[hidden]{display:none!important}.logo-copy{display:flex;flex-direction:column;line-height:1.08}.logo-copy small{font-size:9px;letter-spacing:2.2px;color:#7edff4;font-weight:800;margin-top:5px}
-.logo span span{color:var(--cyan)}
-.nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.nav-links a{color:#d9e8f2;font-size:13px;font-weight:700}
-.nav-links a:hover{color:var(--cyan)}
-#cx-scroll-progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,#16c9ef,#8df5ff);box-shadow:0 0 12px #16c9ef;z-index:2;transition:width .08s linear}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#4be4ff,#16b9e4);color:#032039;padding:13px 20px;border-radius:999px;font-weight:900;font-size:13px;transition:.25s;border:0;box-shadow:0 6px 0 #087da5,0 12px 25px #0005,0 0 18px #16c9ef30}
-.nav-cta:hover,.btn:hover{transform:translateY(-4px);box-shadow:0 9px 0 #087da5,0 18px 35px #0006,0 0 25px #16c9ef75}
-.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,rgba(0,208,255,.25),transparent 38%),radial-gradient(ellipse at 10% 15%,rgba(0,190,255,.13),transparent 40%),linear-gradient(115deg,#020a14,#06213a 58%,#020d1b);color:#fff}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 49.8%,#16c9ef12 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,#16c9ef12 50%,transparent 50.2%);background-size:70px 70px;mask-image:linear-gradient(to bottom,#000,transparent);pointer-events:none}
-.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #16c9ef25;border-radius:50%;right:-120px;top:-170px;box-shadow:0 0 0 45px #16c9ef0b,0 0 0 90px #16c9ef08;pointer-events:none}
-.hero-inner{position:relative;z-index:1;min-height:600px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding:70px 0;perspective:1200px}
-.eyebrow{color:var(--cyan);font-size:12px;font-weight:900;letter-spacing:3px;text-transform:uppercase}
-h1{font-size:clamp(39px,6vw,68px);line-height:1.03;margin:20px 0;text-shadow:0 8px 30px #0009}
-h1 span{color:var(--cyan)}
-.hero p{color:#d0e0eb;max-width:610px;font-size:17px}
-.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
-.btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #70dff5;color:#e7faff;padding:12px 20px;border-radius:999px;font-weight:800;font-size:13px;transition:.25s}
-.btn-outline:hover{background:#16c9ef18;transform:translateY(-3px)}
-.hero-brandline{display:flex;align-items:center;gap:22px;margin:22px 0}
-.hero-brandline h1{margin:0;flex:1}
-#cx-hero-logo{width:165px;height:165px;padding:10px;object-fit:contain;flex-shrink:0;border-radius:24px;background:linear-gradient(145deg,#ffffff18,#ffffff05);border:1px solid #35dfff70;box-shadow:0 0 32px #00cfff35,inset 0 0 24px #00cfff15;filter:drop-shadow(0 12px 22px #00cfff55);animation:cx-float 5s ease-in-out infinite}
-#cx-hero-logo[hidden]{display:none!important}
-@keyframes cx-float{0%,100%{transform:translateY(0) rotateY(-5deg)}50%{transform:translateY(-9px) rotateY(5deg)}}
-.security-art{min-height:390px;display:grid;place-items:center;position:relative}
-.tech-display{width:min(440px,100%);aspect-ratio:1;position:relative;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#0d456a 0%,#08243e 38%,#031326 72%);border:1px solid #16c9ef55;box-shadow:0 0 60px #00cfff25,inset 0 0 70px #00bfff20;overflow:hidden}
-.tech-display:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.8%,#16c9ef22 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,#16c9ef22 50%,transparent 50.2%);background-size:35px 35px}
-.tech-ring{position:absolute;border:1px solid #25d9ff55;border-radius:50%;box-shadow:0 0 20px #00cfff20}
-.ring-one{width:85%;height:85%;animation:tech-spin 22s linear infinite}
-.ring-two{width:65%;height:65%;border-style:dashed;animation:tech-spin 30s linear infinite reverse}
-.ring-three{width:45%;height:45%;border-color:#16c9ef88}
-.tech-core{position:relative;z-index:2;width:48%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle,#12618a,#061b31 75%);border:1px solid #4be4ff;box-shadow:0 0 35px #00cfff55,inset 0 0 25px #00cfff30}
-.tech-shield{font-size:65px;filter:drop-shadow(0 0 15px #16c9ef)}
-.tech-core-label{font-size:8px;font-weight:900;letter-spacing:2px;color:#d9faff;text-align:center}
-.tech-status{font-size:7px;color:#45e9ff;margin-top:8px;letter-spacing:1px}
-.tech-status span{display:inline-block;width:6px;height:6px;background:#26e98b;border-radius:50%;box-shadow:0 0 8px #26e98b}
-.tech-node{position:absolute;z-index:3;padding:10px 14px;border:1px solid #32dfff77;border-radius:12px;background:#061c31ef;color:#dffaff;font-size:11px;font-weight:900;box-shadow:0 0 20px #00cfff25;backdrop-filter:blur(10px)}
-.node-one{top:15%;left:0}.node-two{right:0;top:42%}.node-three{bottom:14%;left:12%}
-.tech-line{position:absolute;height:1px;background:linear-gradient(90deg,transparent,#16c9ef,transparent);box-shadow:0 0 10px #16c9ef}
-.line-one{width:90%;transform:rotate(35deg)}.line-two{width:90%;transform:rotate(-35deg)}
-@keyframes tech-spin{to{transform:rotate(360deg)}}
-.stats{background:rgba(3,17,32,.92);color:#fff;padding:24px 0;border-block:1px solid #16c9ef33;box-shadow:0 12px 35px #0004}
-.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
-.stat strong{display:block;color:var(--cyan);font-size:16px;letter-spacing:1px}.stat span{color:#c2d4e1;font-size:12px}
-section{padding:78px 0;position:relative}
-section:not(.hero):before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(37,197,239,.22),transparent)}
-.section-label{color:#16c9ef;font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
-.section-title{font-size:clamp(29px,4vw,43px);line-height:1.15;color:#f3fbff;margin:12px 0 15px}
-.section-desc{max-width:760px;color:#b7ccdc}
-.center{text-align:center}.center .section-desc{margin:auto}
-.intro-grid,.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.visual-panel{min-height:330px;border-radius:22px;background:radial-gradient(circle at 50% 40%,rgba(0,193,245,.34),transparent 38%),linear-gradient(145deg,#0a3452,#041426 78%);border:1px solid #2bcff54d;display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 55px #0007,inset 0 0 45px #16c9ef18;transform-style:preserve-3d;transition:.4s}
-.visual-panel:hover{transform:perspective(900px) rotateY(-3deg) rotateX(2deg)}
-.visual-panel .big-icon{font-size:120px;filter:drop-shadow(0 20px 22px #0009);transform:translateZ(45px)}
-.visual-panel small{position:absolute;bottom:22px;color:#bfefff;letter-spacing:3px;font-weight:900}
-.services,.kits,.brands{background:linear-gradient(135deg,rgba(5,23,41,.90),rgba(7,31,52,.82));color:#eaf6ff}
-.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
-.service-card,.kit-card{background:linear-gradient(145deg,rgba(12,39,62,.96),rgba(5,23,40,.96));border:1px solid rgba(36,195,240,.28);border-top:1px solid #7ceaff55;border-radius:18px;box-shadow:0 18px 48px #0005,inset 0 1px #ffffff15;transform-style:preserve-3d;transition:transform .4s,box-shadow .4s,border-color .4s}
-.service-card{padding:25px}
-.service-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:#e0f8ff;font-size:24px;margin-bottom:15px;box-shadow:0 9px 18px #0005,inset 0 2px 5px #ffffffaa;transform:translateZ(22px)}
-.service-card h3{color:#f0f9ff;margin-bottom:7px}.service-card p{font-size:14px;color:#bfd2e1}
-.project{background:rgba(3,17,32,.92);color:#fff}
-.project .section-desc{color:#c1d4e2}
-.project-list{display:grid;gap:12px;margin-top:24px}
-.project-item{padding:13px 16px;background:#0c2c48;border-left:3px solid var(--cyan);border-radius:0 10px 10px 0;color:#d8e8f3;box-shadow:0 10px 22px #0003;transition:.3s}
-.project-item:hover{transform:translateX(5px);background:#16c9ef18}
-.kit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:35px;align-items:stretch}
-.kit-card{padding:0;overflow:hidden;position:relative}
-.kit-head{padding:26px;background:linear-gradient(115deg,#063e60,#071a31);color:#fff;box-shadow:inset 0 -15px 30px #0003}
-.kit-head .kit-label{color:var(--cyan);font-size:11px;letter-spacing:2px;font-weight:900}
-.kit-head h3{font-size:27px;margin:5px 0}
-.kit-head p{color:#c4d9e7;font-size:13px}
-.kit-body{padding:25px;transform:translateZ(8px)}
-.kit-body ul{list-style:none;display:grid;gap:11px;margin:0 0 22px}
-.kit-body li{font-size:14px;color:#bfd2e1;padding-left:25px;position:relative}
-.kit-body li:before{content:"✓";position:absolute;left:0;color:#0799bd;font-weight:900}
-.price-line{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;border-top:1px solid rgba(73,191,226,.25);padding-top:18px;margin-top:10px}
-.price{font-size:31px;font-weight:900;color:#f0f9ff;line-height:1.1;text-shadow:0 4px 15px #16c9ef22}
-.price small{display:block;font-size:11px;color:#a9c1d1;font-weight:700;margin-top:5px}
-.installed{font-size:13px;color:#36d8f7;font-weight:900;text-align:right}
-.kit-card .btn{width:100%;margin-top:20px}
-.payment-note{margin-top:25px;padding:22px;border:1px solid rgba(50,205,241,.35);background:rgba(5,43,65,.92);border-radius:16px;color:#d8effa;font-size:14px}
-.payment-note strong{color:#fff}
-.brand-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
-.brand{background:rgba(8,37,59,.88);border:1px solid rgba(42,194,238,.30);border-radius:13px;min-height:78px;display:grid;place-items:center;padding:12px;color:#e7f8ff;font-size:18px;font-weight:900;box-shadow:0 12px 25px #0003;transition:.35s}
-.brand:nth-child(even){color:#39d9fa}
-.brand-note{font-size:10px;color:#a9c1d1;margin-top:17px}
-.contact{background:linear-gradient(115deg,rgba(3,43,69,.96),rgba(2,13,27,.98));color:#fff;text-align:center;padding:70px 0}
-.contact h2{font-size:clamp(29px,4vw,43px);margin:10px 0}
-.contact p{color:#c3d7e5}
-.people{background:rgba(3,17,32,.92);color:#fff}
-.people .section-desc{color:#c3d7e5}
-.people-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:28px}
-.person-card{padding:27px;border:1px solid #16c9ef42;background:linear-gradient(145deg,rgba(11,42,66,.88),rgba(4,20,36,.92));border-radius:18px;box-shadow:0 15px 35px #0004;transition:.35s}
-.person-card h3{font-size:22px}.person-card .role{color:var(--cyan);font-weight:900;margin:4px 0 12px}
-.person-card p{color:#c3d7e5;font-size:14px}
-.person-card .btn{margin-top:17px}
-.other-models{margin-top:22px;padding:24px;border:1px solid #16c9ef42;border-radius:18px;background:linear-gradient(145deg,#0b2a42,#041424)}
-.other-models h3{color:var(--cyan);margin-bottom:6px}.other-models p{color:#c3d7e5;font-size:14px}
-.platform{background:rgba(4,20,37,.86);color:#fff}
-.platform-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;margin-top:32px;align-items:stretch}
-.platform-copy,.platform-highlight{border:1px solid #16c9ef42;background:linear-gradient(145deg,rgba(11,42,66,.88),rgba(4,20,36,.92));border-radius:20px;padding:28px}
-.platform-copy p{color:#d1e1ec;margin-top:12px}
-.platform-highlight{background:linear-gradient(145deg,#0b3b5b,#08243d)}
-.platform-highlight h3{color:var(--cyan);font-size:22px;margin-bottom:10px}
-.platform-points{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
-.platform-point{padding:15px;background:#ffffff0b;border:1px solid #ffffff16;border-radius:13px;color:#e3f1f8;font-size:13px;box-shadow:0 10px 22px #0003}
-.platform-point strong{display:block;color:var(--cyan);font-size:14px;margin-bottom:4px}
-.platform-slogan{font-size:clamp(23px,3vw,34px);font-weight:900;line-height:1.2;color:#fff;margin:18px 0}
-.youtube-section{background:linear-gradient(135deg,rgba(5,23,41,.90),rgba(7,31,52,.82))}
-.youtube-panel{margin-top:30px;padding:30px;border-radius:20px;background:linear-gradient(120deg,#071b30,#0b3d5b);color:#fff;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;box-shadow:0 20px 45px #0005}
-.youtube-panel h3{font-size:25px;margin-bottom:8px}
-.youtube-panel p{color:#c8dce9;max-width:700px}
-.youtube-mark{font-size:54px;line-height:1}
-.youtube-note{font-size:12px;color:#a9c1d1;margin-top:12px}
-footer{background:rgba(1,8,17,.98);color:#a8bdcc;padding:42px 0 24px;border-top:1px solid rgba(34,183,225,.25)}
-.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:25px}
-footer h3{color:#fff;font-size:16px;margin-bottom:12px}
-footer p{font-size:12px;line-height:1.8}
-.social-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.social-links a{color:var(--cyan);border:1px solid #16c9ef55;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800}
-.admin-note{border-top:1px solid #1b3449;margin-top:28px;padding-top:17px;font-size:10px;line-height:1.8;color:#8299aa}
-.admin-note strong{color:var(--cyan)}
-.footer-bottom{border-top:1px solid #1b3449;margin-top:22px;padding-top:17px;font-size:11px;color:#71899b}
-.whatsapp{position:fixed;right:19px;bottom:19px;z-index:60;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-size:28px;box-shadow:0 8px 25px #0007,0 0 22px #20c66b55;transition:.3s}
-.whatsapp:hover{transform:translateY(-6px) scale(1.07)}
-.cx-admin-hidden{display:none!important}
-#cx-admin{min-height:100vh;padding:34px 0;background:linear-gradient(145deg,#030d19,#082b48);color:#edf8ff}
-.cx-admin-wrap{width:min(1100px,92%);margin:auto}
-.cx-admin-panel{background:#0b1f34;border:1px solid #16c9ef55;border-radius:18px;padding:22px;margin:18px 0}
-.cx-admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-#cx-admin input,#cx-admin textarea{width:100%;padding:12px;border-radius:9px;border:1px solid #28516b;background:#06182c;color:#fff;margin:6px 0 12px}
-#cx-admin label{font-size:12px;color:#b7d0df;font-weight:700}
-#cx-admin textarea{min-height:105px}
-.cx-admin-status{padding:11px 13px;border-radius:9px;background:#082c45;color:#b9f3ff;margin:12px 0;font-size:13px}
-.cx-admin-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:13px}
-.cx-admin-item{border:1px solid #16c9ef44;border-radius:13px;padding:13px;background:#071a2d}
-.cx-admin-item img{width:100%;height:135px;object-fit:cover;border-radius:8px}
-.cx-admin-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.cx-admin-actions button{cursor:pointer;border:1px solid #16c9ef88;border-radius:8px;padding:9px 12px;background:#0b3b59;color:#fff;font-weight:700}
-.cx-admin-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-@media(hover:hover) and (min-width:801px){.service-card:hover,.kit-card:hover,.brand:hover,.person-card:hover{transform:perspective(900px) rotateX(3deg) rotateY(-3deg) translateY(-9px);box-shadow:0 25px 45px #0006,0 0 25px #16c9ef25;border-color:#16c9ef99}.visual-panel:hover{transform:perspective(900px) rotateY(-3deg) rotateX(2deg)}}
-@media(max-width:800px){
- .nav{padding:13px 0;flex-direction:column;gap:10px}.nav-links{justify-content:center;gap:12px}.nav-links a{font-size:11px}
- .hero-inner{grid-template-columns:1fr;padding:58px 0;gap:22px}.hero-content{text-align:center}.hero p{margin:auto}.hero-actions{justify-content:center}
- .hero-brandline{flex-direction:column;gap:16px;text-align:center}
- #cx-hero-logo{width:125px;height:125px}
- .hero-brandline h1{font-size:clamp(34px,8vw,48px)}
- .security-art{min-height:300px}.tech-display{width:min(340px,90%);margin:auto}
- .stats-grid{grid-template-columns:1fr;gap:15px}
- section{padding:58px 0}.intro-grid,.project-grid{grid-template-columns:1fr;gap:25px}
- .visual-panel{min-height:250px}.card-grid{grid-template-columns:1fr 1fr}
- .kit-grid{grid-template-columns:1fr}.brand-grid{grid-template-columns:repeat(2,1fr)}
- .people-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}
- .platform-grid{grid-template-columns:1fr}.youtube-panel{grid-template-columns:1fr;text-align:center}.youtube-mark{order:-1}
- .platform-points{grid-template-columns:1fr 1fr}
- .service-card,.kit-card,.person-card,.brand{transform:none!important}
-}
-@media(max-width:480px){
- .logo{font-size:19px}.logo-mark{width:46px;height:46px}.logo-copy small{font-size:8px}.nav-links{gap:9px}.nav-links a{font-size:10px}
- .card-grid,.footer-grid{grid-template-columns:1fr}.platform-points{grid-template-columns:1fr}
- .price-line{align-items:flex-start;flex-direction:column}.installed{text-align:left}
- .cx-admin-grid{grid-template-columns:1fr}#cx-admin{padding:20px 0}.cx-admin-panel{padding:16px}
- .tech-node{font-size:9px;padding:8px 10px}.tech-shield{font-size:52px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+<meta name="theme-color" content="#050914">
 
-/* ===== HEADER PREMIUM: REFERENCIA NEGRO + VIOLETA ===== */
-:root{--cx-violet:#a855f7;--cx-violet2:#6d28d9;--cx-lilac:#e9d5ff}
-html{scroll-padding-top:108px}
-.cx-premium-header{position:sticky;top:0;z-index:1000;background:rgba(3,3,7,.97);border-bottom:1px solid rgba(190,130,255,.28);box-shadow:0 10px 35px rgba(0,0,0,.6);backdrop-filter:blur(18px)}
-.cx-nav-layout{min-height:104px;display:grid;grid-template-columns:minmax(260px,1fr) auto 92px;align-items:center;gap:34px;padding:10px 0}
-.cx-wordmark{display:flex;align-items:center;min-width:0;text-decoration:none}
-.cx-wordmark #cx-brand-text{font-size:clamp(22px,2.15vw,31px);line-height:1.05;font-weight:950;letter-spacing:-.7px;color:#fff;white-space:nowrap}
-.cx-wordmark #cx-brand-text span{color:#a855f7}
-.cx-wordmark .logo-copy small{display:block;font-size:10px;letter-spacing:5px;color:#e5d5f6;margin-top:9px;white-space:nowrap}
-.cx-main-menu{display:flex;align-items:center;justify-content:center;gap:clamp(17px,2.2vw,34px);flex-wrap:nowrap;white-space:nowrap}
-.cx-main-menu a,.cx-more summary{position:relative;color:#f7f3fb;font-size:14px;font-weight:600;letter-spacing:.1px;padding:13px 0;text-decoration:none;cursor:pointer;transition:color .2s}
-.cx-main-menu a:not(.nav-cta):after,.cx-more summary:after{content:"";position:absolute;left:0;right:100%;bottom:5px;height:2px;background:linear-gradient(90deg,#d946ef,#8b5cf6);transition:right .25s}
-.cx-main-menu a:hover,.cx-more summary:hover{color:#d8b4fe}
-.cx-main-menu a:hover:after,.cx-more:hover summary:after{right:0}
-.cx-more{position:relative;list-style:none}
-.cx-more summary{list-style:none}
-.cx-more summary::-webkit-details-marker{display:none}
-.cx-more summary:before{content:'⌄';font-size:12px;margin-left:5px;color:#c084fc}
-.cx-more[open] .cx-more-panel{display:grid}
-.cx-more-panel{display:none;position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);min-width:205px;padding:9px;background:rgba(12,7,20,.98);border:1px solid #a855f766;border-radius:13px;box-shadow:0 18px 42px #000b;gap:2px}
-.cx-more-panel a{padding:10px 12px;font-size:13px;border-radius:8px}
-.cx-more-panel a:hover{background:#a855f725}
-.cx-more-panel a:after{display:none}
-.cx-main-menu .nav-cta{padding:12px 22px;border-radius:7px;color:#fff;background:linear-gradient(110deg,#d946ef,#7c3aed);box-shadow:0 7px 24px #8b5cf655;font-size:13px;font-weight:800}
-.cx-main-menu .nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 28px #a855f777}
-.cx-header-emblem{width:82px;height:82px;display:grid;place-items:center;justify-self:end;border-radius:50%;background:radial-gradient(circle at 50% 45%,#a855f735,transparent 72%);border:1px solid #a855f766;box-shadow:0 0 30px #8b5cf644,inset 0 0 18px #a855f71c}
-.cx-header-emblem img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 0 13px #a855f7aa)}
-.cx-header-emblem img[hidden]{display:none!important}
-#cx-scroll-progress{height:2px;background:linear-gradient(90deg,#d946ef,#8b5cf6,#c084fc);box-shadow:0 0 14px #a855f7}
-.cx-menu-toggle{display:none}
-.hero-brandline{display:block;margin:18px 0 10px}.hero-brandline h1{font-size:clamp(42px,5.1vw,70px);line-height:1.02;letter-spacing:-2px;font-weight:950;color:#fff}.hero-brandline h1 span{color:#a855f7}.cx-hero-kicker{font-size:clamp(11px,1.2vw,15px);letter-spacing:6px;color:#e9d5ff;margin:14px 0 28px}.cx-hero-tagline{font-size:clamp(24px,2.5vw,34px);line-height:1.2;color:#fff;margin:0 0 16px;font-weight:750}.cx-hero-tagline span{color:#d8b4fe}
-/* Acabado violeta en el primer pantallazo, manteniendo el contenido de seguridad */
-.hero{background:radial-gradient(ellipse at 78% 48%,rgba(147,51,234,.29),transparent 39%),radial-gradient(ellipse at 12% 12%,rgba(126,34,206,.2),transparent 42%),linear-gradient(115deg,#05030a,#10091b 58%,#07040d)}
-.hero:before{background:linear-gradient(90deg,transparent 49.8%,#a855f71c 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,#a855f71c 50%,transparent 50.2%);background-size:70px 70px}
-.hero:after{border-color:#a855f72d;box-shadow:0 0 0 45px #a855f70d,0 0 0 90px #a855f708}
-.hero .eyebrow,.hero h1 span{color:#c084fc}
-.hero .btn{background:linear-gradient(110deg,#d946ef,#8b5cf6);color:#fff;box-shadow:0 6px 0 #5b21b6,0 12px 25px #0008,0 0 22px #a855f744}
-.hero .btn:hover{box-shadow:0 9px 0 #5b21b6,0 18px 35px #0009,0 0 28px #a855f777}
-.btn-outline{border-color:#c084fc;color:#f5eaff}
-.tech-display{background:radial-gradient(circle,#48216b 0%,#1b1030 42%,#080510 75%);border-color:#b56bff66;box-shadow:0 0 60px #a855f733,inset 0 0 70px #a855f722}
-.tech-ring{border-color:#c084fc66;box-shadow:0 0 20px #a855f733}.ring-three{border-color:#d8b4fe99}
-.tech-core{background:radial-gradient(circle,#69349a,#160b29 75%);border-color:#d8b4fe;box-shadow:0 0 35px #a855f777,inset 0 0 25px #a855f733}
-.tech-node{border-color:#c084fc88;background:#160d25f2;box-shadow:0 0 20px #a855f733}
-.tech-line{background:linear-gradient(90deg,transparent,#c084fc,transparent);box-shadow:0 0 10px #a855f7}
-@media(max-width:1180px) and (min-width:801px){.cx-nav-layout{grid-template-columns:minmax(220px,1fr) auto 72px;gap:17px}.cx-main-menu{gap:13px}.cx-main-menu a,.cx-more summary{font-size:12px}.cx-header-emblem{width:68px;height:68px}.cx-header-emblem img{width:59px;height:59px}}
-@media(max-width:800px){
- .cx-nav-layout{min-height:78px;grid-template-columns:1fr 44px 58px;gap:11px;padding:9px 0}
- .cx-wordmark #cx-brand-text{font-size:clamp(17px,4.8vw,22px)}.cx-wordmark .logo-copy small{font-size:8px;letter-spacing:2.8px;margin-top:6px}
- .cx-header-emblem{grid-column:3;grid-row:1;width:54px;height:54px}.cx-header-emblem img{width:47px;height:47px}
- .cx-menu-toggle{grid-column:2;grid-row:1;display:flex;width:42px;height:42px;border:1px solid #a855f766;border-radius:11px;background:#180d27;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
- .cx-menu-toggle span{width:19px;height:2px;background:#e9d5ff;border-radius:3px;transition:.2s}
- .cx-menu-toggle.is-open span:first-child{transform:translateY(7px) rotate(45deg)}.cx-menu-toggle.is-open span:nth-child(2){opacity:0}.cx-menu-toggle.is-open span:last-child{transform:translateY(-7px) rotate(-45deg)}
- .cx-main-menu{display:none;grid-column:1/-1;grid-row:2;flex-direction:column;align-items:stretch;gap:0;padding:9px 14px 14px;background:rgba(10,6,18,.99);border:1px solid #a855f744;border-radius:14px;white-space:normal;box-shadow:0 18px 35px #0009}
- .cx-main-menu.is-open{display:flex}.cx-main-menu a,.cx-more summary{font-size:14px;padding:12px 5px;border-bottom:1px solid #ffffff12}.cx-main-menu a:after,.cx-more summary:after{display:none}
- .cx-more-panel{position:static;transform:none;min-width:0;margin:0 0 8px 8px;box-shadow:none}.cx-more[open] .cx-more-panel{display:grid}
- .cx-main-menu .nav-cta{margin-top:10px;text-align:center;border:0;padding:12px}
- .hero-inner{padding-top:48px}.cx-hero-kicker{letter-spacing:3px;margin:10px 0 20px}.hero-brandline h1{letter-spacing:-1px}
-}
-@media(max-width:480px){.cx-wordmark #cx-brand-text{font-size:17px}.cx-wordmark .logo-copy small{font-size:7px;letter-spacing:2px}.cx-nav-layout{grid-template-columns:1fr 40px 50px;gap:7px}.cx-header-emblem{width:47px;height:47px}.cx-header-emblem img{width:40px;height:40px}.cx-menu-toggle{width:38px;height:38px}}
-
-
-/* ===== REDISENO REAL COIMBRA X STORE: NEGRO / VIOLETA ===== */
-:root{--cx-violet:#a855f7;--cx-violet2:#7c3aed;--cx-lilac:#ead7ff}
-body{background:#050309!important;color:#f8f5fc!important}
-body:before{opacity:.12!important;background-image:linear-gradient(#a855f70c 1px,transparent 1px),linear-gradient(90deg,#a855f70c 1px,transparent 1px)!important;background-size:64px 64px!important}
-body:after{opacity:.1!important;background:linear-gradient(120deg,transparent 30%,#a855f72b 30.1%,transparent 30.3%,transparent 72%,#a855f722 72.1%,transparent 72.3%)!important}
-.cx-premium-header{background:rgba(3,3,7,.98)!important;border-bottom:1px solid #b56bff55!important;box-shadow:0 12px 38px #000b!important}
-.cx-nav-layout{width:min(1500px,94%)!important;min-height:108px!important;grid-template-columns:minmax(290px,1fr) auto 104px!important;gap:clamp(20px,3vw,48px)!important;padding:12px 0!important}
-.cx-wordmark{justify-self:start!important}
-.cx-wordmark #cx-brand-text{font-size:clamp(24px,2.3vw,34px)!important;font-style:italic!important;font-weight:950!important;letter-spacing:-1.2px!important;color:#fff!important;text-shadow:0 3px 18px #000!important}
-.cx-wordmark #cx-brand-text span{color:#a855f7!important}
-.cx-wordmark .logo-copy small{font-size:10px!important;letter-spacing:6px!important;color:#eee2ff!important;margin-top:8px!important}
-.cx-main-menu{justify-self:center!important;gap:clamp(18px,2.5vw,38px)!important}
-.cx-main-menu a,.cx-more summary{font-size:15px!important;font-weight:600!important;color:#f5effb!important}
-.cx-main-menu a:not(.nav-cta):after,.cx-more summary:after{background:linear-gradient(90deg,#e879f9,#8b5cf6)!important;height:3px!important}
-.cx-main-menu a:hover,.cx-more summary:hover{color:#d8b4fe!important}
-.cx-more-panel{background:#10091b!important;border:1px solid #a855f799!important;border-radius:12px!important}
-.cx-main-menu .nav-cta{padding:13px 24px!important;border-radius:6px!important;background:linear-gradient(110deg,#d946ef,#7c3aed)!important;box-shadow:0 8px 28px #8b5cf655!important;color:#fff!important}
-.cx-header-emblem{width:92px!important;height:92px!important;border:0!important;background:radial-gradient(circle,#a855f740,transparent 72%)!important;box-shadow:none!important}
-.cx-header-emblem img{width:88px!important;height:88px!important;filter:drop-shadow(0 0 14px #b56bffcc)!important}
-#cx-scroll-progress{background:linear-gradient(90deg,#d946ef,#8b5cf6,#e879f9)!important}
-.hero{min-height:680px!important;background:radial-gradient(ellipse at 78% 48%,#7e22ce55,transparent 40%),radial-gradient(ellipse at 52% 100%,#6b21a844,transparent 45%),linear-gradient(112deg,#050309 0%,#10091b 55%,#050309 100%)!important}
-.hero:before{background-image:linear-gradient(#c084fc13 1px,transparent 1px),linear-gradient(90deg,#c084fc13 1px,transparent 1px)!important;background-size:72px 72px!important;mask-image:linear-gradient(90deg,transparent,#000 55%,#000)!important}
-.hero:after{width:680px!important;height:680px!important;right:-180px!important;top:-230px!important;border-color:#c084fc55!important;box-shadow:0 0 0 45px #a855f71a,0 0 0 95px #a855f710,0 0 90px #a855f733!important}
-.hero-inner{width:min(1500px,90%)!important;min-height:680px!important;grid-template-columns:1.05fr .95fr!important;gap:6vw!important;padding:78px 0!important}
-.hero-content{max-width:690px!important}
-.hero .eyebrow{color:#d8b4fe!important;letter-spacing:4px!important;font-size:11px!important}
-.hero-brandline{display:block!important;margin:24px 0 18px!important}
-.hero-brandline h1{font-size:clamp(48px,5.7vw,82px)!important;line-height:.98!important;letter-spacing:-3px!important;font-style:italic!important;font-weight:950!important;text-shadow:0 8px 38px #000!important}
-.hero-brandline h1 span{color:#a855f7!important}
-.cx-hero-kicker{font-size:13px!important;letter-spacing:8px!important;color:#ead7ff!important;margin:20px 0 34px!important}
-.cx-hero-tagline{font-size:clamp(27px,3vw,42px)!important;line-height:1.15!important;font-weight:800!important;margin:0 0 22px!important}
-.cx-hero-tagline span{color:#d8b4fe!important}
-.hero p{font-size:16px!important;line-height:1.8!important;color:#d7cde2!important;max-width:570px!important}
-.hero .btn{background:linear-gradient(110deg,#d946ef,#7c3aed)!important;color:white!important;border-radius:7px!important;padding:16px 27px!important;box-shadow:0 8px 0 #4c1d95,0 16px 35px #0009,0 0 28px #a855f755!important}
-.btn-outline{border:1px solid #c084fc!important;border-radius:7px!important;color:#f5eaff!important;background:#ffffff08!important;padding:15px 23px!important}
-.security-art{min-height:490px!important;filter:drop-shadow(0 25px 55px #000b)!important}
-.tech-display{width:min(500px,100%)!important;background:radial-gradient(circle at 50% 45%,#50206e 0%,#1b0d2b 43%,#080510 76%)!important;border:1px solid #c084fc77!important;box-shadow:0 0 75px #a855f755,inset 0 0 90px #a855f733!important;overflow:visible!important}
-.tech-display:after{content:"";position:absolute;inset:-8%;border:2px solid #c084fc77;border-radius:50%;transform:rotate(-17deg) scaleY(.36);box-shadow:0 0 24px #a855f7aa,0 0 0 18px #a855f714;pointer-events:none}
-.tech-ring{border-color:#c084fc88!important;box-shadow:0 0 24px #a855f755!important}
-.tech-core{background:radial-gradient(circle,#7136a0,#160b29 75%)!important;border-color:#e9d5ff!important;box-shadow:0 0 48px #a855f7bb,inset 0 0 30px #a855f755!important}
-.tech-shield{font-size:82px!important;filter:drop-shadow(0 0 22px #c084fc)!important}
-.tech-core-label{color:#f4eaff!important;font-size:9px!important;letter-spacing:2.5px!important}
-.tech-status{color:#d8b4fe!important}
-.tech-node{background:#140b20f2!important;border-color:#c084fcaa!important;color:#f5eaff!important;box-shadow:0 0 26px #a855f755!important}
-.tech-line{background:linear-gradient(90deg,transparent,#d8b4fe,transparent)!important;box-shadow:0 0 14px #a855f7!important}
-/* violeta consistente en botones y acentos sin cambiar el contenido de las secciones */
-section:not(.hero) .eyebrow{color:#c084fc!important}
-@media(max-width:1180px) and (min-width:801px){.cx-nav-layout{grid-template-columns:minmax(230px,1fr) auto 78px!important;gap:16px!important}.cx-main-menu{gap:14px!important}.cx-main-menu a,.cx-more summary{font-size:12px!important}.cx-header-emblem,.cx-header-emblem img{width:72px!important;height:72px!important}}
-@media(max-width:800px){
- .cx-nav-layout{width:92%!important;min-height:82px!important;grid-template-columns:minmax(0,1fr) 44px 54px!important;gap:9px!important;padding:9px 0!important}
- .cx-wordmark #cx-brand-text{font-size:clamp(18px,4.8vw,24px)!important;letter-spacing:-.6px!important}
- .cx-wordmark .logo-copy small{font-size:7px!important;letter-spacing:2.5px!important}
- .cx-header-emblem{grid-column:3!important;grid-row:1!important;width:52px!important;height:52px!important}
- .cx-header-emblem img{width:50px!important;height:50px!important}
- .cx-menu-toggle{grid-column:2!important;grid-row:1!important}
- .cx-main-menu{grid-column:1/-1!important;grid-row:2!important;background:#0d0715!important;border:1px solid #a855f766!important}
- .hero{min-height:0!important}
- .hero-inner{width:90%!important;min-height:0!important;grid-template-columns:1fr!important;gap:28px!important;padding:64px 0 58px!important}
- .hero-content{text-align:left!important}.hero-brandline h1{font-size:clamp(43px,10vw,65px)!important;letter-spacing:-2px!important}
- .cx-hero-kicker{letter-spacing:4px!important;margin:15px 0 25px!important}
- .cx-hero-tagline{font-size:clamp(26px,6vw,34px)!important}
- .hero p{font-size:15px!important}.security-art{min-height:310px!important}.tech-display{width:min(340px,88vw)!important}
- .tech-shield{font-size:62px!important}
-}
-@media(max-width:480px){.cx-nav-layout{grid-template-columns:minmax(0,1fr) 40px 48px!important}.cx-wordmark #cx-brand-text{font-size:17px!important}.cx-wordmark .logo-copy small{font-size:6px!important;letter-spacing:1.8px!important}.cx-header-emblem,.cx-header-emblem img{width:45px!important;height:45px!important}.cx-menu-toggle{width:37px!important;height:37px!important}.hero-actions{align-items:stretch!important;flex-direction:column!important}.hero-actions a{width:100%!important}.security-art{min-height:270px!important}}
-
-
-/* LOGOTIPO PRINCIPAL: trasladado al centro del holograma de seguridad */
-.cx-nav-layout{grid-template-columns:minmax(240px,1fr) auto!important;gap:30px!important}
-.cx-main-menu{justify-self:end!important}
-.cx-header-emblem{display:none!important}
-.cx-hero-emblem{display:block;width:72%;height:72%;max-width:190px;max-height:190px;object-fit:contain;padding:7px;border-radius:50%;filter:drop-shadow(0 0 14px #21d9ff) drop-shadow(0 0 30px #168cff);animation:cx-logo-hover 4.8s ease-in-out infinite;z-index:2}
-.cx-hero-emblem[hidden]{display:none!important}
-@keyframes cx-logo-hover{0%,100%{transform:translateY(0) scale(1);filter:drop-shadow(0 0 12px #21d9ff) drop-shadow(0 0 25px #168cff)}50%{transform:translateY(-7px) scale(1.035);filter:drop-shadow(0 0 19px #52e8ff) drop-shadow(0 0 38px #168cff)}}
-.tech-core{gap:5px!important;overflow:visible!important}
-.tech-core-label{margin-top:2px!important}
-@media(max-width:1180px) and (min-width:801px){.cx-nav-layout{grid-template-columns:minmax(210px,1fr) auto!important;gap:16px!important}.cx-main-menu{gap:14px!important}}
-@media(max-width:800px){.cx-nav-layout{grid-template-columns:minmax(0,1fr) 44px!important}.cx-menu-toggle{grid-column:2!important;grid-row:1!important}.cx-main-menu{grid-column:1/-1!important;grid-row:2!important}.cx-hero-emblem{width:68%;height:68%;max-width:145px;max-height:145px}}
-@media(max-width:480px){.cx-nav-layout{grid-template-columns:minmax(0,1fr) 40px!important}.cx-hero-emblem{max-width:125px;max-height:125px}}
-
-</style>
-</head>
-<body>
-<header class="cx-premium-header">
- <div id="cx-scroll-progress" aria-hidden="true"></div>
- <div class="container nav cx-nav-layout">
-  <a class="logo cx-wordmark" href="#inicio" aria-label="COIMBRA X STORE - Inicio"><span class="logo-copy"><span id="cx-brand-text">COIMBRA <span>X STORE</span></span><small>TECNOLOGÍA & SEGURIDAD</small></span></a>
-  <button class="cx-menu-toggle" id="cx-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
-  <nav class="nav-links cx-main-menu" id="cx-main-menu" aria-label="Navegación principal">
-   <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#kits">Kits</a><a href="#contactos">Contactos</a>
-   <details class="cx-more"><summary>Más</summary><div class="cx-more-panel"><a href="#nosotros">Nosotros</a><a href="#modelo">Nuestra plataforma</a><a href="#marcas">Marcas</a><a href="#youtube">YouTube</a></div></details>
-   <a class="nav-cta" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20cotizar%20un%20proyecto">Cotizar</a>
-  </nav>
- </div>
-</header>
-
-<div id="cx-admin" class="cx-admin-hidden">
- <div class="cx-admin-wrap">
-  <div class="cx-admin-top">
-   <div><div class="eyebrow">COIMBRAX · PANEL PRIVADO</div><h1 style="margin:5px 0">Administración</h1><p style="color:#b7d0df">Catálogo, fotografías y logotipo de la empresa</p></div>
-   <a class="btn" href="./">← Volver a la página</a>
-  </div>
-  <div id="cx-login" class="cx-admin-panel">
-   <h2>Acceso administrador</h2>
-   <p style="color:#b7d0df">Ingresa con tu correo y contraseña de Supabase.</p>
-   <label>Correo electrónico</label><input id="cx-email" type="email" autocomplete="username" placeholder="Tu correo">
-   <label>Contraseña</label><input id="cx-password" type="password" autocomplete="current-password" placeholder="Tu contraseña">
-   <button class="btn" id="cx-login-btn" type="button">Ingresar</button>
-   <div id="cx-login-msg" class="cx-admin-status" aria-live="polite"></div>
-  </div>
-  <div id="cx-dashboard" class="cx-admin-hidden">
-   <div class="cx-admin-panel">
-    <div class="cx-admin-top"><div><h2 style="margin:0">Logotipo COIMBRAX</h2><p style="color:#b7d0df;margin:4px 0">Sube el logo que aparecerá en el centro de la animación tecnológica de la página pública.</p></div><button class="btn" id="cx-logout" type="button">Cerrar sesión</button></div>
-    <label>Seleccionar logotipo (PNG, JPG o WEBP · máximo 8 MB)</label>
-    <input id="cx-logo-file" type="file" accept="image/png,image/jpeg,image/webp">
-    <button class="btn" id="cx-logo-save" type="button">Subir / actualizar logotipo</button>
-    <div id="cx-logo-msg" class="cx-admin-status" aria-live="polite"></div>
-   </div>
-   <div class="cx-admin-panel">
-    <h2>Nuevo producto / editar catálogo</h2>
-    <input id="cx-product-id" type="hidden">
-    <div class="cx-admin-grid">
-     <div><label>Nombre del producto o paquete</label><input id="cx-name" placeholder="Ej. KIT 06 · 4 cámaras"></div>
-     <div><label>Código</label><input id="cx-code" placeholder="KIT-06"></div>
-     <div><label>Descripción breve</label><input id="cx-subtitle" placeholder="Descripción para el catálogo"></div>
-     <div><label>Precio del paquete (Bs)</label><input id="cx-price" type="number" min="0" step="0.01" placeholder="1650"></div>
-     <div><label>Precio de instalación (Bs)</label><input id="cx-install" type="number" min="0" step="0.01" placeholder="300"></div>
-     <div><label>Orden en el catálogo</label><input id="cx-order" type="number" min="0" step="1" value="10"></div>
-    </div>
-    <label>Características (una por línea)</label><textarea id="cx-features" placeholder="4 cámaras domo de 2 MP&#10;DVR de 4 canales&#10;Disco duro"></textarea>
-    <label>Fotografías del producto (puedes seleccionar varias)</label><input id="cx-images" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple>
-    <div id="cx-current-images" style="display:flex;gap:8px;flex-wrap:wrap"></div>
-    <label style="display:flex;gap:8px;align-items:center;margin:10px 0"><input id="cx-published" type="checkbox" checked style="width:auto;margin:0"> Publicar en el catálogo público</label>
-    <div class="cx-admin-actions"><button class="btn" id="cx-save" type="button">Guardar producto</button><button class="btn" id="cx-clear" type="button">Limpiar formulario</button></div>
-    <div id="cx-admin-msg" class="cx-admin-status" aria-live="polite"></div>
-   </div>
-   <div class="cx-admin-panel"><h2>Productos registrados</h2><div id="cx-products" class="cx-admin-list"></div></div>
-  </div>
- </div>
-</div>
-
-<main>
-<section class="hero" id="inicio">
- <div class="container hero-inner">
-  <div class="hero-content">
-   <div class="eyebrow">Tecnología & soluciones empresariales</div>
-   <div class="hero-brandline">
-    <h1>COIMBRA <span>X STORE</span></h1>
-    <div class="cx-hero-kicker">TECNOLOGÍA &amp; SEGURIDAD</div>
-    <h2 class="cx-hero-tagline">Conectamos tecnología.<br><span>Respaldamos soluciones.</span></h2>
-   </div>
-   <p>Somos una plataforma que conecta marcas reconocidas, proveedores especializados y profesionales técnicos para acercarte soluciones de seguridad confiables, con asesoramiento, instalación y respaldo postventa.</p>
-   <div class="hero-actions">
-    <a class="btn" href="#kits">VER PAQUETES DE CÁMARAS →</a>
-    <a class="btn-outline" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20asesoramiento%20para%20un%20sistema%20de%20seguridad">Hablar con un asesor</a>
-   </div>
-  </div>
-  <div class="security-art" aria-label="Diseño tecnológico COIMBRAX">
-   <div class="tech-display" aria-hidden="true">
-    <div class="tech-ring ring-one"></div><div class="tech-ring ring-two"></div><div class="tech-ring ring-three"></div>
-    <div class="tech-line line-one"></div><div class="tech-line line-two"></div>
-    <div class="tech-core"><img id="cx-hero-logo" class="cx-hero-emblem" alt="Logotipo COIMBRAX" hidden><div class="tech-core-label">COIMBRAX SECURITY SYSTEM</div><div class="tech-status"><span></span> SISTEMA TECNOLÓGICO</div></div>
-    <div class="tech-node node-one">📹 CCTV</div><div class="tech-node node-two">🔐 ACCESS</div><div class="tech-node node-three">📡 SMART</div>
-   </div>
-  </div>
- </div>
-</section>
-<div class="stats"><div class="container stats-grid">
- <div class="stat"><strong>ASESORAMIENTO</strong><span>Equipos según tu necesidad</span></div>
- <div class="stat"><strong>INSTALACIÓN</strong><span>Montaje y configuración profesional</span></div>
- <div class="stat"><strong>SOPORTE</strong><span>Acompañamiento y atención personalizada</span></div>
-</div></div>
-<section id="nosotros"><div class="container intro-grid">
- <div><div class="section-label">COIMBRA X STORE</div><h2 class="section-title">Más que equipos, soluciones completas.</h2>
- <p class="section-desc">Conectamos distintas marcas y soluciones de seguridad con proveedores especializados y profesionales técnicos. Analizamos cada espacio para recomendar equipos adecuados e integrar cámaras, grabadores, cableado, configuración y monitoreo desde el teléfono.</p>
- <a class="btn" href="https://wa.me/59174176688?text=Hola%2C%20deseo%20asesoramiento%20para%20mi%20proyecto" style="margin-top:24px">SOLICITAR ASESORAMIENTO</a></div>
- <div class="visual-panel"><div class="big-icon">🛡️</div><small>TECNOLOGÍA · CONFIANZA · SERVICIO</small></div>
-</div></section>
-<section class="platform" id="modelo"><div class="container">
- <div class="section-label">El modelo COIMBRAX</div>
- <h2 class="section-title">Más que una tienda, una plataforma que conecta soluciones.</h2>
- <p class="section-desc">Integramos marcas de tecnología y seguridad, alianzas con importadoras y distribuidores, y profesionales técnicos para ofrecer una experiencia completa: desde la elección del equipo hasta el servicio postventa.</p>
- <div class="platform-grid">
-  <div class="platform-copy"><div class="eyebrow">Nuestra propuesta de valor</div><div class="platform-slogan">Unimos las mejores marcas. Acercamos tecnología. Respondemos con servicio.</div>
-   <p>En COIMBRAX seleccionamos alternativas de diferentes fabricantes y trabajamos con proveedores especializados para ayudarte a encontrar el producto adecuado para tu hogar, negocio o empresa.</p>
-   <p>Nuestro compromiso no termina con la venta: buscamos acompañarte con instalación, configuración, soporte y atención postventa.</p>
-  </div>
-  <div class="platform-highlight"><h3>Una conexión. Cinco pilares.</h3><div class="platform-points">
-   <div class="platform-point"><strong>Marcas reconocidas</strong>Alternativas de tecnología y seguridad.</div><div class="platform-point"><strong>Alianzas estratégicas</strong>Trabajo con importadoras y distribuidores.</div>
-   <div class="platform-point"><strong>Soluciones integrales</strong>Equipos adecuados a cada necesidad.</div><div class="platform-point"><strong>Servicio técnico</strong>Instalación, configuración y mantenimiento.</div>
-   <div class="platform-point"><strong>Respaldo postventa</strong>Acompañamiento después de la compra.</div>
-  </div></div>
- </div>
-</div></section>
-<section class="services" id="servicios"><div class="container">
- <div class="section-label">Nuestras soluciones</div><h2 class="section-title">Tecnología aplicada a tu seguridad.</h2><p class="section-desc">Soluciones para espacios residenciales, comerciales y empresariales.</p>
- <div class="card-grid">
-  <article class="service-card"><div class="service-icon">📹</div><h3>Videovigilancia</h3><p>Cámaras, grabadores y sistemas de monitoreo para proteger tus espacios.</p></article>
-  <article class="service-card"><div class="service-icon">🛠️</div><h3>Instalación profesional</h3><p>Montaje, cableado, ubicación estratégica y configuración de equipos.</p></article>
-  <article class="service-card"><div class="service-icon">📱</div><h3>Monitoreo remoto</h3><p>Configuración para visualizar tus cámaras desde el teléfono cuando el equipo lo permite.</p></article>
-  <article class="service-card"><div class="service-icon">🔐</div><h3>Control de acceso</h3><p>Alternativas tecnológicas para administrar ingresos y accesos.</p></article>
-  <article class="service-card"><div class="service-icon">🏢</div><h3>Proyectos empresariales</h3><p>Soluciones planificadas para oficinas, negocios y establecimientos.</p></article>
-  <article class="service-card"><div class="service-icon">⚙️</div><h3>Soporte técnico</h3><p>Revisión, mantenimiento, configuración y asistencia técnica.</p></article>
- </div>
-</div></section>
-<section class="project"><div class="container project-grid">
- <div><div class="eyebrow">Trabajamos en cada detalle</div><h2 class="section-title">Tu proyecto comienza con una buena planificación.</h2><p class="section-desc">No se trata solamente de instalar cámaras: se trata de identificar los puntos importantes, elegir los equipos adecuados y comprobar que todo funcione correctamente.</p>
-  <div class="project-list"><div class="project-item"><strong>01.</strong> Evaluación de las necesidades del espacio.</div><div class="project-item"><strong>02.</strong> Selección de equipos y propuesta técnica.</div><div class="project-item"><strong>03.</strong> Instalación, cableado y configuración.</div><div class="project-item"><strong>04.</strong> Pruebas de funcionamiento y entrega.</div></div></div>
- <div class="visual-panel"><div class="big-icon">📡</div><small>DISEÑO · INSTALACIÓN · CONFIGURACIÓN</small></div>
-</div></section>
-<section class="kits" id="kits"><div class="container">
- <div class="center"><div class="section-label">Promociones disponibles</div><h2 class="section-title">Paquetes de videovigilancia</h2><p class="section-desc">Kits seleccionados para comenzar a proteger tu hogar o negocio. Consulta disponibilidad antes de realizar tu compra.</p></div>
- <div class="kit-grid">
-  <article class="kit-card"><div class="kit-head"><div class="kit-label">KIT 01 · SEGURIDAD ESENCIAL</div><h3>4 cámaras HD</h3><p>Una solución práctica para empezar a vigilar tus espacios.</p></div>
-   <div class="kit-body"><ul><li>4 cámaras domo normales de 2 MP.</li><li>DVR de 4 canales, 2 MP.</li><li>Disco duro para grabación.</li><li>Cableado de hasta 60 metros.</li><li>Accesorios de conexión.</li><li>Configuración de monitoreo en el teléfono.</li></ul>
-    <div class="price-line"><div class="price">Bs 1.650<small>Precio del kit</small></div><div class="installed">Bs 1.950<br><small>Con instalación incluida</small></div></div>
-    <a class="btn" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20consultar%20por%20el%20KIT%2001%20de%204%20c%C3%A1maras">CONSULTAR KIT 01</a>
-   </div>
-  </article>
-  <article class="kit-card"><div class="kit-head"><div class="kit-label">KIT 02 · FULL COLOR + AUDIO</div><h3>4 cámaras mixtas</h3><p>Combina cámaras con iluminación a color y audio con cámaras convencionales.</p></div>
-   <div class="kit-body"><ul><li>2 cámaras domo Full Color con audio.</li><li>2 cámaras domo normales de 2 MP.</li><li>DVR de 4 canales.</li><li>Disco duro para grabación.</li><li>Cableado de hasta 60 metros.</li><li>Accesorios de conexión.</li><li>Configuración de monitoreo en el teléfono.</li></ul>
-    <div class="price-line"><div class="price">Bs 1.900<small>Precio del kit</small></div><div class="installed">Bs 2.200<br><small>Con instalación incluida</small></div></div>
-    <a class="btn" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20consultar%20por%20el%20KIT%2002%20Full%20Color">CONSULTAR KIT 02</a>
-   </div>
-  </article>
- </div>
- <div class="payment-note"><strong>Condiciones de pago</strong><br>• Pago mediante QR BCP. El QR oficial será proporcionado posteriormente.<br>• Pago en efectivo: consultar con Administración.<br>• La instalación se cancela al finalizar el trabajo.<br><br><strong>Nota:</strong> Los precios y el alcance del cableado corresponden a las condiciones indicadas para cada kit. Cualquier requerimiento adicional se cotiza por separado.</div>
-</div></section>
-<section class="brands" id="marcas"><div class="container">
- <div class="section-label">Tecnología y confianza</div><h2 class="section-title">Trabajamos con marcas reconocidas.</h2><p class="section-desc center">Contamos con alternativas de diferentes fabricantes para seleccionar la tecnología más conveniente según cada proyecto y presupuesto.</p>
- <div class="brand-grid"><div class="brand">HIKVISION</div><div class="brand">DAHUA</div><div class="brand">UNIVIEW</div><div class="brand">EZVIZ</div><div class="brand">IMOU</div><div class="brand">TP-Link</div><div class="brand">ZKTeco</div><div class="brand">HiLook</div></div>
- <p class="brand-note">Las marcas y nombres comerciales pertenecen a sus respectivos titulares. Disponibilidad sujeta a cotización y existencias.</p>
-</div></section>
-<section class="youtube-section" id="youtube"><div class="container">
- <div class="section-label">Mira la tecnología en acción</div><h2 class="section-title">Comprueba la calidad de imagen de nuestros equipos.</h2>
- <p class="section-desc">En nuestro canal compartiremos demostraciones y pruebas de cámaras: calidad de imagen, visión nocturna, Full Color, nitidez y funcionamiento en condiciones reales.</p>
- <div class="youtube-panel"><div><h3>COIMBRAX en YouTube</h3><p>Queremos que conozcas lo que compras. Muy pronto podrás ver aquí nuestros videos demostrativos y comparar el rendimiento de distintas soluciones de videovigilancia.</p><p class="youtube-note">El reproductor y el botón para visitar el canal se activarán cuando incorporemos el enlace oficial de YouTube.</p></div><div class="youtube-mark" aria-hidden="true">▶️</div></div>
-</div></section>
-<section class="contact"><div class="container"><div class="eyebrow">Hablemos de tu proyecto</div><h2>¿Listo para mejorar tu seguridad?</h2><p>Cuéntanos qué necesitas. Te ayudaremos a encontrar una solución adecuada.</p><a class="btn" style="margin-top:22px" href="https://wa.me/59174176688?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones%20de%20seguridad">CONTACTAR POR WHATSAPP</a></div></section>
-<section class="people" id="contactos"><div class="container">
- <div class="eyebrow">Atención personalizada</div><h2 class="section-title">Estamos para ayudarte</h2><p class="section-desc">Comunícate directamente con nuestro equipo para recibir atención comercial o administrativa.</p>
- <div class="people-grid">
-  <article class="person-card"><h3>Omar Coimbra</h3><div class="role">Jefe Comercial</div><p>Consultas sobre paquetes, asesoramiento comercial y coordinación de proyectos.</p><a class="btn" href="https://wa.me/59174176688" target="_blank" rel="noopener">CONTACTAR A OMAR</a></article>
-  <article class="person-card"><h3>Katherine Estremadoiro</h3><div class="role">Administración</div><p>Atención administrativa y consultas sobre otros modelos y soluciones disponibles.</p><a class="btn" href="https://wa.me/59157352315" target="_blank" rel="noopener">CONTACTAR A KATHERINE</a></article>
- </div>
- <div class="other-models"><h3>¿BUSCAS OTROS MODELOS?</h3><p>Si no encuentras el equipo que necesitas en nuestro catálogo, consulta con Administración. También podemos orientarte sobre otros modelos y soluciones que no están publicados en la página.</p></div>
-</div></section>
-</main>
-<footer><div class="container">
- <div class="footer-grid">
-  <div><h3>COIMBRA <span style="color:#16c9ef">X STORE</span></h3><p>Tecnología & Soluciones Empresariales. Proyectos de seguridad electrónica, videovigilancia y soporte tecnológico.</p></div>
-  <div><h3>Contacto</h3><p>WhatsApp: +591 74176688</p><p>Santa Cruz de la Sierra, Bolivia</p></div>
-  <div><h3>Oficinas administrativas</h3><p>Barrio Sirari, calle Las Begonias, 3er anillo externo.</p></div>
-  <div><h3>Síguenos</h3><p>Encuéntranos en nuestras redes sociales:</p><div class="social-links"><a href="https://www.facebook.com/profile.php?id=61592550702024" target="_blank" rel="noopener">Facebook</a><a href="https://www.facebook.com/profile.php?id=61593681965429" target="_blank" rel="noopener">Facebook 2</a><a href="https://www.tiktok.com/@soluciones_empresariale2" target="_blank" rel="noopener">TikTok</a></div></div>
- </div>
- <div class="admin-note"><strong>INFORMACIÓN ADMINISTRATIVA</strong><br>Nuestras oficinas administrativas están destinadas exclusivamente a la atención de pagos y a la coordinación y programación de compras e instalaciones. Por motivos de seguridad y control logístico, los equipos y materiales permanecen resguardados en nuestro almacén y serán liberados para su entrega o instalación una vez confirmado el pago correspondiente al servicio contratado.</div>
- <div class="footer-bottom">COIMBRAX · Tecnología & Soluciones Empresariales. Conectamos tecnología. Respaldamos soluciones. © 2026 Todos los derechos reservados. <a href="?admin=1" style="color:#16c9ef;margin-left:8px">Acceso administración</a></div>
-</div></footer>
-<a class="whatsapp" href="https://wa.me/59174176688" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">✆</a>
+<title>COIMBRA X | Tecnología y Seguridad</title>
+<meta name="description" content="COIMBRA X - Sistemas de seguridad, videovigilancia y tecnología inteligente.">
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<style>
+:root {
+  --background: #050914;
+  --panel: #0b192b;
+  --cyan: #00e5ff;
+  --blue: #167dff;
+  --pink: #ed42c6;
+  --white: #f4f8ff;
+  --muted: #9aabc4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 15% 15%, #063c68 0, transparent 35%),
+    radial-gradient(circle at 85% 35%, #471044 0, transparent 30%),
+    linear-gradient(145deg, #030914, #071326 60%, #050914);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: .12;
+  background-image:
+    linear-gradient(rgba(0,229,255,.2) 1px, transparent 1px),
+    linear-gradient(90deg,rgba(0,229,255,.2) 1px, transparent 1px);
+  background-size: 45px 45px;
+  pointer-events: none;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: min(1160px, 92%);
+  margin: auto;
+}
+
+/* ENCABEZADO */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(3,10,22,.92);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(0,229,255,.2);
+}
+
+.nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--cyan);
+}
+
+.logo small {
+  display: block;
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 3px;
+  margin-top: 5px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.button {
+  padding: 12px 17px;
+  border-radius: 11px;
+  border: 1px solid rgba(0,229,255,.5);
+  background: rgba(0,229,255,.08);
+  color: white;
+  transition: .2s;
+}
+
+.button:hover {
+  background: rgba(0,229,255,.2);
+  box-shadow: 0 0 20px rgba(0,229,255,.2);
+}
+
+.button-primary {
+  background: linear-gradient(100deg,#087ce9,#00bfdc);
+  border: 0;
+  color: white;
+  font-weight: bold;
+}
+
+#cartCount {
+  display: inline-block;
+  background: var(--pink);
+  color: white;
+  border-radius: 50%;
+  min-width: 21px;
+  padding: 4px;
+  font-size: 11px;
+  margin-left: 5px;
+}
+
+/* PORTADA */
+
+.hero {
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 65px 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -30px;
+  top: 50px;
+  width: 390px;
+  height: 390px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,229,255,.25);
+  box-shadow:
+    0 0 90px rgba(0,229,255,.12),
+    inset 0 0 70px rgba(237,66,198,.1);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+.eyebrow {
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(40px,7vw,76px);
+  line-height: 1.04;
+  font-weight: 900;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg,var(--cyan),#fff,var(--pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  max-width: 560px;
+  color: #b8c9df;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+/* CARACTERÍSTICAS */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  padding-bottom: 55px;
+}
+
+.feature {
+  background: rgba(11,26,45,.8);
+  border: 1px solid rgba(0,229,255,.2);
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.feature-icon {
+  font-size: 27px;
+}
+
+.feature h3 {
+  font-size: 15px;
+  margin: 12px 0 8px;
+}
+
+.feature p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* CATÁLOGO */
+
+.section {
+  padding: 55px 0 70px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  font-size: clamp(25px,4vw,36px);
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.search {
+  width: min(330px,100%);
+  padding: 13px 16px;
+  border-radius: 11px;
+  border: 1px solid #25415f;
+  color: white;
+  background: #0b192b;
+  outline: none;
+}
+
+.search:focus {
+  border-color: var(--cyan);
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 5px 0 20px;
+}
+
+.category {
+  white-space: nowrap;
+  border: 1px solid #29445f;
+  background: #0c1a2d;
+  color: #cbd9e9;
+  border-radius: 30px;
+  padding: 10px 17px;
+}
+
+.category.active {
+  background: rgba(0,229,255,.15);
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+/* PROMOCIONES */
+
+.promo {
+  border: 1px solid rgba(237,66,198,.4);
+  background: linear-gradient(110deg,rgba(72,15,73,.35),rgba(5,32,57,.7));
+  padding: 22px;
+  border-radius: 17px;
+  margin-bottom: 30px;
+}
+
+.promo h3 {
+  color: #ff77d8;
+  margin-bottom: 8px;
+}
+
+.promo p {
+  color: #d2dcec;
+  font-size: 13px;
+}
+
+/* PRODUCTOS */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(235px,1fr));
+  gap: 20px;
+}
+
+.product {
+  background: linear-gradient(145deg,rgba(17,37,62,.96),rgba(7,16,30,.98));
+  border: 1px solid rgba(0,229,255,.17);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: .25s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+  box-shadow: 0 10px 35px rgba(0,170,255,.15);
+}
+
+.product-image {
+  height: 205px;
+  background: #0b192b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.no-image {
+  font-size: 55px;
+  color: var(--cyan);
+}
+
+.product-info {
+  padding: 17px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+.description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  min-height: 42px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 17px;
+}
+
+.price {
+  font-size: 21px;
+  font-weight: 900;
+  color: var(--cyan);
+}
+
+.old-price {
+  color: var(--muted);
+  font-size: 12px;
+  text-decoration: line-through;
+  margin-top: 4px;
+}
+
+.add-button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 13px;
+  background: linear-gradient(100deg,#087ce9,#00bfdc);
+  color: white;
+  font-weight: bold;
+}
+
+.stock {
+  font-size: 11px;
+  color: #80e9bb;
+  margin-top: 10px;
+}
+
+.empty {
+  text-align: center;
+  padding: 45px 15px;
+  color: var(--muted);
+  grid-column: 1/-1;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+  border-top: 1px solid rgba(0,229,255,.2);
+  padding: 38px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+footer strong {
+  color: var(--cyan);
+  font-size: 18px;
+}
+
+/* CARRITO */
+
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 39;
+  background: rgba(0,0,0,.7);
+}
+
+.overlay.show {
+  display: block;
+}
+
+.cart-panel {
+  position: fixed;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: min(420px,100%);
+  z-index: 40;
+  background: #081426;
+  border-left: 1px solid #1b4662;
+  padding: 22px;
+  transform: translateX(110%);
+  transition: .3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-panel.open {
+  transform: translateX(0);
+}
+
+.cart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  border: 0;
+  background: none;
+  color: white;
+  font-size: 28px;
+}
+
+.cart-items {
+  flex: 1;
+  overflow: auto;
+  margin: 20px 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #20334b;
+  padding: 13px 0;
+}
+
+.cart-item small {
+  display: block;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 8px;
+}
+
+.quantity button {
+  background: #153653;
+  color: white;
+  border: 0;
+  width: 27px;
+  height: 27px;
+  border-radius: 6px;
+}
+
+.cart-total {
+  border-top: 1px solid #29445f;
+  padding-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+}
+
+.cart-note {
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+  margin-top: 13px;
+}
+
+.status {
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+@media(max-width:650px) {
+  .nav {
+    min-height: 68px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 55px 0;
+  }
+
+  .hero::after {
+    right: -270px;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 11px;
+  }
+
+  .product-image {
+    height: 145px;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+
+  .product-info h3 {
+    font-size: 14px;
+  }
+
+  .description {
+    font-size: 11px;
+    min-height: 48px;
+  }
+
+  .price {
+    font-size: 16px;
+  }
+
+  .add-button {
+    padding: 9px;
+    font-size: 11px;
+  }
+
+  .nav-actions .button {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">
+      COIMBRA <span>X</span>
+      <small>TECNOLOGÍA & SOLUCIONES</small>
+    </div>
+
+    <div class="nav-actions">
+      <button class="button" onclick="openCart()">
+        🛒 Carrito <span id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-content">
+    <div class="eyebrow">INNOVACIÓN · SEGURIDAD · TECNOLOGÍA</div>
+
+    <h1>
+      El futuro de la<br>
+      <span>seguridad inteligente.</span>
+    </h1>
+
+    <p>
+      Descubre soluciones tecnológicas para proteger lo que más importa.
+      Explora nuestros paquetes de videovigilancia, promociones y sistemas
+      de seguridad inteligentes.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="button button-primary"
+        onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})">
+        Explorar catálogo
+      </button>
+
+      <button class="button" onclick="contactAdmin()">
+        Contactar administración
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="container features">
+  <article class="feature">
+    <div class="feature-icon">◈</div>
+    <h3>Seguridad inteligente</h3>
+    <p>Soluciones de videovigilancia para hogares, empresas y negocios.</p>
+  </article>
+
+  <article class="feature">
+    <div class="feature-icon">⌁</div>
+    <h3>Tecnología avanzada</h3>
+    <p>Equipos modernos y soluciones adaptadas a tus necesidades.</p>
+  </article>
+
+  <article class="feature">
+    <div class="feature-icon">✧</div>
+    <h3>Atención especializada</h3>
+    <p>Asesoramiento comercial y coordinación de instalaciones.</p>
+  </article>
+</section>
+
+<section class="container section" id="catalogo">
+
+  <div id="promotions"></div>
+
+  <div class="section-heading">
+    <div>
+      <div class="eyebrow">CATÁLOGO DIGITAL</div>
+      <h2>Nuestros paquetes</h2>
+      <p>Selecciona el paquete ideal para tu seguridad.</p>
+    </div>
+
+    <input
+      class="search"
+      id="search"
+      type="search"
+      placeholder="Buscar productos..."
+    >
+  </div>
+
+  <div class="categories" id="categories">
+    <button class="category active" data-category="all">Todos</button>
+  </div>
+
+  <div class="products-grid" id="products">
+    <div class="empty">Cargando catálogo...</div>
+  </div>
+
+  <div class="status" id="catalogStatus"></div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <strong>COIMBRA X</strong><br>
+    Tecnología & Soluciones Empresariales<br>
+    Administración: Katherine Estremadoiro<br>
+    Teléfono: 57352315<br>
+    Santa Cruz de la Sierra · Bolivia<br>
+    <br>
+    La tecnología al servicio de tu tranquilidad.
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-head">
+    <h2>Tu carrito</h2>
+    <button class="close" id="closeCart">×</button>
+  </div>
+
+  <div class="cart-items" id="cartItems"></div>
+
+  <div class="cart-total">
+    <span>Total</span>
+    <strong id="cartTotal">Bs 0</strong>
+  </div>
+
+  <button class="button button-primary"
+    style="width:100%;margin-top:18px"
+    id="checkoutButton">
+    Solicitar pedido
+  </button>
+
+  <p class="cart-note">
+    La compra y los pagos se coordinan con Administración.
+  </p>
+</aside>
+
 <script>
-(() => {
- const SUPABASE_URL = "https://dvphykgjvljqwmogonee.supabase.co";
- const SUPABASE_ANON_KEY = "sb_publishable_1nspsmK8innKmEBA6ljcPg_vZ6OcwKv";
- const BUCKET = "store-products";
- const LOGO_PATH = "branding/coimbra-logo";
- const isAdminRoute = new URLSearchParams(location.search).get("admin") === "1";
- const el = id => document.getElementById(id);
- const money = n => "Bs " + Number(n || 0).toLocaleString("es-BO");
- const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const db = window.supabase?.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+// ============================================
+// CONFIGURACIÓN DE SUPABASE
+// ============================================
 
- function showLogo(){
-   if(!db) return;
-   const {data} = db.storage.from(BUCKET).getPublicUrl(LOGO_PATH);
-   if(!data?.publicUrl) return;
-   const logoUrl = data.publicUrl + "?v=" + Date.now();
-   [el("cx-hero-logo")].filter(Boolean).forEach(img=>{
-     img.onload = () => { img.hidden = false; };
-     img.onerror = () => { img.hidden = true; };
-     img.src = logoUrl;
-   });
- }
- // Indicador fino de avance de lectura: un detalle visual y útil al recorrer la página.
- const progress = el("cx-scroll-progress");
- const updateProgress = () => {
-   if(!progress) return;
-   const max = document.documentElement.scrollHeight - window.innerHeight;
-   progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
- };
- window.addEventListener("scroll",updateProgress,{passive:true});
- window.addEventListener("resize",updateProgress);
- updateProgress();
- const menuToggle = el("cx-menu-toggle");
- const mainMenu = el("cx-main-menu");
- if(menuToggle && mainMenu){
-   menuToggle.addEventListener("click",()=>{
-     const opened = mainMenu.classList.toggle("is-open");
-     menuToggle.classList.toggle("is-open",opened);
-     menuToggle.setAttribute("aria-expanded",String(opened));
-     menuToggle.setAttribute("aria-label",opened ? "Cerrar menú" : "Abrir menú");
-   });
-   mainMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
-     mainMenu.querySelectorAll(".cx-more").forEach(item=>item.open=false);
-     mainMenu.classList.remove("is-open");menuToggle.classList.remove("is-open");
-     menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Abrir menú");
-   }));
- }
- async function verifyAdmin(){
-   const {data:{user},error} = await db.auth.getUser();
-   if(error || !user) return false;
-   const {data,error:adminError} = await db.from("store_admins").select("user_id").eq("user_id",user.id).maybeSingle();
-   return !adminError && !!data;
- }
- const msg = (id,text) => { if(el(id)) el(id).textContent = text || ""; };
+const SUPABASE_URL =
+  "https://dvphykgjvljqwmogonee.supabase.co";
 
- async function loadPublicCatalog(){
-   if(!db) return;
-   showLogo();
-   const {data,error} = await db.from("store_products").select("*").eq("published",true).order("sort_order",{ascending:true}).order("created_at",{ascending:false});
-   if(error || !data || !data.length) return;
-   const grid = document.querySelector(".kit-grid");
-   if(!grid) return;
-   grid.innerHTML = data.map(p => {
-     const features = Array.isArray(p.features) ? p.features : [];
-     const img = p.image_urls?.[0] || "";
-     const imageHtml = img ? `<div style="padding:18px 18px 0"><img src="${escapeHtml(img)}" alt="${escapeHtml(p.name)}" style="width:100%;max-height:260px;object-fit:contain;border-radius:12px"></div>` : "";
-     return `<article class="kit-card">
-       ${imageHtml}
-       <div class="kit-head"><div class="kit-label">${escapeHtml(p.code || "COIMBRAX")}</div><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(p.subtitle || "Solución de seguridad electrónica.")}</p></div>
-       <div class="kit-body"><ul>${features.map(f=>`<li>${escapeHtml(f)}</li>`).join("")}</ul>
-       <div class="price-line"><div class="price">${money(p.package_price)}<small>Precio del kit</small></div><div class="installed">${money(p.installation_price)}<br><small>Con instalación incluida</small></div></div>
-       <a class="btn" href="https://wa.me/59174176688?text=${encodeURIComponent("Hola, quiero consultar por "+p.name)}">CONSULTAR POR WHATSAPP</a></div>
-      </article>`;
-   }).join("");
- }
- if(!isAdminRoute){
-   showLogo();
-   loadPublicCatalog();
-   if(db) db.channel("store-products-public").on("postgres_changes",{event:"*",schema:"public",table:"store_products"},loadPublicCatalog).subscribe();
-   return;
- }
+// Coloca aquí tu clave pública anon o publishable.
+const SUPABASE_KEY =
+  "PEGA_AQUI_TU_CLAVE_PUBLICA";
 
- document.querySelector("header")?.classList.add("cx-admin-hidden");
- document.querySelector("main")?.classList.add("cx-admin-hidden");
- document.querySelector("footer")?.classList.add("cx-admin-hidden");
- document.querySelector(".whatsapp")?.classList.add("cx-admin-hidden");
- el("cx-admin")?.classList.remove("cx-admin-hidden");
+const ADMIN_PHONE = "57352315";
 
- if(!db){ msg("cx-login-msg","No se pudo cargar Supabase. Recarga la página e inténtalo otra vez."); return; }
+let db = null;
+let products = [];
+let categories = [];
+let promotions = [];
+let cart = [];
+let selectedCategory = "all";
 
- async function showDashboard(){
-   if(!(await verifyAdmin())){
-     await db.auth.signOut();
-     el("cx-login").classList.remove("cx-admin-hidden");
-     el("cx-dashboard").classList.add("cx-admin-hidden");
-     msg("cx-login-msg","Este usuario no está autorizado como administrador. Verifica que esté registrado en store_admins.");
-     return;
-   }
-   el("cx-login").classList.add("cx-admin-hidden");
-   el("cx-dashboard").classList.remove("cx-admin-hidden");
-   await loadAdminProducts();
- }
- el("cx-login-btn").addEventListener("click",async()=>{
-   msg("cx-login-msg","Verificando acceso…");
-   const {error} = await db.auth.signInWithPassword({email:el("cx-email").value.trim(),password:el("cx-password").value});
-   if(error){msg("cx-login-msg","No se pudo ingresar: "+error.message);return;}
-   await showDashboard();
- });
- el("cx-password").addEventListener("keydown",e=>{if(e.key==="Enter")el("cx-login-btn").click();});
- el("cx-logout").addEventListener("click",async()=>{await db.auth.signOut();location.reload();});
- db.auth.getSession().then(({data})=>{if(data.session)showDashboard();});
+// ============================================
+// ELEMENTOS
+// ============================================
 
- let currentImages = [];
- function clearForm(){
-   ["cx-product-id","cx-name","cx-code","cx-subtitle","cx-price","cx-install","cx-features"].forEach(id=>el(id).value="");
-   el("cx-order").value="10";el("cx-published").checked=true;el("cx-images").value="";
-   currentImages=[];el("cx-current-images").innerHTML="";msg("cx-admin-msg","");
- }
- el("cx-clear").addEventListener("click",clearForm);
+const productContainer = document.getElementById("products");
+const categoryContainer = document.getElementById("categories");
+const searchInput = document.getElementById("search");
+const catalogStatus = document.getElementById("catalogStatus");
 
- async function uploadImages(files){
-   const urls=[];
-   for(const file of files){
-     if(file.size>8*1024*1024)throw new Error("Cada imagen debe pesar máximo 8 MB: "+file.name);
-     if(!["image/jpeg","image/png","image/webp","image/gif"].includes(file.type))throw new Error("Formato no permitido: "+file.name);
-     const safeName=file.name.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-zA-Z0-9._-]/g,"-");
-     const path=Date.now()+"-"+Math.random().toString(36).slice(2,9)+"-"+safeName;
-     const {error}=await db.storage.from(BUCKET).upload(path,file,{cacheControl:"3600",upsert:false,contentType:file.type});
-     if(error)throw error;
-     const {data}=db.storage.from(BUCKET).getPublicUrl(path);
-     urls.push(data.publicUrl);
-   }
-   return urls;
- }
- el("cx-logo-save").addEventListener("click",async()=>{
-   try{
-     if(!(await verifyAdmin()))throw new Error("Tu sesión no tiene permisos de administrador.");
-     const file=el("cx-logo-file").files[0];
-     if(!file)throw new Error("Selecciona primero la imagen de tu logotipo.");
-     if(file.size>8*1024*1024)throw new Error("El logotipo debe pesar máximo 8 MB.");
-     if(!["image/png","image/jpeg","image/webp"].includes(file.type))throw new Error("Usa una imagen PNG, JPG o WEBP.");
-     msg("cx-logo-msg","Subiendo logotipo…");
-     const {error}=await db.storage.from(BUCKET).upload(LOGO_PATH,file,{upsert:true,cacheControl:"0",contentType:file.type});
-     if(error)throw error;
-     msg("cx-logo-msg","Logotipo actualizado. Se mostrará junto al mensaje principal de la página pública.");
-     showLogo();
-   }catch(e){msg("cx-logo-msg","Error: "+(e.message||"No se pudo subir el logotipo."));}
- });
+// ============================================
+// FUNCIONES GENERALES
+// ============================================
 
- el("cx-save").addEventListener("click",async()=>{
-   try{
-     if(!(await verifyAdmin()))throw new Error("Tu sesión no tiene permisos de administrador.");
-     const name=el("cx-name").value.trim();
-     if(!name)throw new Error("Escribe el nombre del producto.");
-     msg("cx-admin-msg","Guardando producto e imágenes…");
-     const uploaded=await uploadImages([...el("cx-images").files]);
-     const payload={
-       name,code:el("cx-code").value.trim()||null,subtitle:el("cx-subtitle").value.trim()||null,
-       features:el("cx-features").value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean),
-       package_price:Number(el("cx-price").value||0),installation_price:Number(el("cx-install").value||0),
-       image_urls:[...currentImages,...uploaded],published:el("cx-published").checked,
-       sort_order:Number(el("cx-order").value||0),updated_at:new Date().toISOString()
-     };
-     const id=el("cx-product-id").value;
-     const result=id?await db.from("store_products").update(payload).eq("id",id):await db.from("store_products").insert(payload);
-     if(result.error)throw result.error;
-     msg("cx-admin-msg","Producto guardado correctamente.");
-     clearForm();await loadAdminProducts();
-   }catch(e){msg("cx-admin-msg","Error: "+(e.message||"No se pudo guardar."));}
- });
- async function loadAdminProducts(){
-   const {data,error}=await db.from("store_products").select("*").order("sort_order",{ascending:true}).order("created_at",{ascending:false});
-   if(error){msg("cx-admin-msg","No se pudieron cargar productos: "+error.message);return;}
-   el("cx-products").innerHTML=(data||[]).map(p=>`
-    <div class="cx-admin-item">
-     ${p.image_urls?.[0]?`<img src="${escapeHtml(p.image_urls[0])}" alt="">`:""}
-     <h3>${escapeHtml(p.name)}</h3><div style="color:#b7d0df;font-size:12px">${escapeHtml(p.code||"")}</div>
-     <p>${money(p.package_price)} · instalación ${money(p.installation_price)}</p>
-     <p style="font-size:12px;color:${p.published?"#5ceaff":"#ffbf75"}">${p.published?"Publicado":"Oculto"}</p>
-     <div class="cx-admin-actions"><button data-edit="${p.id}">Editar</button><button data-toggle="${p.id}">${p.published?"Ocultar":"Publicar"}</button><button data-delete="${p.id}">Eliminar</button></div>
-    </div>`).join("")||"<p>Aún no hay productos registrados.</p>";
-   el("cx-products").querySelectorAll("[data-edit]").forEach(b=>b.addEventListener("click",()=>editProduct(data.find(p=>p.id===b.dataset.edit))));
-   el("cx-products").querySelectorAll("[data-toggle]").forEach(b=>b.addEventListener("click",async()=>{
-     const p=data.find(x=>x.id===b.dataset.toggle);const {error}=await db.from("store_products").update({published:!p.published}).eq("id",p.id);
-     if(error)msg("cx-admin-msg",error.message);else loadAdminProducts();
-   }));
-   el("cx-products").querySelectorAll("[data-delete]").forEach(b=>b.addEventListener("click",async()=>{
-     if(!confirm("¿Eliminar este producto del catálogo?"))return;
-     const {error}=await db.from("store_products").delete().eq("id",b.dataset.delete);
-     if(error)msg("cx-admin-msg",error.message);else loadAdminProducts();
-   }));
- }
- function editProduct(p){
-   el("cx-product-id").value=p.id;el("cx-name").value=p.name||"";el("cx-code").value=p.code||"";el("cx-subtitle").value=p.subtitle||"";
-   el("cx-price").value=p.package_price||0;el("cx-install").value=p.installation_price||0;el("cx-order").value=p.sort_order||0;
-   el("cx-features").value=(p.features||[]).join("\n");el("cx-published").checked=!!p.published;currentImages=p.image_urls||[];
-   el("cx-current-images").innerHTML=currentImages.map(u=>`<img src="${escapeHtml(u)}" style="width:75px;height:60px;object-fit:cover;border-radius:7px">`).join("");
-   msg("cx-admin-msg","Editando "+p.name+". Las imágenes actuales se conservan y puedes agregar más.");
-   window.scrollTo({top:0,behavior:"smooth"});
- }
-})();
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+}
+
+function money(value) {
+  return Number(value || 0).toLocaleString("es-BO");
+}
+
+function productName(product) {
+  return product.name || product.title || "Producto COIMBRA X";
+}
+
+function productDescription(product) {
+  return product.description || product.details || "Consulta los detalles con Administración.";
+}
+
+function productPrice(product) {
+  return Number(product.price ?? product.sale_price ?? 0);
+}
+
+function productImage(product) {
+  return product.image_url || product.image || product.photo || "";
+}
+
+// ============================================
+// INICIAR TIENDA
+// ============================================
+
+async function initStore() {
+
+  if (!window.supabase) {
+    productContainer.innerHTML =
+      '<div class="empty">No se pudo cargar el servicio de conexión.</div>';
+    return;
+  }
+
+  if (SUPABASE_KEY === "PEGA_AQUI_TU_CLAVE_PUBLICA") {
+    productContainer.innerHTML =
+      '<div class="empty">Falta configurar la clave pública de Supabase.</div>';
+    return;
+  }
+
+  db = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+
+  await Promise.all([
+    loadProducts(),
+    loadCategories(),
+    loadPromotions()
+  ]);
+
+  renderCategories();
+  renderProducts();
+  renderPromotions();
+}
+
+// ============================================
+// CARGAR PRODUCTOS
+// ============================================
+
+async function loadProducts() {
+
+  try {
+    const { data, error } = await db
+      .from("products")
+      .select("*");
+
+    if (error) throw error;
+
+    products = (data || []).filter(product =>
+      product.active !== false &&
+      product.is_active !== false
+    );
+
+    catalogStatus.textContent =
+      products.length + " productos disponibles";
+
+  } catch (error) {
+    console.error("Error cargando productos:", error);
+
+    productContainer.innerHTML =
+      '<div class="empty">No se pudo cargar el catálogo. Consulta con Administración.</div>';
+  }
+}
+
+// ============================================
+// CARGAR CATEGORÍAS
+// ============================================
+
+async function loadCategories() {
+
+  try {
+    const { data, error } = await db
+      .from("categories")
+      .select("*");
+
+    if (error) throw error;
+
+    categories = (data || []).filter(category =>
+      category.active !== false &&
+      category.is_active !== false
+    );
+
+  } catch (error) {
+    console.error("Error cargando categorías:", error);
+    categories = [];
+  }
+}
+
+// ============================================
+// MOSTRAR CATEGORÍAS
+// ============================================
+
+function renderCategories() {
+
+  categoryContainer.innerHTML = "";
+
+  const allButton = document.createElement("button");
+  allButton.className = "category active";
+  allButton.textContent = "Todos";
+  allButton.dataset.category = "all";
+
+  categoryContainer.appendChild(allButton);
+
+  categories.forEach(category => {
+
+    const button = document.createElement("button");
+
+    button.className = "category";
+    button.textContent = category.name || category.title || "Categoría";
+    button.dataset.category = String(category.id);
+
+    categoryContainer.appendChild(button);
+  });
+}
+
+categoryContainer.addEventListener("click", event => {
+
+  const button = event.target.closest(".category");
+
+  if (!button) return;
+
+  selectedCategory = button.dataset.category;
+
+  document.querySelectorAll(".category").forEach(item =>
+    item.classList.remove("active")
+  );
+
+  button.classList.add("active");
+
+  renderProducts();
+});
+
+// ============================================
+// CARGAR PROMOCIONES
+// ============================================
+
+async function loadPromotions() {
+
+  try {
+    const { data, error } = await db
+      .from("promotions")
+      .select("*");
+
+    if (error) throw error;
+
+    promotions = (data || []).filter(promotion =>
+      promotion.active !== false &&
+      promotion.is_active !== false
+    );
+
+  } catch (error) {
+    console.error("Error cargando promociones:", error);
+    promotions = [];
+  }
+}
+
+// ============================================
+// MOSTRAR PROMOCIONES
+// ============================================
+
+function renderPromotions() {
+
+  const container = document.getElementById("promotions");
+
+  if (!promotions.length) {
+    container.innerHTML = "";
+    return;
+  }
+
+  container.innerHTML = `
+    <div class="promo">
+      <h3>✦ PROMOCIONES COIMBRA X</h3>
+      <p>Consulta nuestras ofertas y paquetes especiales disponibles.</p>
+    </div>
+  `;
+}
+
+// ============================================
+// MOSTRAR PRODUCTOS
+// ============================================
+
+function renderProducts() {
+
+  const search = searchInput.value.trim().toLowerCase();
+
+  const filtered = products.filter(product => {
+
+    const name = productName(product).toLowerCase();
+    const description = productDescription(product).toLowerCase();
+
+    const matchesSearch =
+      name.includes(search) ||
+      description.includes(search);
+
+    const categoryId = String(
+      product.category_id ?? product.category ?? ""
+    );
+
+    const matchesCategory =
+      selectedCategory === "all" ||
+      categoryId === selectedCategory;
+
+    return matchesSearch && matchesCategory;
+  });
+
+  if (!filtered.length) {
+    productContainer.innerHTML =
+      '<div class="empty">No encontramos productos disponibles.</div>';
+    return;
+  }
+
+  productContainer.innerHTML = "";
+
+  filtered.forEach(product => {
+
+    const card = document.createElement("article");
+    card.className = "product";
+
+    const image = productImage(product);
+    const name = productName(product);
+    const description = productDescription(product);
+    const price = productPrice(product);
+    const oldPrice = Number(product.original_price || product.old_price || 0);
+
+    card.innerHTML = `
+      <div class="product-image">
+        ${
+          image
+            ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(name)}" loading="lazy">`
+            : '<div class="no-image">◈</div>'
+        }
+      </div>
+
+      <div class="product-info">
+        <h3>${escapeHTML(name)}</h3>
+
+        <p class="description">
+          ${escapeHTML(description)}
+        </p>
+
+        <div class="price-row">
+          <div>
+            <div class="price">Bs ${money(price)}</div>
+            ${
+              oldPrice > price
+                ? `<div class="old-price">Bs ${money(oldPrice)}</div>`
+                : ""
+            }
+          </div>
+
+          <button class="add-button" data-add="${escapeHTML(product.id)}">
+            Agregar +
+          </button>
+        </div>
+
+        <div class="stock">✦ COIMBRA X · Tecnología y seguridad</div>
+      </div>
+    `;
+
+    productContainer.appendChild(card);
+  });
+}
+
+searchInput.addEventListener("input", renderProducts);
+
+// ============================================
+// AGREGAR AL CARRITO
+// ============================================
+
+productContainer.addEventListener("click", event => {
+
+  const button = event.target.closest("[data-add]");
+
+  if (!button) return;
+
+  addToCart(button.dataset.add);
+});
+
+function addToCart(id) {
+
+  const product = products.find(item =>
+    String(item.id) === String(id)
+  );
+
+  if (!product) return;
+
+  const existing = cart.find(item =>
+    String(item.id) === String(id)
+  );
+
+  if (existing) {
+    existing.quantity++;
+  } else {
+    cart.push({
+      id: product.id,
+      name: productName(product),
+      price: productPrice(product),
+      quantity: 1
+    });
+  }
+
+  renderCart();
+  openCart();
+}
+
+// ============================================
+// CARRITO
+// ============================================
+
+function changeQuantity(id, amount) {
+
+  const item = cart.find(product =>
+    String(product.id) === String(id)
+  );
+
+  if (!item) return;
+
+  item.quantity += amount;
+
+  if (item.quantity <= 0) {
+    cart = cart.filter(product =>
+      String(product.id) !== String(id)
+    );
+  }
+
+  renderCart();
+}
+
+function renderCart() {
+
+  const count = cart.reduce(
+    (total, item) => total + item.quantity, 0
+  );
+
+  const total = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity, 0
+  );
+
+  document.getElementById("cartCount").textContent = count;
+
+  document.getElementById("cartTotal").textContent =
+    "Bs " + money(total);
+
+  const container = document.getElementById("cartItems");
+
+  if (!cart.length) {
+    container.innerHTML =
+      '<div class="empty">Tu carrito está vacío.</div>';
+    return;
+  }
+
+  container.innerHTML = "";
+
+  cart.forEach(item => {
+
+    const row = document.createElement("div");
+    row.className = "cart-item";
+
+    row.innerHTML = `
+      <div>
+        <strong>${escapeHTML(item.name)}</strong>
+        <small>Bs ${money(item.price)}</small>
+
+        <div class="quantity">
+          <button data-minus="${escapeHTML(item.id)}">−</button>
+          <span>${item.quantity}</span>
+          <button data-plus="${escapeHTML(item.id)}">+</button>
+        </div>
+      </div>
+
+      <strong>Bs ${money(item.price * item.quantity)}</strong>
+    `;
+
+    container.appendChild(row);
+  });
+}
+
+document.getElementById("cartItems").addEventListener("click", event => {
+
+  const minus = event.target.closest("[data-minus]");
+  const plus = event.target.closest("[data-plus]");
+
+  if (minus) {
+    changeQuantity(minus.dataset.minus, -1);
+  }
+
+  if (plus) {
+    changeQuantity(plus.dataset.plus, 1);
+  }
+});
+
+// ============================================
+// ABRIR Y CERRAR CARRITO
+// ============================================
+
+function openCart() {
+  document.getElementById("cartPanel").classList.add("open");
+  document.getElementById("overlay").classList.add("show");
+}
+
+function closeCart() {
+  document.getElementById("cartPanel").classList.remove("open");
+  document.getElementById("overlay").classList.remove("show");
+}
+
+document.getElementById("closeCart").addEventListener("click", closeCart);
+document.getElementById("overlay").addEventListener("click", closeCart);
+
+// ============================================
+// SOLICITAR PEDIDO POR WHATSAPP
+// ============================================
+
+function checkout() {
+
+  if (!cart.length) {
+    alert("Tu carrito está vacío.");
+    return;
+  }
+
+  const total = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity, 0
+  );
+
+  let message = "Hola, COIMBRA X. Deseo solicitar el siguiente pedido:\n\n";
+
+  cart.forEach(item => {
+
+    message +=
+      item.quantity + " x " +
+      item.name + " - Bs " +
+      money(item.price * item.quantity) + "\n";
+  });
+
+  message +=
+    "\nTOTAL: Bs " + money(total) +
+    "\nDeseo recibir información para completar mi compra.";
+
+  const url =
+    "https://wa.me/591" + ADMIN_PHONE +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+}
+
+document.getElementById("checkoutButton")
+  .addEventListener("click", checkout);
+
+// ============================================
+// CONTACTAR ADMINISTRACIÓN
+// ============================================
+
+function contactAdmin() {
+
+  const message =
+    "Hola, deseo información sobre los paquetes de COIMBRA X.";
+
+  window.open(
+    "https://wa.me/591" + ADMIN_PHONE +
+    "?text=" + encodeURIComponent(message),
+    "_blank"
+  );
+}
+
+// ============================================
+// INICIAR
+// ============================================
+
+renderCart();
+initStore();
+
 </script>
+
 </body>
 </html>
